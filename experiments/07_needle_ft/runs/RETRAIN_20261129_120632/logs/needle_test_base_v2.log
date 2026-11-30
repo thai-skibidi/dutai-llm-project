@@ -1,0 +1,39 @@
+=== Track B: Held-out Needle Test ===
+  Checkpoint: checkpoints/dense_129m_lc4096_final.pt
+  Output: experiments/07_needle_ft/runs/RETRAIN_20261129_120632/results/needle_test_base_v2.json
+  Checkpoint format: original pretrained (has model_cfg)
+  Model: 129.0M unique params
+  Test: 400 samples
+  Device: cuda:0 (VRAM free: 16.54 GB)
+
+=== Running the held-out test (400 cases) ===
+  25/400: 0/25 correct (6s elapsed)
+  50/400: 0/50 correct (12s elapsed)
+  75/400: 0/75 correct (18s elapsed)
+  100/400: 0/100 correct (26s elapsed)
+  125/400: 0/125 correct (32s elapsed)
+  150/400: 0/150 correct (38s elapsed)
+  175/400: 0/175 correct (44s elapsed)
+  200/400: 0/200 correct (52s elapsed)
+  225/400: 0/225 correct (58s elapsed)
+  250/400: 0/250 correct (63s elapsed)
+  275/400: 0/275 correct (70s elapsed)
+  300/400: 0/300 correct (78s elapsed)
+  325/400: 0/325 correct (83s elapsed)
+  350/400: 0/350 correct (89s elapsed)
+  375/400: 0/375 correct (96s elapsed)
+  400/400: 0/400 correct (104s elapsed)
+
+=== Results ===
+  Overall: 0/400 = 0.0000
+  L=512: 0/100 = 0.0000
+  L=1024: 0/100 = 0.0000
+  L=2048: 0/100 = 0.0000
+  L=4096: 0/100 = 0.0000
+  depth=0.1: 0/80 = 0.0000
+  depth=0.25: 0/80 = 0.0000
+  depth=0.5: 0/80 = 0.0000
+  depth=0.75: 0/80 = 0.0000
+  depth=0.9: 0/80 = 0.0000
+  Inference time: 104s
+  Results saved: experiments/07_needle_ft/runs/RETRAIN_20261129_120632/results/needle_test_base_v2.json

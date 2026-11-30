@@ -1,0 +1,77 @@
+{
+  "benchmark": "long_context",
+  "device": "cuda",
+  "dtype": "torch.bfloat16",
+  "checkpoint": "/workspace/checkpoints/dense_129m_lc4096_final.pt",
+  "max_new_tokens": 16,
+  "repeats": 3,
+  "ppl_samples": 4,
+  "context_lengths": [
+    512,
+    1024,
+    2048,
+    4096
+  ],
+  "config": {
+    "d_model": 768,
+    "n_layers": 12,
+    "n_heads": 12,
+    "n_kv_heads": 4,
+    "head_dim": 64,
+    "max_context": 4096,
+    "rope_ext_factor": 2.0,
+    "vocab_size": 32768
+  },
+  "torch_version": "2.15.0+rocm10.2.0",
+  "python_version": "3.12.3",
+  "gpu_name": "AMD Radeon RX 9060 XT",
+  "gpu_count": 3,
+  "rocm_version": "7.17.26434",
+  "timestamp": "2026-11-30T03:04:00+0000",
+  "results": [
+    {
+      "context_length": 512,
+      "ppl": 3.744591379244545,
+      "prefill_latency_s": 0.012323867005761713,
+      "generation_latency_s": 0.07477924333458456,
+      "n_new_tokens": 16,
+      "gen_tokens_per_s": 213.96311712344084,
+      "n_repeats": 3,
+      "peak_vram_allocated_gb": 0.36679424,
+      "peak_vram_reserved_gb": 0.385875968
+    },
+    {
+      "context_length": 1024,
+      "ppl": 3.7299926009714874,
+      "prefill_latency_s": 0.04027476666184763,
+      "generation_latency_s": 0.09159852499336314,
+      "n_new_tokens": 16,
+      "gen_tokens_per_s": 174.67530182564943,
+      "n_repeats": 3,
+      "peak_vram_allocated_gb": 0.471947776,
+      "peak_vram_reserved_gb": 0.627048448
+    },
+    {
+      "context_length": 2048,
+      "ppl": 3.2343504676636736,
+      "prefill_latency_s": 0.12589238299794184,
+      "generation_latency_s": 0.1430363999970723,
+      "n_new_tokens": 16,
+      "gen_tokens_per_s": 111.85963852786767,
+      "n_repeats": 3,
+      "peak_vram_allocated_gb": 0.910293504,
+      "peak_vram_reserved_gb": 1.231028224
+    },
+    {
+      "context_length": 4096,
+      "ppl": 3.1532620864771905,
+      "prefill_latency_s": 0.44898687867680565,
+      "generation_latency_s": 0.30902928801757906,
+      "n_new_tokens": 16,
+      "gen_tokens_per_s": 51.775027870788236,
+      "n_repeats": 3,
+      "peak_vram_allocated_gb": 2.49477376,
+      "peak_vram_reserved_gb": 3.646947328
+    }
+  ]
+}

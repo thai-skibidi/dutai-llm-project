@@ -1,0 +1,63 @@
+{
+  "benchmark": "dense_moe_fair",
+  "device": "cpu",
+  "dtype": "torch.float32",
+  "dense_ckpt": "/workspace/checkpoints/dense_129m_best.pt",
+  "moe_ckpt": "/workspace/checkpoints/moe4_best.pt",
+  "seq_len": 512,
+  "max_new_tokens": 16,
+  "repeats": 2,
+  "interleaved": true,
+  "fairness_note": "Dense (12L, 1.57B tok) vs MoE-4 (8L, 1.13B tok): different layer counts and token budgets. Measured under identical inference conditions, but NOT a fully equal comparison.",
+  "timestamp": "2026-11-30T00:27:21+0000",
+  "results": [
+    {
+      "model": "dense_129m",
+      "n_params_m": 128.994048,
+      "ppl": 3.84227535498923,
+      "inference_latency_s": 9.338508303495473,
+      "tokens_per_s": 1.713335736287891,
+      "peak_rss_gb": 2.921283721923828,
+      "n_repeats": 2,
+      "ppl_legacy_base2": 2.5421774395933148
+    },
+    {
+      "model": "moe4",
+      "n_params_m": 113.28384,
+      "ppl": 4.05127509120217,
+      "inference_latency_s": 9.724471371009713,
+      "tokens_per_s": 1.645333652551921,
+      "peak_rss_gb": 2.921283721923828,
+      "n_repeats": 2,
+      "aux_loss": 0.08016197383403778,
+      "ppl_legacy_base2": 2.6372451190701147,
+      "expert_utilization_per_layer_mean_legacy": [
+        0.25,
+        0.2500000074505806,
+        0.25,
+        0.2500000037252903,
+        0.25,
+        0.25,
+        0.25,
+        0.2499999962747097
+      ],
+      "expert_utilization_per_layer_mean_legacy_note": "PER-LAYER mean (mean of the 4 experts within each of the 8 layers, single forward pass). NOT a per-expert balance proof.",
+      "expert_utilization_per_expert": [
+        0.252148,
+        0.252523,
+        0.248025,
+        0.247303
+      ],
+      "expert_utilization_per_expert_source": {
+        "source": "logs/moe4.jsonl (full training log)",
+        "n_records": 9827,
+        "n_layers_per_record": 8,
+        "n_layer_expert_samples_per_expert": 78616,
+        "method": "per-expert mean = mean of util[i] over all (record, layer) pairs",
+        "overall_mean_pct": 25.0
+      }
+    }
+  ],
+  "ppl_correction_note": "PPL corrected from base-2 (2**mean_loss) to natural (exp(mean_loss)). Legacy base-2 values preserved under 'ppl_legacy_base2'. These are 4-window sampled PPL, NOT full validation PPL.",
+  "utilization_correction_note": "expert_utilization_mean (8 per-layer values) was a per-layer mean, not a per-expert balance proof; renamed to expert_utilization_per_layer_mean_legacy. Per-expert balance is taken from the FULL training log (expert_utilization_per_expert, see source metadata)."
+}

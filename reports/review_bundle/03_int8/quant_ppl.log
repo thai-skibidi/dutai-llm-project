@@ -1,0 +1,16 @@
+### quant_ppl.py Dense (8192 tokens)
+sample: 8192 tokens from test.bin (independent test set)
+PPL original (fp32)      : 2.6393
+PPL quantized (int8->fp32): 2.6398
+PPL degradation          : +0.0005 (+0.020%)
+method: int8-symmetric-per-channel-weight-only
+exit=0
+
+### quant_ppl.py MoE-4 (8192 tokens)
+WARNING: early stopping cannot trigger in a single-GPU run — es_min_tokens=1,000,000,000 > max tokens (125,000 steps x 6 global batch x 1024 seq_len = 768,000,000). It can only trigger with world >= 2. Per PRETRAINING_STRATEGY.md, 1B is the intended minimum training budget; for a smaller pilot run, early stopping is effectively disabled (the run completes all steps).
+sample: 8192 tokens from test.bin (independent test set)
+PPL original (fp32)      : 2.7397
+PPL quantized (int8->fp32): 2.7396
+PPL degradation          : -0.0002 (-0.006%)
+method: int8-symmetric-per-channel-weight-only
+exit=0

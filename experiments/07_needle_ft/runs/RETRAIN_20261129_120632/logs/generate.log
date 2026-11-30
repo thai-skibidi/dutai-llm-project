@@ -1,0 +1,21 @@
+=== Needle-FT v2 Dataset Generator ===
+  Tokenizer: data/tokenizer/tokenizer.json
+  Corpus: 1590292830 chars = 1590.29M chars
+  Blocks: 79514 non-overlapping 20000-char blocks
+  Codes: train=100, val=20, test=20 (disjoint, seed=20261129)
+  Question: 12 tokens
+
+=== Generating train split ===
+  Train: 2000 samples
+
+=== Generating val split ===
+  Val: 400 samples
+
+=== Generating test split ===
+  Test: 400 samples
+  Wrote experiments/07_needle_ft/runs/RETRAIN_20261129_120632/data/needle_train_v2.json (2000 samples)
+  Wrote experiments/07_needle_ft/runs/RETRAIN_20261129_120632/data/needle_val_v2.json (400 samples)
+  Wrote experiments/07_needle_ft/runs/RETRAIN_20261129_120632/data/needle_test_v2.json (400 samples)
+  Wrote experiments/07_needle_ft/runs/RETRAIN_20261129_120632/data/metadata_v2.json
+
+=== Dataset generation complete ===

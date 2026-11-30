@@ -1,0 +1,14 @@
+{
+  "pilot_steps": 100,
+  "n_log_records": 10,
+  "peak_vram_gb": 6.5,
+  "avg_s_per_step": 0.542,
+  "avg_s_per_step_note": "mean of per-group (log_interval=10) averages; first group (warmup) excluded",
+  "avg_host_ram_gb": 3.73,
+  "swap_used_gb": 0.0,
+  "pilot_wall_s": 64.4,
+  "final_step": 118100,
+  "stop_reason": "completed",
+  "est_full_15000_steps_hours": 2.3,
+  "est_full_15000_steps_days": 0.09
+}

@@ -1,0 +1,10 @@
+=== CPU-Only Preflight Checks ===
+
+=== 1. Tokenizer round-trip ===
+  [PASS] round-trip CODE-731942
+  [PASS] round-trip CODE-100001
+  [PASS] round-trip CODE-200020
+  [PASS] round-trip CODE-999999
+
+=== 2. Load generated dataset ===
+  [FAIL] dataset train exists — experiments/07_needle_ft/runs/RETRAIN_20261129_120632/data/needle_train.json not found — run generate_needle_data.py first

@@ -1,0 +1,18 @@
+=== SFT Smoke Test ===
+  Config: sft=True, seq_len=512, batch_size=1
+  Dataset: 150 samples
+  Model: 129.0M params (CPU, FP32)
+
+=== Checking labels ===
+  Sample 0: prompt_length=7, valid_length=9, masked=510, unmasked=2, first_response_ok=True, eos_ok=True, pad_ok=True, prompt_masked=True, PASS=True
+  Sample 50: prompt_length=22, valid_length=34, masked=500, unmasked=12, first_response_ok=True, eos_ok=True, pad_ok=True, prompt_masked=True, PASS=True
+  Sample 100: prompt_length=21, valid_length=32, masked=501, unmasked=11, first_response_ok=True, eos_ok=True, pad_ok=True, prompt_masked=True, PASS=True
+  Sample 149: prompt_length=24, valid_length=36, masked=500, unmasked=12, first_response_ok=True, eos_ok=True, pad_ok=True, prompt_masked=True, PASS=True
+
+=== Checking loss and gradients (GPU only) ===
+  Loss: 13.5312 (finite: True)
+  Gradient norm: 282.0913 (finite: True)
+  Optimizer step: executed successfully
+
+=== Verdict ===
+  RESULT: PASS — all checks passed

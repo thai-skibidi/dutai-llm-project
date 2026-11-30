@@ -1,0 +1,25 @@
+=== DUTAI LLM — Remaining Experiments Workflow ===
+Run directory: logs/run_20261129_082200
+
+=== Phase 1: Preflight ===
+  Checking GPU VRAM...
+  GPU0: Total = 15 GiB, Used = 15 GiB, Free = 0 GiB
+  FAIL: GPU0 has insufficient VRAM (0 GiB < 4 GiB)
+  GPU1: Total = 15 GiB, Used = 15 GiB, Free = 0 GiB
+  Checking RAM...
+  RAM available: 7 GB
+  Checking disk...
+  Disk available: 521 GB
+  Checking checkpoints...
+  checkpoints/dense_129m_lc4096_final.pt (exists)
+  checkpoints/dense_129m_best.pt (exists)
+  checkpoints/dense_129m_best_int8.pt (exists)
+  Checking dataset and tokenizer...
+  data/sft/sft_train.bin (exists)
+  data/sft/sft_train_meta.json (exists)
+  data/tokenizer/tokenizer.json (exists)
+  data/corpus/val.txt (exists)
+  Preflight: FAIL
+
+=== WORKFLOW ABORTED (preflight FAIL) ===
+Free the GPU and re-run the workflow.

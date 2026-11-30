@@ -1,0 +1,13 @@
+# Package 06 — Post-training Evaluation
+# Evaluates the post-LC model: PPL before/after LC, NIAH before/after LC, KV cache,
+# prefill/decode throughput, VRAM by context length, baseline vs LC comparison.
+task: post_eval
+checkpoints:
+  baseline: checkpoints/dense_129m_best.pt
+  post_lc: checkpoints/dense_129m_lc4096_final.pt
+configs:
+  baseline: config/dense_129m.yaml
+  post_lc: config/dense_129m_lc4096.yaml
+eval:
+  n_samples: 5
+  data: data/tokenized/eval.pt

@@ -1,0 +1,10 @@
+=== Long Context Benchmark ===
+Device: cpu | dtype=torch.float32 | max_new=16 | repeats=1
+Checkpoint: /workspace/checkpoints/dense_129m_lc4096_final.pt
+Start: 2026-11-29T16:57:34+0000
+Model: d_model=768, n_layers=12, max_context=4096, rope_ext_factor=2.0
+Peak RSS after load: 2.64 GB
+  L=  512: PPL=2.4996 prefill=3.942s gen=9.425s 1.70 tok/s mem=2.64GB
+  L= 1024: PPL=2.4887 prefill=28.694s gen=21.628s 0.74 tok/s mem=2.64GB
+  L= 2048: PPL=2.2566 prefill=16.259s gen=11.500s 1.39 tok/s mem=2.64GB
+  L= 4096: PPL=2.2154 prefill=12.834s gen=17.024s 0.94 tok/s mem=2.89GB

@@ -1,0 +1,78 @@
+=== A. PREFLIGHT (2026-11-28T09:49:05Z) ===
+Docker daemon: OK
+dutai-llm: running
+
+GPU free VRAM check (need >= 12GB on each GPU):
+  GPU[0]		: VRAM Total Memory (B): 17095983104
+  GPU[0]		: VRAM Total Used Memory (B): 546492416
+  GPU[1]		: VRAM Total Memory (B): 17095983104
+  GPU[1]		: VRAM Total Used Memory (B): 550686720
+  GPU0: free 16GB
+  GPU1: free 16GB
+Preflight: PASS
+
+=== B. C1: SDPA BACKEND VERIFICATION ===
+=== SDPA BACKEND VERIFICATION ===
+PyTorch: 2.15.0+rocm10.2.0
+ROCm/HIP: 7.17.26434
+GPU: AMD Radeon RX 9060 XT
+Capability: (12, 0)
+TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL=1
+
+Config: B=1, Q heads=12, KV heads=4, seq=4096, head_dim=64, n_rep=3
+
+Original K: shape=[1, 4, 4096, 64], nbytes=2.10 MB
+Expanded K: shape=[1, 12, 4096, 64], nbytes=6.29 MB
+Memory delta (K+V): 8.39 MB
+
+GQA mapping: PASS
+
+=== Forcing EFFICIENT_ATTENTION (no MATH fallback) ===
+Forward: OK, out shape=[1, 12, 4096, 64], dtype=torch.bfloat16
+Output: finite (no NaN/Inf)
+Backward: OK
+Gradients: finite (no NaN/Inf)
+
+RESULT: PASS — EFFICIENT_ATTENTION ran (no MATH fallback)
+C1 exit code: 0
+
+=== C. C2: FULL-MODEL MEMORY VERIFICATION ===
+=== FULL-MODEL MEMORY VERIFICATION ===
+PyTorch: 2.15.0+rocm10.2.0
+ROCm/HIP: 7.17.26434
+GPU: AMD Radeon RX 9060 XT
+TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL=1
+
+Loading checkpoints/dense_129m_best.pt...
+Checkpoint loaded: global_step=118000, tokens=1449984000
+
+Model created: 129.0M params
+  d_model=768, n_layers=12, n_heads=12, n_kv_heads=4, head_dim=64
+
+Model moved to GPU (FP32 master weights, train mode) + checkpoint loaded
+
+Model parameter dtypes: {torch.float32} (should be {torch.float32})
+Model parameter devices: {device(type='cuda', index=0)} (should be {cuda:0})
+
+Optimizer created: AdamW (lr=5e-5, beta1=0.9, beta2=0.95, wd=0.1)
+
+=== Optimizer state device/dtype check (BEFORE training loop) ===
+Optimizer state devices: {device(type='cuda', index=0), device(type='cpu')} (should be {cuda:0})
+Optimizer state dtypes: {torch.float32} (should be {torch.float32})
+Traceback (most recent call last):
+  File "/workspace/scripts/verify_full_model_memory.py", line 190, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/workspace/scripts/verify_full_model_memory.py", line 94, in main
+    assert opt_state_devices == {torch.device("cuda:0")}, f"Optimizer states should be on cuda:0 (got {opt_state_devices})"
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Optimizer states should be on cuda:0 (got {device(type='cuda', index=0), device(type='cpu')})
+RESULT: FAIL — AssertionError: Optimizer states should be on cuda:0 (got {device(type='cuda', index=0), device(type='cpu')})
+C2 exit code: 1
+
+=== D. REPORT SUMMARY ===
+Preflight: PASS
+C1 (SDPA backend): PASS
+C2 (full-model memory): FAIL (exit 1)
+OVERALL: FAIL
+Report: reports/lc_verification_20261128_094905.log

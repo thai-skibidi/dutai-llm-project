@@ -1,0 +1,6 @@
+[2026-11-28T10:38:24Z] === niah START ===
+[2026-11-28T10:38:24Z] Checking GPU (need >= 12GB on each GPU)...
+[2026-11-28T10:38:24Z]   GPU0: could not parse VRAM (t='' u='')
+[2026-11-28T10:38:24Z]   GPU1: could not parse VRAM (t='' u='')
+[2026-11-28T10:38:24Z] GPU not available — BLOCKED
+[2026-11-28T10:38:24Z] STATUS: FAIL

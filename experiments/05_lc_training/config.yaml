@@ -1,0 +1,18 @@
+# Package 05 — LC Training
+# Runs the pilot (50-100 optimizer steps), checks loss/gradient/optimizer/resume,
+# then (if the pilot PASSes) runs the LC fine-tuning.
+task: lc_training
+pilot:
+  config: config/dense_129m_lc4096_pilot.yaml
+  checkpoint: checkpoints/dense_129m_best.pt
+  steps: 100
+  prefix: dense_129m_lc4096_pilot
+finetune:
+  config: config/dense_129m_lc4096.yaml
+  checkpoint: checkpoints/dense_129m_best.pt
+  steps: 15000
+  lr: 5e-5
+  warmup: 500
+  global_batch: 2
+  seq_len: 4096
+  prefix: dense_129m_lc4096

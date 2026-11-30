@@ -1,0 +1,69 @@
+{
+  "timestamp": "2026-11-22 13:28:46 +0000",
+  "torch": "2.15.0+rocm10.2.0",
+  "hip": "7.17.26434",
+  "cuda_available": true,
+  "device_count": 3,
+  "devices": [
+    {
+      "index": 0,
+      "name": "AMD Radeon RX 9060 XT",
+      "cus": 16,
+      "vram_total_gb": 17.1,
+      "vram_free_gb": 0.54,
+      "vram_used_gb": 16.56,
+      "is_dgpu": true,
+      "matmul_backward": "ok"
+    },
+    {
+      "index": 1,
+      "name": "AMD Radeon RX 9060 XT",
+      "cus": 16,
+      "vram_total_gb": 17.1,
+      "vram_free_gb": 0.54,
+      "vram_used_gb": 16.56,
+      "is_dgpu": true,
+      "matmul_backward": "ok"
+    },
+    {
+      "index": 2,
+      "name": "AMD Radeon Graphics",
+      "cus": 1,
+      "vram_total_gb": 7.88,
+      "vram_free_gb": 7.87,
+      "vram_used_gb": 0.01,
+      "is_dgpu": false,
+      "matmul_backward": "ok"
+    }
+  ],
+  "rocm_smi": [
+    {
+      "gpu": 0,
+      "total_gb": 17.095983104,
+      "used_gb": 16.667418624,
+      "free_gb": 0.43
+    },
+    {
+      "gpu": 1,
+      "total_gb": 17.095983104,
+      "used_gb": 16.542793728,
+      "free_gb": 0.55
+    },
+    {
+      "gpu": 2,
+      "total_gb": 0.536870912,
+      "used_gb": 0.016973824,
+      "free_gb": 0.52
+    }
+  ],
+  "pci_bus_ids": {
+    "0": "0000:03:00.0",
+    "1": "0000:07:00.0",
+    "2": "0000:1B:00.0"
+  },
+  "gpu_limiting_env_vars": {},
+  "ndgpu": 2,
+  "min_free_vram_gb": 0.54,
+  "ok": true,
+  "vram_sufficient_for_pilot": false
+}

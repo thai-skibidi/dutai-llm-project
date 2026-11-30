@@ -1,0 +1,30 @@
+{
+  "mode": "ddp_benchmark",
+  "precision": "bf16",
+  "world": 2,
+  "local_batch": 8,
+  "global_batch": 16,
+  "seq_len": 1024,
+  "warmup_steps_internal": 50,
+  "measured_steps": 300,
+  "tokens_processed": 4915200,
+  "tokens_per_s_global": 25068.984327750237,
+  "tokens_per_s_per_gpu": 12534.492163875118,
+  "step_time_mean_s": 0.6405276666666666,
+  "step_time_median_s": 0.6406,
+  "step_time_p95_s": 0.6421,
+  "loss_first": 8.920045852661133,
+  "loss_last": 4.060962677001953,
+  "loss_finite_all": true,
+  "vram_peak_local_gb": 4.748,
+  "vram_host_peak_gb": {
+    "0": 7.19515648,
+    "1": 7.201476608,
+    "2": 0.052215808
+  },
+  "gpu_util_mean_pct": 59.955555555555556,
+  "monitoring_unavailable_samples": 0,
+  "jsonl_bad_lines": 0,
+  "errors": [],
+  "ok": true
+}

@@ -1,0 +1,10 @@
+# Package 02 — INT8 Quantization evaluation
+# Measures model size, VRAM, throughput, PPL, and output error for INT8-quantized models.
+task: int8
+checkpoints:
+  bf16: checkpoints/dense_129m_best.pt
+  int8: checkpoints/dense_129m_best_int8.pt
+config: config/dense_129m.yaml
+eval:
+  n_samples: 10
+  data: data/tokenized/eval.pt

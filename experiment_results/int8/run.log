@@ -1,0 +1,52 @@
+[2026-11-28T10:38:24Z] === int8 START ===
+[2026-11-28T10:38:24Z] Checking GPU (need >= 12GB on each GPU)...
+[2026-11-28T10:38:24Z]   GPU0: could not parse VRAM (t='' u='')
+[2026-11-28T10:38:24Z]   GPU1: could not parse VRAM (t='' u='')
+[2026-11-28T10:38:24Z] GPU not available — BLOCKED
+[2026-11-28T10:38:24Z] STATUS: FAIL
+[2026-11-28T11:04:04Z] Archived old results to experiment_results/int8/archive_20261128_110404/
+[2026-11-28T11:04:04Z] === int8 START ===
+[2026-11-28T11:04:04Z] Checking GPU (need >= 12GB on each GPU)...
+[2026-11-28T11:04:04Z]   ERROR: rocm-smi failed or returned no output — BLOCKED
+[2026-11-28T11:04:04Z] GPU not available — BLOCKED
+[2026-11-28T11:04:04Z] STATUS: FAIL
+[2026-11-28T11:44:15Z] Archived old results to experiment_results/int8/archive_20261128_114415/
+[2026-11-28T11:44:15Z] === int8 START ===
+[2026-11-28T11:44:15Z] Checking GPU (need >= 12GB on each dGPU)...
+[2026-11-28T11:44:15Z]   GPU0: total=17095983104B used=550686720B free=16GB (need >= 12GB)
+[2026-11-28T11:44:15Z]   GPU1: total=17095983104B used=550686720B free=16GB (need >= 12GB)
+[2026-11-28T11:44:15Z] Running INT8 evaluation...
+Traceback (most recent call last):
+  File "/workspace/experiments/02_int8/eval_int8.py", line 19, in <module>
+    from src.quant.quantize import quantize_model, dequantize_model
+ImportError: cannot import name 'quantize_model' from 'src.quant.quantize' (/workspace/src/quant/quantize.py)
+[2026-11-28T11:44:16Z] STATUS: FAIL
+[2026-11-28T14:10:53Z] Archived old results to experiment_results/int8/archive_20261128_141053/
+[2026-11-28T14:10:53Z] === int8 START ===
+[2026-11-28T14:10:53Z] Checking GPU (need >= 12GB on each dGPU)...
+[2026-11-28T14:10:54Z]   GPU0: total=17095983104B used=546480128B free=16GB (need >= 12GB)
+[2026-11-28T14:10:54Z]   GPU1: total=17095983104B used=550674432B free=16GB (need >= 12GB)
+[2026-11-28T14:10:54Z] Running INT8 evaluation...
+  BF16: PPL=5.1770, throughput=755 tok/s, VRAM=0.43 GB
+Traceback (most recent call last):
+  File "/workspace/experiments/02_int8/eval_int8.py", line 123, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/workspace/experiments/02_int8/eval_int8.py", line 63, in main
+    model_int8 = MiniLLM(ck_int8["model_cfg"])
+                         ~~~~~~~^^^^^^^^^^^^^
+KeyError: 'model_cfg'
+RESULT: FAIL — KeyError: 'model_cfg'
+[2026-11-28T14:10:56Z] STATUS: FAIL
+[2026-11-28T14:19:20Z] Archived old results to experiment_results/int8/archive_20261128_141920/
+[2026-11-28T14:19:20Z] === int8 START ===
+[2026-11-28T14:19:20Z] Checking GPU (need >= 12GB on each dGPU)...
+[2026-11-28T14:19:20Z]   GPU0: total=17095983104B used=546480128B free=16GB (need >= 12GB)
+[2026-11-28T14:19:20Z]   GPU1: total=17095983104B used=550674432B free=16GB (need >= 12GB)
+[2026-11-28T14:19:20Z] Running INT8 evaluation...
+  BF16: PPL=5.1770, throughput=758 tok/s, VRAM=0.43 GB
+  INT8: PPL=5.1767, throughput=82777 tok/s, VRAM=0.43 GB
+  MoE4 INT8: PPL=5.3078, throughput=1425 tok/s, VRAM=0.40 GB
+  Output error (BF16 vs INT8): 0.062051
+Results written to experiment_results/int8/
+[2026-11-28T14:19:28Z] STATUS: PASS

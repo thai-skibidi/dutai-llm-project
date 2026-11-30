@@ -1,0 +1,7 @@
+### test_rope_long_context.py
+  forward/backward at 4096 & 8192 (finite loss, grads flow)  PASS
+  causal mask at long length (no future dependence)  PASS
+  KV cache == full recompute (greedy, 8 tokens)  PASS
+  extension OFF (factor=1.0) == original (bitwise)  PASS
+rope long-context: all tests passed
+exit=0

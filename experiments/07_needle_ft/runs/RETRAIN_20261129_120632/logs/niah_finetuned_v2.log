@@ -1,0 +1,23 @@
+Checkpoint format: standalone (no model_cfg, using config)
+RoPE extension: factor=2.0, interpolation=False
+{"L": 512, "depth": 0.1, "status": "correct", "gen": "CODE-185330"}
+{"L": 512, "depth": 0.25, "status": "correct", "gen": "CODE-216978"}
+{"L": 512, "depth": 0.5, "status": "wrong", "gen": "CODE-255018"}
+{"L": 512, "depth": 0.75, "status": "correct", "gen": "CODE-605067"}
+{"L": 512, "depth": 0.9, "status": "correct", "gen": "CODE-853332"}
+{"L": 1024, "depth": 0.1, "status": "correct", "gen": "CODE-518774"}
+{"L": 1024, "depth": 0.25, "status": "correct", "gen": "CODE-462381"}
+{"L": 1024, "depth": 0.5, "status": "correct", "gen": "CODE-656070"}
+{"L": 1024, "depth": 0.75, "status": "correct", "gen": "CODE-204958"}
+{"L": 1024, "depth": 0.9, "status": "correct", "gen": "CODE-230967"}
+{"L": 2048, "depth": 0.1, "status": "correct", "gen": "CODE-204675"}
+{"L": 2048, "depth": 0.25, "status": "wrong", "gen": "CODE-814855"}
+{"L": 2048, "depth": 0.5, "status": "correct", "gen": "CODE-555061"}
+{"L": 2048, "depth": 0.75, "status": "correct", "gen": "CODE-277284"}
+{"L": 2048, "depth": 0.9, "status": "correct", "gen": "CODE-771279"}
+{"L": 4096, "depth": 0.1, "status": "correct", "gen": "CODE-767208"}
+{"L": 4096, "depth": 0.25, "status": "correct", "gen": "CODE-186020"}
+{"L": 4096, "depth": 0.5, "status": "correct", "gen": "CODE-489893"}
+{"L": 4096, "depth": 0.75, "status": "correct", "gen": "CODE-944656"}
+{"L": 4096, "depth": 0.9, "status": "correct", "gen": "CODE-231907"}
+NIAH accuracy = 0.900 over 20 scored (0 invalid)

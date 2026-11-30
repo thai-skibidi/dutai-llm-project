@@ -1,0 +1,12 @@
+# Package 04 — Long Context evaluation
+# Evaluates the long-context model (RoPE scaling factor 2, seq_len 4096, EFFICIENT_ATTENTION,
+# KV cache, prefill/decode benchmark, VRAM/RAM/throughput).
+task: long_context
+checkpoint: checkpoints/dense_129m_best.pt
+config: config/dense_129m_lc4096.yaml
+eval:
+  seq_len: 4096
+  n_samples: 5
+  data: data/tokenized/eval.pt
+  prefill_len: 512
+  n_decode: 10

@@ -1,0 +1,8 @@
+{
+  "task": "post_eval",
+  "status": "FAIL",
+  "start_time": "2026-11-28T10:38:24Z",
+  "end_time": "2026-11-28T10:38:24Z",
+  "log": "experiment_results/post_eval/run.log",
+  "exit_code": 2
+}

@@ -1,0 +1,287 @@
+============================================================
+PILOT START  Sun Nov 22 06:33:40 PM +07 2026  config=dense
+container: dutai-llm | output: results/benchmark
+============================================================
+
+=== STEP 0: GPU detection ===
+{
+  "timestamp": "2026-11-22 11:33:41 +0000",
+  "torch": "2.15.0+rocm10.2.0",
+  "hip": "7.17.26434",
+  "cuda_available": true,
+  "device_count": 3,
+  "devices": [
+    {
+      "index": 0,
+      "name": "AMD Radeon RX 9060 XT",
+      "cus": 16,
+      "vram_total_gb": 17.1,
+      "vram_free_gb": 16.54,
+      "vram_used_gb": 0.55,
+      "is_dgpu": true,
+      "matmul_backward": "ok"
+    },
+    {
+      "index": 1,
+      "name": "AMD Radeon RX 9060 XT",
+      "cus": 16,
+      "vram_total_gb": 17.1,
+      "vram_free_gb": 16.54,
+      "vram_used_gb": 0.55,
+      "is_dgpu": true,
+      "matmul_backward": "ok"
+    },
+    {
+      "index": 2,
+      "name": "AMD Radeon Graphics",
+      "cus": 1,
+      "vram_total_gb": 7.88,
+      "vram_free_gb": 7.88,
+      "vram_used_gb": 0.01,
+      "is_dgpu": false,
+      "matmul_backward": "ok"
+    }
+  ],
+  "rocm_smi": [
+    {
+      "gpu": 0,
+      "total_gb": 17.095983104,
+      "used_gb": 0.546545664,
+      "free_gb": 16.55
+    },
+    {
+      "gpu": 1,
+      "total_gb": 17.095983104,
+      "used_gb": 0.550739968,
+      "free_gb": 16.55
+    },
+    {
+      "gpu": 2,
+      "total_gb": 0.536870912,
+      "used_gb": 0.050335744,
+      "free_gb": 0.49
+    }
+  ],
+  "ndgpu": 2,
+  "min_free_vram_gb": 16.54,
+  "ok": true,
+  "vram_sufficient_for_pilot": true
+}
+gpu_check: OK (min free VRAM 16.54 GB, threshold 8.0 GB)
+
+=== STEP 1: VRAM safety pre-check (threshold 8 GB) ===
+min free VRAM (GPU0, GPU1): 16.542334976 GB
+VRAM OK — proceeding
+
+=== STEP: smoke  Sun Nov 22 06:33:43 PM +07 2026 ===
+{
+  "mode": "smoke",
+  "config": "config/dense.yaml",
+  "model": {
+    "d_model": 768,
+    "n_layers": 8,
+    "n_heads": 12,
+    "n_kv_heads": 4,
+    "n_experts": 0,
+    "precision": "bf16",
+    "seq_len": 1024,
+    "batch_size": 8,
+    "grad_accum": 1,
+    "grad_checkpointing": true,
+    "params_total_m": 75.510528,
+    "params_active_m": 75.510528
+  },
+  "gpu": {
+    "name": "AMD Radeon RX 9060 XT",
+    "vram_total_gb": 17.095983104
+  },
+  "smoke": {
+    "loss": 10.563911437988281,
+    "loss_finite": true,
+    "step_time_s": 2.280369758605957,
+    "vram_peak_gb": 3.83801088,
+    "vram_reserved_gb": 5.024776192,
+    "ram_gb": 2.3777,
+    "errors": []
+  },
+  "ok": true
+}
+STEP smoke exit=0  Sun Nov 22 06:33:48 PM +07 2026
+
+=== STEP: warmup  Sun Nov 22 06:33:48 PM +07 2026 ===
+{
+  "mode": "warmup",
+  "config": "config/dense.yaml",
+  "model": {
+    "d_model": 768,
+    "n_layers": 8,
+    "n_heads": 12,
+    "n_kv_heads": 4,
+    "n_experts": 0,
+    "precision": "bf16",
+    "seq_len": 1024,
+    "batch_size": 8,
+    "grad_accum": 1,
+    "grad_checkpointing": true,
+    "params_total_m": 75.510528,
+    "params_active_m": 75.510528
+  },
+  "gpu": {
+    "name": "AMD Radeon RX 9060 XT",
+    "vram_total_gb": 17.095983104
+  },
+  "warmup": {
+    "steps": 100,
+    "errors": []
+  },
+  "ok": true
+}
+STEP warmup exit=0  Sun Nov 22 06:34:58 PM +07 2026
+
+=== STEP: benchmark_fp32  Sun Nov 22 06:34:58 PM +07 2026 ===
+{
+  "mode": "benchmark",
+  "config": "config/dense.yaml",
+  "model": {
+    "d_model": 768,
+    "n_layers": 8,
+    "n_heads": 12,
+    "n_kv_heads": 4,
+    "n_experts": 0,
+    "precision": "fp32",
+    "seq_len": 1024,
+    "batch_size": 8,
+    "grad_accum": 1,
+    "grad_checkpointing": true,
+    "params_total_m": 75.510528,
+    "params_active_m": 75.510528
+  },
+  "gpu": {
+    "name": "AMD Radeon RX 9060 XT",
+    "vram_total_gb": 17.095983104
+  },
+  "benchmark": {
+    "steps": 300,
+    "tokens_processed": 2457600,
+    "tokens_per_s": 8538.33061519732,
+    "step_time_mean_s": 0.9348342347145081,
+    "step_time_median_s": 0.9346979856491089,
+    "step_time_p95_s": 0.9361703872680665,
+    "step_time_min_s": 0.9333655834197998,
+    "step_time_max_s": 0.9370729923248291,
+    "loss_first": 8.904622077941895,
+    "loss_last": 4.053853511810303,
+    "loss_finite_all": true,
+    "vram_peak_gb": 5.479660032,
+    "vram_reserved_gb": 6.077546496,
+    "vram_host_peak_gb": null,
+    "ram_peak_gb": 1.732936,
+    "gpu_util_mean_pct": null,
+    "errors": []
+  },
+  "ok": true
+}
+STEP benchmark_fp32 exit=0  Sun Nov 22 06:40:37 PM +07 2026
+
+=== STEP: benchmark_bf16  Sun Nov 22 06:40:37 PM +07 2026 ===
+{
+  "mode": "benchmark",
+  "config": "config/dense.yaml",
+  "model": {
+    "d_model": 768,
+    "n_layers": 8,
+    "n_heads": 12,
+    "n_kv_heads": 4,
+    "n_experts": 0,
+    "precision": "bf16",
+    "seq_len": 1024,
+    "batch_size": 8,
+    "grad_accum": 1,
+    "grad_checkpointing": true,
+    "params_total_m": 75.510528,
+    "params_active_m": 75.510528
+  },
+  "gpu": {
+    "name": "AMD Radeon RX 9060 XT",
+    "vram_total_gb": 17.095983104
+  },
+  "benchmark": {
+    "steps": 300,
+    "tokens_processed": 2457600,
+    "tokens_per_s": 12313.175639397721,
+    "step_time_mean_s": 0.6411025547981262,
+    "step_time_median_s": 0.641136646270752,
+    "step_time_p95_s": 0.6423588156700134,
+    "step_time_min_s": 0.6385536193847656,
+    "step_time_max_s": 0.6458978652954102,
+    "loss_first": 8.903852462768555,
+    "loss_last": 4.0540571212768555,
+    "loss_finite_all": true,
+    "vram_peak_gb": 4.4444544,
+    "vram_reserved_gb": 5.024776192,
+    "vram_host_peak_gb": null,
+    "ram_peak_gb": 2.378424,
+    "gpu_util_mean_pct": null,
+    "errors": []
+  },
+  "ok": true
+}
+STEP benchmark_bf16 exit=0  Sun Nov 22 06:44:34 PM +07 2026
+
+=== STEP: soak  Sun Nov 22 06:44:34 PM +07 2026 ===
+{
+  "mode": "soak",
+  "config": "config/dense.yaml",
+  "model": {
+    "d_model": 768,
+    "n_layers": 8,
+    "n_heads": 12,
+    "n_kv_heads": 4,
+    "n_experts": 0,
+    "precision": "bf16",
+    "seq_len": 1024,
+    "batch_size": 8,
+    "grad_accum": 1,
+    "grad_checkpointing": true,
+    "params_total_m": 75.510528,
+    "params_active_m": 75.510528
+  },
+  "gpu": {
+    "name": "AMD Radeon RX 9060 XT",
+    "vram_total_gb": 17.095983104
+  },
+  "soak": {
+    "steps": 4043,
+    "duration_min": 45.00087794065475,
+    "tokens_processed": 33120256,
+    "tokens_per_s": 12266.522153349955,
+    "step_time_median_s": 0.6413695812225342,
+    "step_time_p95_s": 0.6435206174850464,
+    "loss_first": 10.563911437988281,
+    "loss_last": 2.0609328746795654,
+    "loss_finite_all": true,
+    "vram_peak_gb": 4.4444544,
+    "vram_host_peak_gb": null,
+    "ram_peak_gb": 2.378768,
+    "ram_first_gb": 2.3417,
+    "ram_last_gb": 2.378768,
+    "gpu_util_mean_pct": null,
+    "speed_drift_first20_vs_last20": -0.05361395715890627,
+    "errors": []
+  },
+  "ok": true
+}
+STEP soak exit=0  Sun Nov 22 07:29:36 PM +07 2026
+
+=== STEP 7: Markdown report ===
+report saved: results/benchmark/REPORT.md
+
+============================================================
+PILOT DONE  Sun Nov 22 07:29:36 PM +07 2026
+Reports: results/benchmark/
+  - results/benchmark/REPORT.md            (summary)
+  - results/benchmark/gpu_check.json
+  - results/benchmark/pilot_dense_*_*.json / .jsonl
+  - results/benchmark/orchestrator_dense_20261122_183340.log  (full log)
+Check completion:  ls -la results/benchmark/ | grep dense  &&  cat results/benchmark/REPORT.md
+============================================================

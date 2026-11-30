@@ -1,0 +1,72 @@
+# Dense 129M — LONG-CONTEXT FINE-TUNE (2x: 2048 -> 4096)
+#
+# Purpose: extend the trained dense_129m_best (global step 118000, 1.45B tokens)
+# to a 4096 context using RoPE Base-Frequency Scaling (theta * 2.0).
+#
+# This is a NEW config. It does NOT modify config/dense_129m.yaml or any
+# checkpoint. The fine-tune writes to a NEW prefix (dense_129m_lc4096).
+#
+# Method (per approved plan — ONE method only, base-frequency scaling):
+#   - rope_ext_factor: 2.0  (theta' = theta * 2; low-freq band unchanged,
+#     high-freq compressed — a 2x context extension)
+#   - rope_interpolation: false  (NOT position interpolation)
+#   - The RoPE extension is applied to the model BEFORE fine-tuning (the model
+#     is trained at 4096 with the extended RoPE, so it learns to use the extra
+#     context).
+#
+# Fine-tune budget (per approved plan):
+#   - total_steps: 15000 (finetune steps; the LR scheduler + limit use
+#     finetune_step = global_step - step_offset)
+#   - step_offset: 118000 (the global step of dense_129m_best)
+#   - resume: checkpoints/dense_129m_best.pt
+#   - FRESH LR schedule: warmup 500 + cosine decay over the 15000-step budget
+#     (a gentle fine-tune LR, half the pretraining peak)
+#   - early_stopping: false (run the full 15000-step budget)
+#
+# VRAM safety (per approved plan — pilot first):
+#   - seq_len 4096 is 4x the pretraining 1024. batch_size=1 (conservative) for
+#     the pilot; grad_checkpointing ON. Measure peak VRAM before the full run.
+#
+#   tokens_per_optimizer_step = batch_size x seq_len = 1 x 4096 = 4096
+#   15000 steps x 4096 = 61.4M tokens (a small fraction of the 1.57B corpus)
+model:
+  d_model: 768
+  n_layers: 12
+  n_heads: 12
+  n_kv_heads: 4
+  head_dim: 64
+  intermediate_size: 3072
+  vocab_size: 32768
+  max_context: 4096
+  rope_theta: 10000.0
+  rope_ext_factor: 2.0
+  rope_interpolation: false
+  tie_weights: true
+  n_experts: 0
+  expert_intermediate_size: 1024
+  top_k: 2
+  aux_loss_coef: 0.01
+train:
+  train_bin: data/tokenized/train.bin
+  val_bin: data/tokenized/val.bin
+  seq_len: 4096
+  batch_size: 1
+  grad_accum_steps: 1
+  lr: 0.00005
+  min_lr: 0.000005
+  warmup_steps: 500
+  total_steps: 100
+  weight_decay: 0.1
+  beta1: 0.9
+  beta2: 0.95
+  grad_clip: 1.0
+  precision: bf16
+  grad_checkpointing: true
+  log_interval: 10
+  val_interval: 1000
+  ckpt_interval: 2500
+  ckpt_dir: checkpoints
+  log_dir: logs
+  resume: checkpoints/dense_129m_best.pt
+  step_offset: 118000
+  early_stopping: false

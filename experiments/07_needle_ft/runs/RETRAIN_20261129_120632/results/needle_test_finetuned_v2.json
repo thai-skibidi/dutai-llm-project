@@ -1,0 +1,60 @@
+{
+  "checkpoint": "experiments/07_needle_ft/runs/RETRAIN_20261129_120632/checkpoints/needle_ft_v2.pt",
+  "n": 400,
+  "n_correct": 378,
+  "accuracy": 0.945,
+  "by_length": {
+    "512": {
+      "correct": 94,
+      "n": 100,
+      "accuracy": 0.94
+    },
+    "1024": {
+      "correct": 95,
+      "n": 100,
+      "accuracy": 0.95
+    },
+    "2048": {
+      "correct": 95,
+      "n": 100,
+      "accuracy": 0.95
+    },
+    "4096": {
+      "correct": 94,
+      "n": 100,
+      "accuracy": 0.94
+    }
+  },
+  "by_depth": {
+    "0.1": {
+      "correct": 76,
+      "n": 80,
+      "accuracy": 0.95
+    },
+    "0.25": {
+      "correct": 75,
+      "n": 80,
+      "accuracy": 0.9375
+    },
+    "0.5": {
+      "correct": 75,
+      "n": 80,
+      "accuracy": 0.9375
+    },
+    "0.75": {
+      "correct": 76,
+      "n": 80,
+      "accuracy": 0.95
+    },
+    "0.9": {
+      "correct": 76,
+      "n": 80,
+      "accuracy": 0.95
+    }
+  },
+  "inference_time_s": 103.61936688423157,
+  "max_new_tokens": 16,
+  "scoring": "substring (code in generated text)",
+  "errors": [],
+  "saved_at": "2026-11-29 14:26:41"
+}

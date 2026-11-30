@@ -1,0 +1,24 @@
+[
+  {
+    "rank": 0,
+    "gpu": "AMD Radeon RX 9060 XT",
+    "loss": 10.597206115722656,
+    "loss_finite": true,
+    "grad_norm": 11.920936499907736,
+    "grad_finite": true,
+    "optimizer_step_applied": true,
+    "step_time_ms": 584.47802734375,
+    "vram_peak_gb": 2.091
+  },
+  {
+    "rank": 1,
+    "gpu": "AMD Radeon RX 9060 XT",
+    "loss": 10.652212142944336,
+    "loss_finite": true,
+    "grad_norm": 11.920936499907736,
+    "grad_finite": true,
+    "optimizer_step_applied": true,
+    "step_time_ms": 583.982177734375,
+    "vram_peak_gb": 2.091
+  }
+]

@@ -1,0 +1,97 @@
+=== A. PREFLIGHT (2026-11-28T09:56:48Z) ===
+Docker daemon: OK
+dutai-llm: running
+
+GPU free VRAM check (need >= 12GB on each GPU):
+  GPU[0]		: VRAM Total Memory (B): 17095983104
+  GPU[0]		: VRAM Total Used Memory (B): 546492416
+  GPU[1]		: VRAM Total Memory (B): 17095983104
+  GPU[1]		: VRAM Total Used Memory (B): 550686720
+  GPU0: free 16GB
+  GPU1: free 16GB
+Preflight: PASS
+
+=== B. C1: SDPA BACKEND VERIFICATION ===
+=== SDPA BACKEND VERIFICATION ===
+PyTorch: 2.15.0+rocm10.2.0
+ROCm/HIP: 7.17.26434
+GPU: AMD Radeon RX 9060 XT
+Capability: (12, 0)
+TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL=1
+
+Config: B=1, Q heads=12, KV heads=4, seq=4096, head_dim=64, n_rep=3
+
+Original K: shape=[1, 4, 4096, 64], nbytes=2.10 MB
+Expanded K: shape=[1, 12, 4096, 64], nbytes=6.29 MB
+Memory delta (K+V): 8.39 MB
+
+GQA mapping: PASS
+
+=== Forcing EFFICIENT_ATTENTION (no MATH fallback) ===
+Forward: OK, out shape=[1, 12, 4096, 64], dtype=torch.bfloat16
+Output: finite (no NaN/Inf)
+Backward: OK
+Gradients: finite (no NaN/Inf)
+
+RESULT: PASS — EFFICIENT_ATTENTION ran (no MATH fallback)
+C1 exit code: 0
+
+=== C. C2: FULL-MODEL MEMORY VERIFICATION ===
+=== FULL-MODEL MEMORY VERIFICATION ===
+PyTorch: 2.15.0+rocm10.2.0
+ROCm/HIP: 7.17.26434
+GPU: AMD Radeon RX 9060 XT
+TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL=1
+
+Loading checkpoints/dense_129m_best.pt...
+Checkpoint loaded: global_step=118000, tokens=1449984000
+
+Model created: 129.0M params
+  d_model=768, n_layers=12, n_heads=12, n_kv_heads=4, head_dim=64
+
+Model moved to GPU (FP32 master weights, train mode) + checkpoint loaded
+
+Model parameter dtypes: {torch.float32} (should be {torch.float32})
+Model parameter devices: {device(type='cuda', index=0)} (should be {cuda:0})
+
+Optimizer created: AdamW (lr=5e-5, beta1=0.9, beta2=0.95, wd=0.1)
+
+=== Optimizer state device/dtype check (per-key, BEFORE training loop) ===
+  ... (0 total state entries)
+  (step on CPU is legitimate with capturable=False, fused=False — the training implementation's config)
+
+Baseline VRAM: allocated=1.55 GB, reserved=1.70 GB
+
+=== Running 5 iterations (forward, loss, backward, optimizer step) ===
+=== (FP32 master weights + BF16 autocast, like the training implementation) ===
+  iter 1: loss=11.8668, grad_norm=141.3101, allocated=1.82 GB, reserved=6.65 GB
+  iter 2: loss=10.9946, grad_norm=36.3336, allocated=1.82 GB, reserved=7.18 GB
+  iter 3: loss=11.1053, grad_norm=72.3701, allocated=1.82 GB, reserved=7.18 GB
+  iter 4: loss=10.8895, grad_norm=27.8936, allocated=1.82 GB, reserved=7.18 GB
+  iter 5: loss=10.8711, grad_norm=25.1850, allocated=1.82 GB, reserved=7.18 GB
+
+=== Optimizer state dtype check ===
+Optimizer state dtypes: {torch.float32} (should be {torch.float32})
+
+Peak allocated VRAM: 1.82 GB
+Peak reserved VRAM: 7.18 GB
+Baseline allocated VRAM: 1.55 GB
+Delta (peak - baseline): 0.27 GB
+
+System RAM available: 9.83 GB
+
+=== Memory leak check ===
+Peak allocated VRAM: 1.82 GB
+Total VRAM: 17.10 GB
+Headroom: 15.28 GB
+Headroom OK (>= 1.0 GB)
+
+RESULT: PASS — full-model memory verification complete
+C2 exit code: 0
+
+=== D. REPORT SUMMARY ===
+Preflight: PASS
+C1 (SDPA backend): PASS
+C2 (full-model memory): PASS
+OVERALL: PASS
+Report: reports/lc_verification_20261128_095648.log

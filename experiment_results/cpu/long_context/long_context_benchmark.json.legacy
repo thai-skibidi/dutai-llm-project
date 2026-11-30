@@ -1,0 +1,58 @@
+{
+  "benchmark": "long_context",
+  "device": "cpu",
+  "dtype": "torch.float32",
+  "checkpoint": "/workspace/checkpoints/dense_129m_lc4096_final.pt",
+  "max_new_tokens": 16,
+  "repeats": 1,
+  "ppl_samples": 4,
+  "context_lengths": [
+    512,
+    1024,
+    2048,
+    4096
+  ],
+  "timestamp": "2026-11-29T17:05:15+0000",
+  "results": [
+    {
+      "context_length": 512,
+      "ppl": 2.49959603240062,
+      "prefill_latency_s": 3.9416582159901736,
+      "generation_latency_s": 9.424924235005165,
+      "n_new_tokens": 16,
+      "gen_tokens_per_s": 1.6976263788492123,
+      "n_repeats": 1,
+      "peak_rss_gb": 2.639354705810547
+    },
+    {
+      "context_length": 1024,
+      "ppl": 2.488708352362739,
+      "prefill_latency_s": 28.69373765400087,
+      "generation_latency_s": 21.62846932199318,
+      "n_new_tokens": 16,
+      "gen_tokens_per_s": 0.7397657116553412,
+      "n_repeats": 1,
+      "peak_rss_gb": 2.639354705810547
+    },
+    {
+      "context_length": 2048,
+      "ppl": 2.2565911323235994,
+      "prefill_latency_s": 16.25913274900813,
+      "generation_latency_s": 11.500499740999658,
+      "n_new_tokens": 16,
+      "gen_tokens_per_s": 1.391243890294565,
+      "n_repeats": 1,
+      "peak_rss_gb": 2.639354705810547
+    },
+    {
+      "context_length": 4096,
+      "ppl": 2.215395660812601,
+      "prefill_latency_s": 12.833661378987017,
+      "generation_latency_s": 17.024087012992823,
+      "n_new_tokens": 16,
+      "gen_tokens_per_s": 0.9398448203294992,
+      "n_repeats": 1,
+      "peak_rss_gb": 2.8857421875
+    }
+  ]
+}

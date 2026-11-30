@@ -1,0 +1,52 @@
+[
+  {
+    "name": "Dense vs MoE4",
+    "status": "SUPERSEDED",
+    "details": "Superseded by fair CPU re-benchmark: sampled PPL 3.8423 (Dense) vs 4.0513 (MoE-4), +5.44%"
+  },
+  {
+    "name": "Baseline Test PPL",
+    "status": "NOT RUN",
+    "details": "No result file found"
+  },
+  {
+    "name": "LC4096 Test PPL",
+    "status": "PASS",
+    "details": "TinyStories Test PPL = 3.480"
+  },
+  {
+    "name": "NIAH baseline",
+    "status": "PASS",
+    "details": "accuracy=0.0, n=20, correct=0, wrong=20"
+  },
+  {
+    "name": "NIAH post-SFT",
+    "status": "SUPERSEDED",
+    "details": "Superseded by Needle-FT v2 (official): Track B 378/400 = 94.5% sample-level, 17/20 = 85% code-level"
+  },
+  {
+    "name": "Long-context benchmark",
+    "status": "SUPERSEDED",
+    "details": "Superseded by CPU long-context benchmark: 4-window sampled PPL 3.1505 (L=4096) to 3.7498 (L=512)"
+  },
+  {
+    "name": "Baseline INT8",
+    "status": "PASS",
+    "details": "Weight-tensor payload compression (NOT INT8 inference acceleration)"
+  },
+  {
+    "name": "LC4096 INT8",
+    "status": "SUPERSEDED",
+    "details": "Superseded: LC4096 INT8 completed, 4.0x payload, PPL +0.023% on 8192 test tokens"
+  },
+  {
+    "name": "SFT training",
+    "status": "NOT RUN",
+    "details": "SFT checkpoint not yet created (out of scope: no retraining)"
+  },
+  {
+    "name": "Post-evaluation",
+    "status": "STALE",
+    "details": "Prior run exited code 2; not part of current verified results"
+  }
+]

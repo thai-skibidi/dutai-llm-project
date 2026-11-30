@@ -1,0 +1,40 @@
+BENCHMARK FAILED:
+Traceback (most recent call last):
+  File "/workspace/src/eval/bench_kv_cache.py", line 389, in <module>
+    main()
+  File "/workspace/src/eval/bench_kv_cache.py", line 297, in main
+    _ = generate_timed(model, mcfg, prompt, max_new, use_cache, device, dtype, timer)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/src/eval/bench_kv_cache.py", line 152, in generate_timed
+    next_id, dt = timer.region(decode)
+                  ^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/src/eval/bench_kv_cache.py", line 96, in region
+    out = fn()
+          ^^^^
+  File "/workspace/src/eval/bench_kv_cache.py", line 146, in decode
+    lg, _ = model(tok_in, kv_cache=caches, start_pos=pos)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/torch/nn/modules/module.py", line 1787, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/torch/nn/modules/module.py", line 1798, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/src/model/model.py", line 41, in forward
+    h = self.embed(input_ids)
+        ^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/torch/nn/modules/module.py", line 1787, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/torch/nn/modules/module.py", line 1798, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/torch/nn/modules/sparse.py", line 189, in forward
+    return F.embedding(
+           ^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/torch/nn/functional.py", line 2621, in embedding
+    return torch.embedding(weight, input, padding_idx, scale_grad_by_freq, sparse)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+torch.AcceleratorError: CUDA error: no kernel image is available for execution on the device
+Search for `hipErrorNoBinaryForGpu' in https://rocm.docs.amd.com/projects/HIP/en/latest/index.html for more information.
+Device-side assertion tracking was not enabled by user.

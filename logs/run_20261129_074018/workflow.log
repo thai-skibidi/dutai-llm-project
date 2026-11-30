@@ -1,0 +1,30 @@
+=== DUTAI LLM — Remaining Experiments Workflow ===
+Run directory: logs/run_20261129_074018
+
+=== Phase 1: Preflight ===
+  Checking GPU VRAM...
+  GPU0: Total = 15 GiB, Used = 0 GiB, Free = 15 GiB
+  GPU1: Total = 15 GiB, Used = 0 GiB, Free = 15 GiB
+  Checking RAM...
+  RAM available: 12 GB
+  Checking disk...
+  Disk available: 522 GB
+  Checking checkpoints...
+  checkpoints/dense_129m_lc4096_final.pt (exists)
+  checkpoints/dense_129m_best.pt (exists)
+  checkpoints/dense_129m_best_int8.pt (exists)
+  Checking dataset and tokenizer...
+  data/sft/sft_train.bin (exists)
+  data/sft/sft_train_meta.json (exists)
+  data/tokenizer/tokenizer.json (exists)
+  data/corpus/val.txt (exists)
+  Preflight: PASS
+
+=== Phase 2: SFT Smoke Test ===
+  Smoke test: PASS
+
+=== Phase 3: SFT Training ===
+  Running SFT training (100 optimizer steps)...
+  SFT training: FAIL (exit 1)
+
+=== WORKFLOW ABORTED (SFT training FAIL) ===

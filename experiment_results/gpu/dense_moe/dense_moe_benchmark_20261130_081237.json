@@ -1,0 +1,77 @@
+{
+  "benchmark": "dense_moe_fair",
+  "benchmark_version": "3.0",
+  "methodology_version": "sequential-memory-v1 (each model loaded, benchmarked, freed in turn; isolated per-model peak VRAM; same tokenizer/data/seq-len/decoding/dtype)",
+  "device": "cuda",
+  "dtype": "torch.bfloat16",
+  "dense_ckpt": "/workspace/checkpoints/dense_129m_best.pt",
+  "moe_ckpt": "/workspace/checkpoints/moe4_best.pt",
+  "seq_len": 512,
+  "max_new_tokens": 16,
+  "repeats": 3,
+  "sequential": true,
+  "expert_utilization_note": "expert_utilization_mean_per_expert is a SINGLE-forward-pass proxy (one 512-token prompt), NOT a per-expert balance proof. Authoritative per-expert utilization is from the full training log (logs/moe4.jsonl): 25.21/25.25/24.80/24.73% (9,827 records x 8 layers = 78,616 samples/expert).",
+  "dense_config": {
+    "d_model": 768,
+    "n_layers": 12,
+    "n_experts": 0,
+    "top_k": 2,
+    "max_context": 2048
+  },
+  "moe_config": {
+    "d_model": 768,
+    "n_layers": 8,
+    "n_experts": 4,
+    "top_k": 2,
+    "max_context": 2048
+  },
+  "torch_version": "2.15.0+rocm10.2.0",
+  "python_version": "3.12.3",
+  "gpu_name": "AMD Radeon RX 9060 XT",
+  "gpu_count": 3,
+  "rocm_version": "7.17.26434",
+  "comparison_name": "CUDA comparison under identical inference conditions",
+  "fairness_note": "Dense (12L, 1.57B tok) vs MoE-4 (8L, 1.13B tok): different layer counts and token budgets \u2014 NOT a fully equal comparison. Measured sequentially (each model loaded, benchmarked, and freed in turn) so the peak VRAM is the isolated per-model footprint. Measured on CUDA. MoE inference is slower in the current implementation; Python-level expert dispatch, dynamic indexing and possible synchronization are plausible contributors, but their individual impact has not yet been profiled.",
+  "timestamp": "2026-11-30T08:12:43+0000",
+  "results": [
+    {
+      "model": "dense_129m",
+      "n_params_m": 128.994048,
+      "ppl": 3.840886214504188,
+      "inference_latency_s": 0.08866092698493351,
+      "tokens_per_s": 180.46280976420357,
+      "n_repeats": 3,
+      "peak_vram_allocated_gb": 0.346333184,
+      "config": {
+        "d_model": 768,
+        "n_layers": 12,
+        "n_experts": 0,
+        "top_k": 2,
+        "max_context": 2048
+      }
+    },
+    {
+      "model": "moe4",
+      "n_params_m": 113.28384,
+      "ppl": 4.044916621232056,
+      "inference_latency_s": 0.11852589033272427,
+      "tokens_per_s": 134.99160356513684,
+      "n_repeats": 3,
+      "peak_vram_allocated_gb": 0.308576256,
+      "config": {
+        "d_model": 768,
+        "n_layers": 8,
+        "n_experts": 4,
+        "top_k": 2,
+        "max_context": 2048
+      },
+      "aux_loss": 0.08019313961267471,
+      "expert_utilization_mean_per_expert": [
+        0.25244140625,
+        0.251953125,
+        0.249755859375,
+        0.2467041015625
+      ]
+    }
+  ]
+}

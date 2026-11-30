@@ -1,0 +1,10 @@
+### test_niah.py
+  base scaling factor=2.0 semantics  PASS
+  interpolation factor=2.0 semantics  PASS
+  factor semantics differ between methods  PASS
+  apply_rope_extension on model  PASS
+  prompt truncation detected -> invalid  PASS
+  needle present in input (valid cases)  PASS
+  status distinction correct/wrong/invalid  PASS
+NIAH: all tests passed
+exit=0

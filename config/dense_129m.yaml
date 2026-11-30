@@ -1,0 +1,57 @@
+# Dense 129M — the project's intended target architecture
+# (per MODEL_129M_ARCHITECTURE_PLAN.md, section 1).
+#
+# This is a NEW config. It does NOT modify config/dense.yaml (75.51M),
+# config/moe4.yaml, or config/moe8.yaml.
+#
+# Architecture: 12L, D768, 12Q/4KV (GQA n_rep=3), head_dim 64, SwiGLU
+# intermediate 3072, vocab 32768, tied embeddings, dense FFN (no MoE).
+# Expected parameter count: 128,994,048 (verified on CPU before GPU use).
+#
+# OFFICIAL RUN: local_batch_size=6 — MEASURED safe (DDP bs6 pilot 2026-11-23,
+# run gpu-pilot-20261123-192410: peak 12.08 GiB allocated / 12.45 GiB reserved
+# per GPU on 15.92 GiB, 18/18 steps, PASS). bf16, gradient checkpointing ON.
+#
+#   global_batch_size        = local_batch_size x world_size x grad_accum_steps
+#                             = 6 x 2 x 1 = 12
+#   tokens_per_optimizer_step = global_batch_size x sequence_length
+#                             = 12 x 1024 = 12,288
+model:
+  d_model: 768
+  n_layers: 12
+  n_heads: 12
+  n_kv_heads: 4
+  head_dim: 64
+  intermediate_size: 3072
+  vocab_size: 32768
+  max_context: 2048
+  rope_theta: 10000.0
+  rope_ext_factor: 1.0
+  rope_interpolation: false
+  tie_weights: true
+  n_experts: 0
+  expert_intermediate_size: 1024
+  top_k: 2
+  aux_loss_coef: 0.01
+train:
+  train_bin: data/tokenized/train.bin
+  val_bin: data/tokenized/val.bin
+  seq_len: 1024
+  batch_size: 6
+  grad_accum_steps: 1
+  lr: 0.0001
+  min_lr: 0.00001
+  warmup_steps: 10498
+  total_steps: 209952
+  weight_decay: 0.1
+  beta1: 0.9
+  beta2: 0.95
+  grad_clip: 1.0
+  precision: bf16
+  grad_checkpointing: true
+  log_interval: 10
+  val_interval: 2000
+  ckpt_interval: 5000
+  ckpt_dir: checkpoints
+  log_dir: logs
+  resume: checkpoints/dense_129m_step110000.pt

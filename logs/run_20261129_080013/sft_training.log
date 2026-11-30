@@ -1,0 +1,11 @@
+dataset check: train=76950 tokens, val=76950 tokens (metadata OK)
+Resuming from checkpoints/dense_129m_lc4096_final.pt at step 133000 (tokens 1572864000)
+train tokens=76950 blocks=150
+val tokens=76950 blocks=150
+global batch=2 seq_len=512 precision=bf16
+params: total=129.0M active=129.0M
+restored: global_step=133000 finetune_step=0 tokens=0 sampler_epoch=0 best_val=None
+NaN/Inf detected at step 133001: loss=nan, grad_norm=0.0 — skipping optimizer step; saving checkpoint with last valid state
+checkpoint (last valid state) saved: checkpoints/dense_129m_lc4096_sft_step133000.pt
+FINAL checkpoint saved: checkpoints/dense_129m_lc4096_sft_final.pt
+training finished: reason=nan_inf step=133000 tokens=0 best_val=None

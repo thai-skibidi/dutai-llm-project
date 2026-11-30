@@ -1,0 +1,19 @@
+### test_quant.py
+test_roundtrip_error_bound:
+  roundtrip: max_err=3.589e-04, bound=3.593e-04  PASS
+test_per_channel_scale:
+  per-channel scale  PASS
+test_save_load_equivalence:
+  save/load equivalence  PASS
+test_size_reduction:
+  size reduction: ratio=0.2507 (int8+scale vs fp32)  PASS
+test_determinism:
+  determinism  PASS
+test_passthrough_bitwise:
+  passthrough bitwise  PASS
+test_zero_row_edge_case:
+  zero-row edge case  PASS
+test_checkpoint_pipeline:
+  checkpoint pipeline: size_ratio=0.2835, max_err=2.856e-04, mean_err=8.857e-05  PASS
+quant: all tests passed
+exit=0

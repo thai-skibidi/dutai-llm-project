@@ -1,0 +1,63 @@
+# Dense 129M — SFT (Supervised Fine-Tuning) for instruction following
+#
+# Purpose: fine-tune the LC4096 final checkpoint on a small instruction/response
+# dataset to improve instruction-following capability.
+#
+# This is a NEW config. It does NOT modify config/dense_129m_lc4096.yaml or any
+# checkpoint. The SFT writes to a NEW prefix (dense_129m_lc4096_sft).
+#
+# Method:
+#   - resume: checkpoints/dense_129m_lc4096_final.pt (the LC4096 final checkpoint)
+#   - FRESH optimizer (AdamW, NOT restored from the checkpoint)
+#   - Loss masking: only the response tokens contribute to the loss
+#     (prompt tokens and padding tokens are masked with -100)
+#   - seq_len: 512 (short sequences for SFT)
+#   - total_steps: 100 (a short training)
+#   - lr: 1e-5 (a small learning rate for SFT)
+#
+# VRAM safety:
+#   - seq_len 512 is much shorter than the pretraining 4096. batch_size=1,
+#     grad_accum_steps=2. The peak VRAM should be well under 4 GB.
+model:
+  d_model: 768
+  n_layers: 12
+  n_heads: 12
+  n_kv_heads: 4
+  head_dim: 64
+  intermediate_size: 3072
+  vocab_size: 32768
+  max_context: 4096
+  rope_theta: 10000.0
+  rope_ext_factor: 2.0
+  rope_interpolation: false
+  tie_weights: true
+  n_experts: 0
+  expert_intermediate_size: 1024
+  top_k: 2
+  aux_loss_coef: 0.01
+train:
+  train_bin: data/sft/sft_train.bin
+  val_bin: data/sft/sft_train.bin
+  sft: true
+  sft_meta: data/sft/sft_train_meta.json
+  seq_len: 512
+  batch_size: 1
+  grad_accum_steps: 2
+  lr: 0.00001
+  min_lr: 0.000001
+  warmup_steps: 10
+  total_steps: 100
+  weight_decay: 0.1
+  beta1: 0.9
+  beta2: 0.95
+  grad_clip: 1.0
+  precision: bf16
+  grad_checkpointing: false
+  log_interval: 5
+  val_interval: 50
+  ckpt_interval: 100
+  ckpt_dir: checkpoints
+  log_dir: logs
+  resume: checkpoints/dense_129m_lc4096_final.pt
+  step_offset: 0
+  early_stopping: false

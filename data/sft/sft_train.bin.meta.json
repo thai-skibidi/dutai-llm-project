@@ -1,0 +1,7 @@
+{
+  "tokens": 76950,
+  "n_samples": 150,
+  "block_len": 513,
+  "seq_len": 512,
+  "source": "sft_train"
+}

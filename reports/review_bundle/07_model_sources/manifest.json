@@ -1,0 +1,34 @@
+{
+  "sources": {
+    "tinystories.tar": {
+      "docs": 0,
+      "chars": 0
+    },
+    "train-00000-of-00004-2d5a1467fff1081b.parquet": {
+      "docs": 509620,
+      "chars": 458001165
+    },
+    "train-00001-of-00004-5852b56a2bd28fd9.parquet": {
+      "docs": 472629,
+      "chars": 423958393
+    },
+    "train-00002-of-00004-a26307300439e943.parquet": {
+      "docs": 430634,
+      "chars": 378932520
+    },
+    "train-00003-of-00004-d243063613e5a057.parquet": {
+      "docs": 386322,
+      "chars": 341769119
+    }
+  },
+  "excluded_from_training": [
+    "validation-00000-of-00001-869c898b519ad725.parquet"
+  ],
+  "total_docs": 1799205,
+  "train_docs": 1781213,
+  "val_docs": 17992,
+  "total_chars": 1602661197,
+  "min_doc_chars": 200,
+  "dedup": "sha1 exact-match",
+  "split": "val_frac=0.01, seed=42"
+}

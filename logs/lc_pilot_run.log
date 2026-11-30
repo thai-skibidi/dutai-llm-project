@@ -1,0 +1,77 @@
+==============================================================
+LC PILOT START: 2026-11-28T15:27:03Z
+==============================================================
+--- GPU VRAM check (rocm-smi) ---
+  GPU[0]		: VRAM Total Memory (B): 17095983104
+  GPU[0]		: VRAM Total Used Memory (B): 546480128
+  GPU[1]		: VRAM Total Memory (B): 17095983104
+  GPU[1]		: VRAM Total Used Memory (B): 550674432
+  free VRAM: GPU0=16GB GPU1=16GB (need >= 12GB on GPU0)
+  host RAM available: 12GB (need >= 4GB)
+resource gate: PASS
+
+--- running 100-step pilot (this is the long part) ---
+free VRAM (cuda:0): 16.54 GB (need >= 12.0 GB)
+pilot prefix: dense_129m_lc4096_pilot (log: logs/dense_129m_lc4096_pilot.jsonl, ckpt: checkpoints/dense_129m_lc4096_pilot_*.pt)
+preflight collision check: PASS (no existing pilot output paths)
+Resuming from checkpoints/dense_129m_best.pt at step 118000 (tokens 1449984000)
+train tokens=387626502 blocks=94612
+val tokens=3886630 blocks=948
+global batch=2 seq_len=4096 precision=bf16
+params: total=129.0M active=129.0M
+restored: global_step=118000 finetune_step=0 tokens=1449984000 sampler_epoch=3 best_val=1.2394388866877972
+{"step": 118010, "finetune_step": 10, "loss": 1.9849850296974183, "aux": 0.0, "lr": 1e-06, "tok_s": 116869097.09731923, "step_time_s": 0.6508783578872681, "tokens_seen": 1450065920, "vram_gb": 6.49804288, "ram_gb": 3.726596, "data_wait_s": 0.00017676353454589843}
+{"step": 118020, "finetune_step": 20, "loss": 1.9475291550159455, "aux": 0.0, "lr": 2e-06, "tok_s": 81499329.39764005, "step_time_s": 0.5385271310806274, "tokens_seen": 1450147840, "vram_gb": 6.49804288, "ram_gb": 3.726604, "data_wait_s": 0.0001940488815307617}
+{"step": 118030, "finetune_step": 30, "loss": 1.8727805078029633, "aux": 0.0, "lr": 3e-06, "tok_s": 62530347.101068124, "step_time_s": 0.5395298480987549, "tokens_seen": 1450229760, "vram_gb": 6.49804288, "ram_gb": 3.726612, "data_wait_s": 0.00018913745880126952}
+{"step": 118040, "finetune_step": 40, "loss": 1.7527378976345063, "aux": 0.0, "lr": 4e-06, "tok_s": 50701799.97194228, "step_time_s": 0.5411975383758545, "tokens_seen": 1450311680, "vram_gb": 6.49804288, "ram_gb": 3.726612, "data_wait_s": 0.0001474618911743164}
+{"step": 118050, "finetune_step": 50, "loss": 1.6196752846240998, "aux": 0.0, "lr": 5e-06, "tok_s": 42600490.29954403, "step_time_s": 0.5441349506378174, "tokens_seen": 1450393600, "vram_gb": 6.49804288, "ram_gb": 3.726616, "data_wait_s": 0.00018978118896484375}
+{"step": 118060, "finetune_step": 60, "loss": 1.52956480383873, "aux": 0.0, "lr": 6e-06, "tok_s": 36748850.99082469, "step_time_s": 0.5423189163208008, "tokens_seen": 1450475520, "vram_gb": 6.49804288, "ram_gb": 3.72662, "data_wait_s": 0.00016443729400634767}
+{"step": 118070, "finetune_step": 70, "loss": 1.3949325859546662, "aux": 0.0, "lr": 7e-06, "tok_s": 32306406.859520033, "step_time_s": 0.54297034740448, "tokens_seen": 1450557440, "vram_gb": 6.49804288, "ram_gb": 3.726632, "data_wait_s": 0.00014886856079101562}
+{"step": 118080, "finetune_step": 80, "loss": 1.3185288071632386, "aux": 0.0, "lr": 8e-06, "tok_s": 28823370.768136583, "step_time_s": 0.5428243398666381, "tokens_seen": 1450639360, "vram_gb": 6.49804288, "ram_gb": 3.726632, "data_wait_s": 0.00016167163848876954}
+{"step": 118090, "finetune_step": 90, "loss": 1.2784833014011383, "aux": 0.0, "lr": 9e-06, "tok_s": 26014414.63294152, "step_time_s": 0.5437146186828613, "tokens_seen": 1450721280, "vram_gb": 6.49804288, "ram_gb": 3.726632, "data_wait_s": 0.00016021728515625}
+{"step": 118100, "finetune_step": 100, "loss": 1.289065408706665, "aux": 0.0, "lr": 1e-05, "tok_s": 23703728.725552786, "step_time_s": 0.5439273595809937, "tokens_seen": 1450803200, "vram_gb": 6.49804288, "ram_gb": 3.726632, "data_wait_s": 0.00016117095947265625}
+FINAL checkpoint saved: checkpoints/dense_129m_lc4096_pilot_final.pt
+
+=== PILOT DONE: reason=completed steps=118100 wall=64.4s ===
+
+=== PILOT SUMMARY ===
+  pilot_steps: 100
+  n_log_records: 10
+  peak_vram_gb: 6.5
+  avg_s_per_step: 0.542
+  avg_s_per_step_note: mean of per-group (log_interval=10) averages; first group (warmup) excluded
+  avg_host_ram_gb: 3.73
+  swap_used_gb: 0.0
+  pilot_wall_s: 64.4
+  final_step: 118100
+  stop_reason: completed
+  est_full_15000_steps_hours: 2.3
+  est_full_15000_steps_days: 0.09
+
+wrote logs/lc_pilot_summary.json
+
+--- post-run GPU VRAM (rocm-smi) ---
+  GPU[0]		: VRAM Total Memory (B): 17095983104
+  GPU[0]		: VRAM Total Used Memory (B): 3549601792
+  GPU[1]		: VRAM Total Memory (B): 17095983104
+  GPU[1]		: VRAM Total Used Memory (B): 550674432
+==============================================================
+PILOT DONE (exit 0). Summary in logs/lc_pilot_summary.json:
+{
+  "pilot_steps": 100,
+  "n_log_records": 10,
+  "peak_vram_gb": 6.5,
+  "avg_s_per_step": 0.542,
+  "avg_s_per_step_note": "mean of per-group (log_interval=10) averages; first group (warmup) excluded",
+  "avg_host_ram_gb": 3.73,
+  "swap_used_gb": 0.0,
+  "pilot_wall_s": 64.4,
+  "final_step": 118100,
+  "stop_reason": "completed",
+  "est_full_15000_steps_hours": 2.3,
+  "est_full_15000_steps_days": 0.09
+}RESULT=DONE (exit 0)
+NEXT: stop, restart LLM Radiance, return to Goal-mode with logs/lc_pilot_run.log
+DO NOT start the 15,000-step fine-tune.
+END: 2026-11-28T15:28:09Z
+==============================================================

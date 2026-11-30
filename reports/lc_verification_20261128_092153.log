@@ -1,0 +1,72 @@
+=== A. PREFLIGHT (2026-11-28T09:21:53Z) ===
+Docker daemon: OK
+dutai-llm: running
+
+GPU free VRAM check (need >= 12GB on each GPU):
+  GPU[0]		: VRAM Total Memory (B): 17095983104
+  GPU[0]		: VRAM Total Used Memory (B): 546480128
+  GPU[1]		: VRAM Total Memory (B): 17095983104
+  GPU[1]		: VRAM Total Used Memory (B): 550674432
+  GPU0: free 16GB
+  GPU1: free 16GB
+Preflight: PASS
+
+=== B. C1: SDPA BACKEND VERIFICATION ===
+=== SDPA BACKEND VERIFICATION ===
+PyTorch: 2.15.0+rocm10.2.0
+ROCm/HIP: 7.17.26434
+GPU: AMD Radeon RX 9060 XT
+Capability: (12, 0)
+TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL=1
+
+Config: B=1, Q heads=12, KV heads=4, seq=4096, head_dim=64, n_rep=3
+
+Original K: shape=[1, 4, 4096, 64], nbytes=2.10 MB
+Expanded K: shape=[1, 12, 4096, 64], nbytes=6.29 MB
+Memory delta (K+V): 8.39 MB
+
+GQA mapping: PASS
+
+=== Forcing EFFICIENT_ATTENTION (no MATH fallback) ===
+Forward: OK, out shape=[1, 12, 4096, 64], dtype=torch.bfloat16
+Output: finite (no NaN/Inf)
+Backward: OK
+Gradients: finite (no NaN/Inf)
+
+RESULT: PASS — EFFICIENT_ATTENTION ran (no MATH fallback)
+C1 exit code: 0
+
+=== C. C2: FULL-MODEL MEMORY VERIFICATION ===
+=== FULL-MODEL MEMORY VERIFICATION ===
+PyTorch: 2.15.0+rocm10.2.0
+ROCm/HIP: 7.17.26434
+GPU: AMD Radeon RX 9060 XT
+TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL=1
+
+Loading checkpoints/dense_129m_best.pt...
+Traceback (most recent call last):
+  File "/workspace/scripts/verify_full_model_memory.py", line 142, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/workspace/scripts/verify_full_model_memory.py", line 34, in main
+    ck = torch.load(ckpt_path, map_location="cpu", weights_only=False)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/torch/serialization.py", line 1616, in load
+    return _load(
+           ^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/torch/serialization.py", line 2260, in _load
+    result = unpickler.load()
+             ^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/torch/serialization.py", line 2249, in find_class
+    return super().find_class(mod_name, name)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ModuleNotFoundError: No module named 'src'
+RESULT: FAIL — ModuleNotFoundError: No module named 'src'
+C2 exit code: 1
+
+=== D. REPORT SUMMARY ===
+Preflight: PASS
+C1 (SDPA backend): PASS
+C2 (full-model memory): FAIL (exit 1)
+OVERALL: FAIL
+Report: reports/lc_verification_20261128_092153.log

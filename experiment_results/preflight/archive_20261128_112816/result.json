@@ -1,0 +1,8 @@
+{
+  "task": "preflight",
+  "status": "FAIL",
+  "start_time": "2026-11-28T11:09:40Z",
+  "end_time": "2026-11-28T11:09:41Z",
+  "log": "experiment_results/preflight/run.log",
+  "exit_code": 1
+}

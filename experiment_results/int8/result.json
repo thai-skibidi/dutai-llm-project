@@ -1,0 +1,8 @@
+{
+  "task": "int8",
+  "status": "PASS",
+  "start_time": "2026-11-28T14:19:20Z",
+  "end_time": "2026-11-28T14:19:28Z",
+  "log": "experiment_results/int8/run.log",
+  
+}

@@ -1,0 +1,329 @@
+{
+  "benchmark": "needle_ft_v2_error_collection",
+  "device": "cpu",
+  "checkpoint": "experiments/07_needle_ft/runs/RETRAIN_20261129_120632/checkpoints/needle_ft_v2.pt",
+  "n_samples": 400,
+  "n_correct": 378,
+  "accuracy": 0.945,
+  "max_new_tokens": 16,
+  "decoding": "greedy",
+  "scoring": "substring (code in generated text)",
+  "n_wrong": 22,
+  "wrong_cases": [
+    {
+      "sample_id": 56,
+      "context_length": 4096,
+      "needle_depth": 0.25,
+      "expected_code": "CODE-469144",
+      "generated_text": "CODE-463144<eos><eos><eos><eos><eos>",
+      "extracted_code": [
+        "CODE-463144"
+      ],
+      "exact_match": false,
+      "error_category": "wrong_code"
+    },
+    {
+      "sample_id": 102,
+      "context_length": 512,
+      "needle_depth": 0.5,
+      "expected_code": "CODE-955215",
+      "generated_text": "CODE-955212<eos><eos><eos><eos><eos><eos><eos>",
+      "extracted_code": [
+        "CODE-955212"
+      ],
+      "exact_match": false,
+      "error_category": "wrong_code"
+    },
+    {
+      "sample_id": 240,
+      "context_length": 512,
+      "needle_depth": 0.1,
+      "expected_code": "CODE-434333",
+      "generated_text": "CODE-455333<eos><eos><eos><eos><eos><eos>",
+      "extracted_code": [
+        "CODE-455333"
+      ],
+      "exact_match": false,
+      "error_category": "wrong_code"
+    },
+    {
+      "sample_id": 241,
+      "context_length": 512,
+      "needle_depth": 0.25,
+      "expected_code": "CODE-434333",
+      "generated_text": "CODE-455333<eos><eos><eos><eos><eos><eos>",
+      "extracted_code": [
+        "CODE-455333"
+      ],
+      "exact_match": false,
+      "error_category": "wrong_code"
+    },
+    {
+      "sample_id": 242,
+      "context_length": 512,
+      "needle_depth": 0.5,
+      "expected_code": "CODE-434333",
+      "generated_text": "CODE-455333<eos><eos><eos><eos><eos><eos>",
+      "extracted_code": [
+        "CODE-455333"
+      ],
+      "exact_match": false,
+      "error_category": "wrong_code"
+    },
+    {
+      "sample_id": 243,
+      "context_length": 512,
+      "needle_depth": 0.75,
+      "expected_code": "CODE-434333",
+      "generated_text": "CODE-455333<eos><eos><eos><eos><eos><eos>",
+      "extracted_code": [
+        "CODE-455333"
+      ],
+      "exact_match": false,
+      "error_category": "wrong_code"
+    },
+    {
+      "sample_id": 244,
+      "context_length": 512,
+      "needle_depth": 0.9,
+      "expected_code": "CODE-434333",
+      "generated_text": "CODE-455333<eos><eos><eos><eos><eos><eos>",
+      "extracted_code": [
+        "CODE-455333"
+      ],
+      "exact_match": false,
+      "error_category": "wrong_code"
+    },
+    {
+      "sample_id": 245,
+      "context_length": 1024,
+      "needle_depth": 0.1,
+      "expected_code": "CODE-434333",
+      "generated_text": "CODE-455333<eos><eos><eos><eos><eos><eos>",
+      "extracted_code": [
+        "CODE-455333"
+      ],
+      "exact_match": false,
+      "error_category": "wrong_code"
+    },
+    {
+      "sample_id": 246,
+      "context_length": 1024,
+      "needle_depth": 0.25,
+      "expected_code": "CODE-434333",
+      "generated_text": "CODE-455333<eos><eos><eos><eos><eos><eos>",
+      "extracted_code": [
+        "CODE-455333"
+      ],
+      "exact_match": false,
+      "error_category": "wrong_code"
+    },
+    {
+      "sample_id": 247,
+      "context_length": 1024,
+      "needle_depth": 0.5,
+      "expected_code": "CODE-434333",
+      "generated_text": "CODE-455333<eos><eos><eos><eos><eos><eos>",
+      "extracted_code": [
+        "CODE-455333"
+      ],
+      "exact_match": false,
+      "error_category": "wrong_code"
+    },
+    {
+      "sample_id": 248,
+      "context_length": 1024,
+      "needle_depth": 0.75,
+      "expected_code": "CODE-434333",
+      "generated_text": "CODE-455333<eos><eos><eos><eos><eos><eos>",
+      "extracted_code": [
+        "CODE-455333"
+      ],
+      "exact_match": false,
+      "error_category": "wrong_code"
+    },
+    {
+      "sample_id": 249,
+      "context_length": 1024,
+      "needle_depth": 0.9,
+      "expected_code": "CODE-434333",
+      "generated_text": "CODE-455333<eos><eos><eos><eos><eos><eos>",
+      "extracted_code": [
+        "CODE-455333"
+      ],
+      "exact_match": false,
+      "error_category": "wrong_code"
+    },
+    {
+      "sample_id": 250,
+      "context_length": 2048,
+      "needle_depth": 0.1,
+      "expected_code": "CODE-434333",
+      "generated_text": "CODE-455333<eos><eos><eos><eos><eos><eos>",
+      "extracted_code": [
+        "CODE-455333"
+      ],
+      "exact_match": false,
+      "error_category": "wrong_code"
+    },
+    {
+      "sample_id": 251,
+      "context_length": 2048,
+      "needle_depth": 0.25,
+      "expected_code": "CODE-434333",
+      "generated_text": "CODE-455333<eos><eos><eos><eos><eos><eos>",
+      "extracted_code": [
+        "CODE-455333"
+      ],
+      "exact_match": false,
+      "error_category": "wrong_code"
+    },
+    {
+      "sample_id": 252,
+      "context_length": 2048,
+      "needle_depth": 0.5,
+      "expected_code": "CODE-434333",
+      "generated_text": "CODE-455333<eos><eos><eos><eos><eos><eos>",
+      "extracted_code": [
+        "CODE-455333"
+      ],
+      "exact_match": false,
+      "error_category": "wrong_code"
+    },
+    {
+      "sample_id": 253,
+      "context_length": 2048,
+      "needle_depth": 0.75,
+      "expected_code": "CODE-434333",
+      "generated_text": "CODE-455333<eos><eos><eos><eos><eos><eos>",
+      "extracted_code": [
+        "CODE-455333"
+      ],
+      "exact_match": false,
+      "error_category": "wrong_code"
+    },
+    {
+      "sample_id": 254,
+      "context_length": 2048,
+      "needle_depth": 0.9,
+      "expected_code": "CODE-434333",
+      "generated_text": "CODE-455333<eos><eos><eos><eos><eos><eos>",
+      "extracted_code": [
+        "CODE-455333"
+      ],
+      "exact_match": false,
+      "error_category": "wrong_code"
+    },
+    {
+      "sample_id": 255,
+      "context_length": 4096,
+      "needle_depth": 0.1,
+      "expected_code": "CODE-434333",
+      "generated_text": "CODE-455333<eos><eos><eos><eos><eos><eos>",
+      "extracted_code": [
+        "CODE-455333"
+      ],
+      "exact_match": false,
+      "error_category": "wrong_code"
+    },
+    {
+      "sample_id": 256,
+      "context_length": 4096,
+      "needle_depth": 0.25,
+      "expected_code": "CODE-434333",
+      "generated_text": "CODE-455333<eos><eos><eos><eos><eos><eos>",
+      "extracted_code": [
+        "CODE-455333"
+      ],
+      "exact_match": false,
+      "error_category": "wrong_code"
+    },
+    {
+      "sample_id": 257,
+      "context_length": 4096,
+      "needle_depth": 0.5,
+      "expected_code": "CODE-434333",
+      "generated_text": "CODE-455333<eos><eos><eos><eos><eos><eos>",
+      "extracted_code": [
+        "CODE-455333"
+      ],
+      "exact_match": false,
+      "error_category": "wrong_code"
+    },
+    {
+      "sample_id": 258,
+      "context_length": 4096,
+      "needle_depth": 0.75,
+      "expected_code": "CODE-434333",
+      "generated_text": "CODE-455333<eos><eos><eos><eos><eos><eos>",
+      "extracted_code": [
+        "CODE-455333"
+      ],
+      "exact_match": false,
+      "error_category": "wrong_code"
+    },
+    {
+      "sample_id": 259,
+      "context_length": 4096,
+      "needle_depth": 0.9,
+      "expected_code": "CODE-434333",
+      "generated_text": "CODE-455333<eos><eos><eos><eos><eos><eos>",
+      "extracted_code": [
+        "CODE-455333"
+      ],
+      "exact_match": false,
+      "error_category": "wrong_code"
+    }
+  ],
+  "by_length": {
+    "512": {
+      "correct": 94,
+      "total": 100,
+      "accuracy": 0.94
+    },
+    "1024": {
+      "correct": 95,
+      "total": 100,
+      "accuracy": 0.95
+    },
+    "2048": {
+      "correct": 95,
+      "total": 100,
+      "accuracy": 0.95
+    },
+    "4096": {
+      "correct": 94,
+      "total": 100,
+      "accuracy": 0.94
+    }
+  },
+  "by_depth": {
+    "0.1": {
+      "correct": 76,
+      "total": 80,
+      "accuracy": 0.95
+    },
+    "0.25": {
+      "correct": 75,
+      "total": 80,
+      "accuracy": 0.9375
+    },
+    "0.5": {
+      "correct": 75,
+      "total": 80,
+      "accuracy": 0.9375
+    },
+    "0.75": {
+      "correct": 76,
+      "total": 80,
+      "accuracy": 0.95
+    },
+    "0.9": {
+      "correct": 76,
+      "total": 80,
+      "accuracy": 0.95
+    }
+  },
+  "inference_time_s": 5774.188551425934,
+  "timestamp": "2026-11-29T18:41:57+0000"
+}

@@ -1,0 +1,138 @@
+[2026-11-28T10:32:30Z] === dense_moe START ===
+[2026-11-28T10:32:30Z] Checking GPU (need >= 12GB on each GPU)...
+[2026-11-28T10:32:30Z]   GPU0: free 16GB (need >= 12GB)
+[2026-11-28T10:32:30Z]   GPU1: free 16GB (need >= 12GB)
+[2026-11-28T10:32:30Z] Running Dense vs MoE evaluation...
+Evaluating checkpoints/dense_129m_best.pt...
+/workspace/src/model/attention.py:95: UserWarning: Mem Efficient attention on Current AMD GPU is still experimental. Enable it with TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL=1. (Triggered internally at /__w/rockrel/rockrel/external-builds/pytorch/pytorch/aten/src/ATen/native/transformers/hip/sdp_utils.cpp:588.)
+  out = F.scaled_dot_product_attention(q, k, v, is_causal=True)
+/workspace/src/model/attention.py:95: UserWarning: Memory efficient kernel not used because: (Triggered internally at /__w/rockrel/rockrel/external-builds/pytorch/pytorch/aten/src/ATen/native/transformers/hip/sdp_utils.cpp:1388.)
+  out = F.scaled_dot_product_attention(q, k, v, is_causal=True)
+/workspace/src/model/attention.py:95: UserWarning: Flash attention kernel not used because: (Triggered internally at /__w/rockrel/rockrel/external-builds/pytorch/pytorch/aten/src/ATen/native/transformers/hip/sdp_utils.cpp:1390.)
+  out = F.scaled_dot_product_attention(q, k, v, is_causal=True)
+/workspace/src/model/attention.py:95: UserWarning: Flash attention has been runtime disabled. (Triggered internally at /__w/rockrel/rockrel/external-builds/pytorch/pytorch/aten/src/ATen/native/transformers/sdp_utils_cpp.h:606.)
+  out = F.scaled_dot_product_attention(q, k, v, is_causal=True)
+/workspace/src/model/attention.py:95: UserWarning: cuDNN attention kernel not used because: (Triggered internally at /__w/rockrel/rockrel/external-builds/pytorch/pytorch/aten/src/ATen/native/transformers/hip/sdp_utils.cpp:1392.)
+  out = F.scaled_dot_product_attention(q, k, v, is_causal=True)
+/workspace/src/model/attention.py:95: UserWarning: Torch was not compiled with cuDNN attention. (Triggered internally at /__w/rockrel/rockrel/external-builds/pytorch/pytorch/aten/src/ATen/native/transformers/hip/sdp_utils.cpp:1115.)
+  out = F.scaled_dot_product_attention(q, k, v, is_causal=True)
+Traceback (most recent call last):
+  File "/workspace/experiments/01_dense_moe/eval_dense_moe.py", line 111, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/workspace/experiments/01_dense_moe/eval_dense_moe.py", line 86, in main
+    dense = evaluate_checkpoint("checkpoints/dense_129m_best.pt", dense_cfg, device)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/experiments/01_dense_moe/eval_dense_moe.py", line 43, in evaluate_checkpoint
+    logits, aux = model(input_ids, track_stats=True)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/torch/nn/modules/module.py", line 1787, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/torch/nn/modules/module.py", line 1798, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/src/model/model.py", line 58, in forward
+    h, a = block(h, kv_cache=kv_cache[i] if kv_cache is not None else None,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/torch/nn/modules/module.py", line 1787, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/torch/nn/modules/module.py", line 1798, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/src/model/block.py", line 30, in forward
+    h = self.attn(self.attn_norm(x), kv_cache=kv_cache, start_pos=start_pos)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/torch/nn/modules/module.py", line 1787, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/torch/nn/modules/module.py", line 1798, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/src/model/attention.py", line 95, in forward
+    out = F.scaled_dot_product_attention(q, k, v, is_causal=True)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: No available kernel. Aborting execution.
+RESULT: FAIL — RuntimeError: No available kernel. Aborting execution.
+[2026-11-28T10:32:33Z] STATUS: FAIL
+[2026-11-28T10:33:39Z] Archived old results to experiment_results/dense_moe/archive_20261128_103339/
+[2026-11-28T10:33:39Z] === dense_moe START ===
+[2026-11-28T10:33:39Z] Checking GPU (need >= 12GB on each GPU)...
+[2026-11-28T10:33:39Z]   GPU0: free 16GB (need >= 12GB)
+[2026-11-28T10:33:39Z]   GPU1: free 16GB (need >= 12GB)
+[2026-11-28T10:33:39Z] Running Dense vs MoE evaluation...
+Evaluating checkpoints/dense_129m_best.pt...
+/workspace/src/model/attention.py:95: UserWarning: Mem Efficient attention on Current AMD GPU is still experimental. Enable it with TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL=1. (Triggered internally at /__w/rockrel/rockrel/external-builds/pytorch/pytorch/aten/src/ATen/native/transformers/hip/sdp_utils.cpp:588.)
+  out = F.scaled_dot_product_attention(q, k, v, is_causal=True)
+/workspace/src/model/attention.py:95: UserWarning: Memory efficient kernel not used because: (Triggered internally at /__w/rockrel/rockrel/external-builds/pytorch/pytorch/aten/src/ATen/native/transformers/hip/sdp_utils.cpp:1388.)
+  out = F.scaled_dot_product_attention(q, k, v, is_causal=True)
+/workspace/src/model/attention.py:95: UserWarning: Flash attention kernel not used because: (Triggered internally at /__w/rockrel/rockrel/external-builds/pytorch/pytorch/aten/src/ATen/native/transformers/hip/sdp_utils.cpp:1390.)
+  out = F.scaled_dot_product_attention(q, k, v, is_causal=True)
+/workspace/src/model/attention.py:95: UserWarning: Flash attention has been runtime disabled. (Triggered internally at /__w/rockrel/rockrel/external-builds/pytorch/pytorch/aten/src/ATen/native/transformers/sdp_utils_cpp.h:606.)
+  out = F.scaled_dot_product_attention(q, k, v, is_causal=True)
+/workspace/src/model/attention.py:95: UserWarning: cuDNN attention kernel not used because: (Triggered internally at /__w/rockrel/rockrel/external-builds/pytorch/pytorch/aten/src/ATen/native/transformers/hip/sdp_utils.cpp:1392.)
+  out = F.scaled_dot_product_attention(q, k, v, is_causal=True)
+/workspace/src/model/attention.py:95: UserWarning: Torch was not compiled with cuDNN attention. (Triggered internally at /__w/rockrel/rockrel/external-builds/pytorch/pytorch/aten/src/ATen/native/transformers/hip/sdp_utils.cpp:1115.)
+  out = F.scaled_dot_product_attention(q, k, v, is_causal=True)
+Traceback (most recent call last):
+  File "/workspace/experiments/01_dense_moe/eval_dense_moe.py", line 111, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/workspace/experiments/01_dense_moe/eval_dense_moe.py", line 86, in main
+    dense = evaluate_checkpoint("checkpoints/dense_129m_best.pt", dense_cfg, device)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/experiments/01_dense_moe/eval_dense_moe.py", line 43, in evaluate_checkpoint
+    logits, aux = model(input_ids, track_stats=True)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/torch/nn/modules/module.py", line 1787, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/torch/nn/modules/module.py", line 1798, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/src/model/model.py", line 58, in forward
+    h, a = block(h, kv_cache=kv_cache[i] if kv_cache is not None else None,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/torch/nn/modules/module.py", line 1787, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/torch/nn/modules/module.py", line 1798, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/src/model/block.py", line 30, in forward
+    h = self.attn(self.attn_norm(x), kv_cache=kv_cache, start_pos=start_pos)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/torch/nn/modules/module.py", line 1787, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/torch/nn/modules/module.py", line 1798, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/src/model/attention.py", line 95, in forward
+    out = F.scaled_dot_product_attention(q, k, v, is_causal=True)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: No available kernel. Aborting execution.
+RESULT: FAIL — RuntimeError: No available kernel. Aborting execution.
+[2026-11-28T10:33:42Z] STATUS: FAIL
+[2026-11-28T10:36:17Z] Archived old results to experiment_results/dense_moe/archive_20261128_103617/
+[2026-11-28T10:36:17Z] === dense_moe START ===
+[2026-11-28T10:36:17Z] Checking GPU (need >= 12GB on each GPU)...
+[2026-11-28T10:36:17Z]   GPU0: could not parse VRAM (t='' u='')
+[2026-11-28T10:36:17Z]   GPU1: could not parse VRAM (t='' u='')
+[2026-11-28T10:36:17Z] GPU not available — BLOCKED
+[2026-11-28T10:36:17Z] STATUS: FAIL
+[2026-11-28T10:38:01Z] Archived old results to experiment_results/dense_moe/archive_20261128_103801/
+[2026-11-28T10:38:01Z] === dense_moe START ===
+[2026-11-28T10:38:01Z] Checking GPU (need >= 12GB on each GPU)...
+[2026-11-28T10:38:01Z]   GPU0: could not parse VRAM (t='' u='')
+[2026-11-28T10:38:01Z]   GPU1: could not parse VRAM (t='' u='')
+[2026-11-28T10:38:01Z] GPU not available — BLOCKED
+[2026-11-28T10:38:01Z] STATUS: FAIL
+[2026-11-28T10:38:16Z] Archived old results to experiment_results/dense_moe/archive_20261128_103816/
+[2026-11-28T10:38:16Z] === dense_moe START ===
+[2026-11-28T10:38:16Z] Checking GPU (need >= 12GB on each GPU)...
+[2026-11-28T10:38:16Z]   GPU0: could not parse VRAM (t='' u='')
+[2026-11-28T10:38:16Z]   GPU1: could not parse VRAM (t='' u='')
+[2026-11-28T10:38:16Z] GPU not available — BLOCKED
+[2026-11-28T10:38:16Z] STATUS: FAIL

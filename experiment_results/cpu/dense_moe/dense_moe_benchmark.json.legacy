@@ -1,0 +1,44 @@
+{
+  "benchmark": "dense_moe_fair",
+  "device": "cpu",
+  "dtype": "torch.float32",
+  "dense_ckpt": "/workspace/checkpoints/dense_129m_best.pt",
+  "moe_ckpt": "/workspace/checkpoints/moe4_best.pt",
+  "seq_len": 512,
+  "max_new_tokens": 16,
+  "repeats": 2,
+  "interleaved": true,
+  "fairness_note": "Dense (12L, 1.57B tok) vs MoE-4 (8L, 1.13B tok): different layer counts and token budgets. Measured under identical inference conditions, but NOT a fully equal comparison.",
+  "timestamp": "2026-11-30T00:27:21+0000",
+  "results": [
+    {
+      "model": "dense_129m",
+      "n_params_m": 128.994048,
+      "ppl": 2.5421774395933148,
+      "inference_latency_s": 9.338508303495473,
+      "tokens_per_s": 1.713335736287891,
+      "peak_rss_gb": 2.921283721923828,
+      "n_repeats": 2
+    },
+    {
+      "model": "moe4",
+      "n_params_m": 113.28384,
+      "ppl": 2.6372451190701147,
+      "inference_latency_s": 9.724471371009713,
+      "tokens_per_s": 1.645333652551921,
+      "peak_rss_gb": 2.921283721923828,
+      "n_repeats": 2,
+      "aux_loss": 0.08016197383403778,
+      "expert_utilization_mean": [
+        0.25,
+        0.2500000074505806,
+        0.25,
+        0.2500000037252903,
+        0.25,
+        0.25,
+        0.25,
+        0.2499999962747097
+      ]
+    }
+  ]
+}

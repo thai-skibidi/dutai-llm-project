@@ -1,0 +1,5 @@
+{
+  "preflight": "PASS",
+  "sft_smoke_test": "PASS",
+  "sft_training": "FAIL"
+}

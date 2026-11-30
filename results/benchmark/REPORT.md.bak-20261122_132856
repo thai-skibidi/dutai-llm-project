@@ -1,0 +1,14 @@
+# Pilot Benchmark Report
+
+Generated: 2026-11-22 12:29:36 +0000
+
+## GPU Check
+- torch: 2.15.0+rocm10.2.0 | hip: 7.17.26434 | devices: 3
+- GPU0 [dGPU] AMD Radeon RX 9060 XT: VRAM 16.54GB free / 17.1GB total, matmul+backward: ok
+- GPU1 [dGPU] AMD Radeon RX 9060 XT: VRAM 16.54GB free / 17.1GB total, matmul+backward: ok
+- GPU2 [iGPU] AMD Radeon Graphics: VRAM 7.88GB free / 7.88GB total, matmul+backward: ok
+- **OK: True** | min free VRAM: 16.54 GB (sufficient for pilot: True)
+
+## Safety Summary
+- OOM events: none
+- NaN/Inf events: none

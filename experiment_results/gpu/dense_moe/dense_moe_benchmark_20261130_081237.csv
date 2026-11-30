@@ -1,0 +1,3 @@
+model,n_params_m,ppl,inference_latency_s,tokens_per_s,peak_vram_allocated_gb,n_repeats,aux_loss,expert_utilization_mean_per_expert
+dense_129m,129.0,3.8409,0.089,180.46,0.35,3,,
+moe4,113.3,4.0449,0.119,134.99,0.31,3,0.08019313961267471,"[0.25244140625, 0.251953125, 0.249755859375, 0.2467041015625]"

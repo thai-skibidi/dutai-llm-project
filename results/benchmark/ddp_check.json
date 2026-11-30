@@ -1,0 +1,30 @@
+[
+  {
+    "rank": 0,
+    "world": 2,
+    "local_rank": 0,
+    "gpu_name": "AMD Radeon RX 9060 XT",
+    "visible_devices": 2,
+    "env": {
+      "HIP_VISIBLE_DEVICES": "0,1"
+    },
+    "matmul_backward": "ok",
+    "all_reduce": "ok",
+    "all_reduce_time_s": 0.0112,
+    "p2p_0_1": true
+  },
+  {
+    "rank": 1,
+    "world": 2,
+    "local_rank": 1,
+    "gpu_name": "AMD Radeon RX 9060 XT",
+    "visible_devices": 2,
+    "env": {
+      "HIP_VISIBLE_DEVICES": "0,1"
+    },
+    "matmul_backward": "ok",
+    "all_reduce": "ok",
+    "all_reduce_time_s": 0.0113,
+    "p2p_0_1": true
+  }
+]

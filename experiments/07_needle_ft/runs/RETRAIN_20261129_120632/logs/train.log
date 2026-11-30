@@ -1,0 +1,1113 @@
+=== Needle-FT v2 Trainer (FIXED causal loss) ===
+
+=== Loading config and base checkpoint (read-only) ===
+  Model: 12 layers, 768 hidden, 12 heads, 32768 vocab, max_context=4096
+  Base checkpoint: step=133000, tokens=1572864000 (NaN=0, Inf=0)
+
+=== Loading model ===
+  Model: 129.0M unique params
+
+=== Creating fresh optimizer ===
+  Optimizer: AdamW, lr=5e-05, betas=(0.9, 0.95), wd=0.1
+
+=== Loading dataset ===
+  Train: 2000 samples
+  Val: 400 samples
+
+=== Moving to device ===
+  Device: cuda:0 (VRAM free: 16.54 GB)
+
+=== Training loop (500 steps) ===
+  Computing baseline val loss...
+  Baseline val loss: 10.2339
+  Computing baseline val EM...
+  Baseline val EM: 0.0000 (0/400)
+  Baseline first-token accuracy: 0.0000
+    Step 1, micro 0: ce=10.4651, logits min=-29.38, max=22.12
+    Step 1, micro 1: ce=11.1497, logits min=-23.25, max=20.38
+  Step 1/500: loss=10.8074, grad_norm=141.4358, lr=2.50e-06, time=1.07s, avg=1.07s
+    Step 2, micro 0: ce=10.6415, logits min=-26.88, max=22.12
+    Step 2, micro 1: ce=9.8174, logits min=-22.62, max=20.50
+    Step 3, micro 0: ce=9.5052, logits min=-25.00, max=22.62
+    Step 3, micro 1: ce=9.2915, logits min=-26.00, max=22.62
+    Step 4, micro 0: ce=8.3744, logits min=-22.88, max=20.38
+    Step 4, micro 1: ce=8.7920, logits min=-24.00, max=23.25
+    Step 5, micro 0: ce=8.0277, logits min=-21.75, max=20.75
+    Step 5, micro 1: ce=8.1446, logits min=-26.00, max=22.12
+    Step 6, micro 0: ce=8.1349, logits min=-21.88, max=21.38
+    Step 6, micro 1: ce=7.8972, logits min=-24.38, max=22.75
+    Step 7, micro 0: ce=7.4861, logits min=-24.75, max=22.00
+    Step 7, micro 1: ce=7.5113, logits min=-25.12, max=24.50
+    Step 8, micro 0: ce=7.4165, logits min=-22.88, max=25.38
+    Step 8, micro 1: ce=7.1227, logits min=-28.88, max=21.62
+    Step 9, micro 0: ce=6.9885, logits min=-28.25, max=22.00
+    Step 9, micro 1: ce=7.2676, logits min=-24.38, max=22.62
+    Step 10, micro 0: ce=6.8904, logits min=-25.62, max=22.12
+    Step 10, micro 1: ce=6.9905, logits min=-27.75, max=23.00
+  Step 10/500: loss=6.9404, grad_norm=31.4147, lr=2.50e-05, time=0.34s, avg=0.36s
+    Step 11, micro 0: ce=6.4145, logits min=-36.50, max=23.00
+    Step 11, micro 1: ce=6.3921, logits min=-24.12, max=22.12
+    Step 12, micro 0: ce=6.4359, logits min=-21.75, max=21.12
+    Step 12, micro 1: ce=6.4564, logits min=-25.50, max=23.25
+    Step 13, micro 0: ce=6.3628, logits min=-22.38, max=21.50
+    Step 13, micro 1: ce=5.9682, logits min=-20.00, max=20.75
+    Step 14, micro 0: ce=5.8906, logits min=-17.88, max=20.25
+    Step 14, micro 1: ce=6.0323, logits min=-23.62, max=19.75
+    Step 15, micro 0: ce=5.8056, logits min=-33.00, max=21.62
+    Step 15, micro 1: ce=6.0702, logits min=-23.75, max=21.62
+    Step 16, micro 0: ce=5.3096, logits min=-23.00, max=22.25
+    Step 16, micro 1: ce=5.4110, logits min=-26.50, max=21.75
+    Step 17, micro 0: ce=5.3045, logits min=-26.75, max=23.12
+    Step 17, micro 1: ce=5.4240, logits min=-28.88, max=22.75
+    Step 18, micro 0: ce=5.4134, logits min=-14.44, max=19.88
+    Step 18, micro 1: ce=4.9963, logits min=-26.88, max=21.88
+    Step 19, micro 0: ce=4.8361, logits min=-28.38, max=22.38
+    Step 19, micro 1: ce=4.9085, logits min=-19.38, max=21.88
+    Step 20, micro 0: ce=4.2316, logits min=-18.12, max=20.62
+    Step 20, micro 1: ce=5.3885, logits min=-21.38, max=20.50
+  Step 20/500: loss=4.8100, grad_norm=21.3966, lr=5.00e-05, time=0.14s, avg=0.30s
+    Step 21, micro 0: ce=4.1890, logits min=-22.62, max=23.62
+    Step 21, micro 1: ce=4.9809, logits min=-28.62, max=22.12
+    Step 22, micro 0: ce=4.9572, logits min=-17.50, max=21.12
+    Step 22, micro 1: ce=4.2320, logits min=-21.12, max=21.50
+    Step 23, micro 0: ce=4.6202, logits min=-24.75, max=22.25
+    Step 23, micro 1: ce=4.0734, logits min=-19.88, max=20.75
+    Step 24, micro 0: ce=4.9815, logits min=-27.00, max=22.25
+    Step 24, micro 1: ce=4.4149, logits min=-23.88, max=22.50
+    Step 25, micro 0: ce=3.7392, logits min=-23.12, max=21.50
+    Step 25, micro 1: ce=3.9100, logits min=-23.75, max=22.50
+    Step 26, micro 0: ce=3.7235, logits min=-25.00, max=23.62
+    Step 26, micro 1: ce=4.9003, logits min=-25.50, max=22.00
+    Step 27, micro 0: ce=4.3772, logits min=-22.88, max=20.75
+    Step 27, micro 1: ce=4.0270, logits min=-20.62, max=20.75
+    Step 28, micro 0: ce=4.1746, logits min=-24.88, max=22.62
+    Step 28, micro 1: ce=4.3334, logits min=-18.50, max=20.12
+    Step 29, micro 0: ce=4.0130, logits min=-21.00, max=24.88
+    Step 29, micro 1: ce=4.4445, logits min=-24.88, max=20.62
+    Step 30, micro 0: ce=3.3880, logits min=-20.25, max=21.25
+    Step 30, micro 1: ce=3.8419, logits min=-22.25, max=21.00
+  Step 30/500: loss=3.6149, grad_norm=18.5984, lr=5.00e-05, time=0.16s, avg=0.30s
+    Step 31, micro 0: ce=3.8347, logits min=-20.12, max=21.88
+    Step 31, micro 1: ce=4.1012, logits min=-25.88, max=21.75
+    Step 32, micro 0: ce=4.3438, logits min=-23.25, max=22.62
+    Step 32, micro 1: ce=3.1283, logits min=-24.75, max=25.00
+    Step 33, micro 0: ce=3.6484, logits min=-24.12, max=22.00
+    Step 33, micro 1: ce=3.7292, logits min=-13.31, max=19.75
+    Step 34, micro 0: ce=3.7575, logits min=-24.38, max=23.88
+    Step 34, micro 1: ce=3.8683, logits min=-33.25, max=21.88
+    Step 35, micro 0: ce=3.2685, logits min=-26.75, max=23.00
+    Step 35, micro 1: ce=3.5332, logits min=-21.25, max=21.38
+    Step 36, micro 0: ce=3.8389, logits min=-24.38, max=22.38
+    Step 36, micro 1: ce=3.4742, logits min=-22.00, max=22.75
+    Step 37, micro 0: ce=2.9135, logits min=-20.62, max=24.12
+    Step 37, micro 1: ce=3.4403, logits min=-21.50, max=21.25
+    Step 38, micro 0: ce=3.1873, logits min=-20.12, max=20.50
+    Step 38, micro 1: ce=3.1624, logits min=-16.62, max=20.25
+    Step 39, micro 0: ce=3.5192, logits min=-21.50, max=23.88
+    Step 39, micro 1: ce=3.6575, logits min=-21.25, max=21.62
+    Step 40, micro 0: ce=3.4729, logits min=-15.50, max=22.25
+    Step 40, micro 1: ce=3.2405, logits min=-21.75, max=22.12
+  Step 40/500: loss=3.3567, grad_norm=12.7060, lr=4.98e-05, time=0.31s, avg=0.30s
+    Step 41, micro 0: ce=3.0623, logits min=-21.25, max=23.38
+    Step 41, micro 1: ce=2.9879, logits min=-17.50, max=20.38
+    Step 42, micro 0: ce=2.9963, logits min=-18.25, max=22.75
+    Step 42, micro 1: ce=2.5676, logits min=-24.38, max=22.38
+    Step 43, micro 0: ce=3.1063, logits min=-21.75, max=21.88
+    Step 43, micro 1: ce=2.9328, logits min=-18.38, max=20.62
+    Step 44, micro 0: ce=2.3733, logits min=-30.38, max=22.50
+    Step 44, micro 1: ce=2.8327, logits min=-23.38, max=21.00
+    Step 45, micro 0: ce=3.0610, logits min=-23.00, max=24.75
+    Step 45, micro 1: ce=2.7520, logits min=-21.62, max=25.25
+    Step 46, micro 0: ce=2.5717, logits min=-20.50, max=22.00
+    Step 46, micro 1: ce=2.8764, logits min=-21.62, max=22.88
+    Step 47, micro 0: ce=2.3368, logits min=-24.75, max=21.88
+    Step 47, micro 1: ce=2.1005, logits min=-20.75, max=21.75
+    Step 48, micro 0: ce=2.7913, logits min=-19.75, max=22.00
+    Step 48, micro 1: ce=2.4383, logits min=-18.88, max=21.75
+    Step 49, micro 0: ce=2.6738, logits min=-22.38, max=22.38
+    Step 49, micro 1: ce=2.6765, logits min=-21.38, max=22.25
+    Step 50, micro 0: ce=2.5600, logits min=-20.25, max=20.88
+    Step 50, micro 1: ce=1.9699, logits min=-13.81, max=21.00
+  Step 50/500: loss=2.2650, grad_norm=13.8933, lr=4.96e-05, time=0.13s, avg=0.29s
+    Step 51, micro 0: ce=2.2961, logits min=-20.75, max=21.62
+    Step 51, micro 1: ce=2.4920, logits min=-22.88, max=22.00
+    Step 52, micro 0: ce=2.6531, logits min=-16.75, max=20.88
+    Step 52, micro 1: ce=2.3999, logits min=-20.00, max=22.88
+    Step 53, micro 0: ce=2.3749, logits min=-20.00, max=21.12
+    Step 53, micro 1: ce=2.2982, logits min=-22.50, max=22.50
+    Step 54, micro 0: ce=2.3290, logits min=-19.50, max=21.00
+    Step 54, micro 1: ce=2.4047, logits min=-19.75, max=22.88
+    Step 55, micro 0: ce=2.2372, logits min=-23.38, max=24.62
+    Step 55, micro 1: ce=2.0313, logits min=-19.12, max=21.25
+    Step 56, micro 0: ce=2.0560, logits min=-16.75, max=21.12
+    Step 56, micro 1: ce=1.9608, logits min=-19.75, max=21.12
+    Step 57, micro 0: ce=1.8542, logits min=-18.00, max=21.00
+    Step 57, micro 1: ce=2.0435, logits min=-23.12, max=21.50
+    Step 58, micro 0: ce=1.7121, logits min=-27.25, max=21.75
+    Step 58, micro 1: ce=2.1537, logits min=-23.75, max=22.62
+    Step 59, micro 0: ce=1.9083, logits min=-16.50, max=20.88
+    Step 59, micro 1: ce=2.0516, logits min=-20.25, max=20.88
+    Step 60, micro 0: ce=2.0364, logits min=-23.62, max=22.00
+    Step 60, micro 1: ce=2.1157, logits min=-18.12, max=21.00
+  Step 60/500: loss=2.0760, grad_norm=12.1473, lr=4.93e-05, time=0.32s, avg=0.28s
+    Step 61, micro 0: ce=1.7687, logits min=-20.12, max=23.50
+    Step 61, micro 1: ce=2.1723, logits min=-17.00, max=20.75
+    Step 62, micro 0: ce=1.9245, logits min=-25.38, max=21.88
+    Step 62, micro 1: ce=1.6381, logits min=-25.25, max=22.88
+    Step 63, micro 0: ce=1.7388, logits min=-19.50, max=21.00
+    Step 63, micro 1: ce=1.8082, logits min=-23.12, max=21.88
+    Step 64, micro 0: ce=1.4427, logits min=-21.00, max=21.75
+    Step 64, micro 1: ce=1.9452, logits min=-20.88, max=22.75
+    Step 65, micro 0: ce=1.7719, logits min=-17.00, max=22.50
+    Step 65, micro 1: ce=1.8482, logits min=-22.12, max=21.25
+    Step 66, micro 0: ce=1.5426, logits min=-22.12, max=21.25
+    Step 66, micro 1: ce=1.4432, logits min=-22.88, max=21.25
+    Step 67, micro 0: ce=1.7094, logits min=-18.62, max=22.00
+    Step 67, micro 1: ce=1.6756, logits min=-20.38, max=22.25
+    Step 68, micro 0: ce=1.6641, logits min=-19.38, max=21.50
+    Step 68, micro 1: ce=1.6565, logits min=-21.88, max=22.00
+    Step 69, micro 0: ce=1.8101, logits min=-19.38, max=21.88
+    Step 69, micro 1: ce=1.4881, logits min=-20.62, max=24.00
+    Step 70, micro 0: ce=1.2492, logits min=-16.50, max=21.62
+    Step 70, micro 1: ce=1.5351, logits min=-20.62, max=25.00
+  Step 70/500: loss=1.3921, grad_norm=11.4700, lr=4.89e-05, time=0.18s, avg=0.28s
+    Step 71, micro 0: ce=1.7415, logits min=-24.25, max=23.88
+    Step 71, micro 1: ce=1.4306, logits min=-18.38, max=21.62
+    Step 72, micro 0: ce=1.3739, logits min=-23.00, max=22.25
+    Step 72, micro 1: ce=1.5751, logits min=-18.25, max=21.75
+    Step 73, micro 0: ce=1.5317, logits min=-21.50, max=23.00
+    Step 73, micro 1: ce=2.0441, logits min=-19.12, max=23.00
+    Step 74, micro 0: ce=1.6951, logits min=-21.38, max=22.75
+    Step 74, micro 1: ce=1.3522, logits min=-19.62, max=21.62
+    Step 75, micro 0: ce=1.3459, logits min=-21.00, max=22.75
+    Step 75, micro 1: ce=1.7410, logits min=-19.62, max=21.25
+    Step 76, micro 0: ce=1.6694, logits min=-19.50, max=21.62
+    Step 76, micro 1: ce=1.3401, logits min=-18.00, max=22.12
+    Step 77, micro 0: ce=1.2921, logits min=-20.62, max=22.00
+    Step 77, micro 1: ce=1.4217, logits min=-22.25, max=24.38
+    Step 78, micro 0: ce=1.5021, logits min=-24.62, max=22.00
+    Step 78, micro 1: ce=1.4773, logits min=-18.50, max=21.62
+    Step 79, micro 0: ce=1.7167, logits min=-22.50, max=21.00
+    Step 79, micro 1: ce=1.2035, logits min=-19.88, max=22.00
+    Step 80, micro 0: ce=1.2789, logits min=-16.88, max=21.62
+    Step 80, micro 1: ce=1.3674, logits min=-16.38, max=21.25
+  Step 80/500: loss=1.3231, grad_norm=8.0064, lr=4.83e-05, time=0.22s, avg=0.28s
+    Step 81, micro 0: ce=1.3266, logits min=-18.50, max=21.75
+    Step 81, micro 1: ce=1.3980, logits min=-22.75, max=21.62
+    Step 82, micro 0: ce=1.5753, logits min=-19.12, max=23.88
+    Step 82, micro 1: ce=1.4836, logits min=-14.69, max=22.00
+    Step 83, micro 0: ce=2.0804, logits min=-21.38, max=24.00
+    Step 83, micro 1: ce=1.3632, logits min=-13.25, max=21.38
+    Step 84, micro 0: ce=1.3526, logits min=-15.62, max=21.75
+    Step 84, micro 1: ce=1.4145, logits min=-18.62, max=22.12
+    Step 85, micro 0: ce=1.4237, logits min=-13.38, max=21.38
+    Step 85, micro 1: ce=1.3036, logits min=-13.62, max=21.12
+    Step 86, micro 0: ce=1.4734, logits min=-15.94, max=21.38
+    Step 86, micro 1: ce=1.6494, logits min=-19.62, max=22.38
+    Step 87, micro 0: ce=1.1923, logits min=-16.50, max=21.50
+    Step 87, micro 1: ce=1.3031, logits min=-20.00, max=21.75
+    Step 88, micro 0: ce=1.5403, logits min=-18.88, max=23.75
+    Step 88, micro 1: ce=1.4001, logits min=-20.75, max=22.00
+    Step 89, micro 0: ce=1.1553, logits min=-15.31, max=21.62
+    Step 89, micro 1: ce=1.3571, logits min=-20.00, max=22.38
+    Step 90, micro 0: ce=1.4168, logits min=-17.75, max=22.50
+    Step 90, micro 1: ce=1.1387, logits min=-14.50, max=21.50
+  Step 90/500: loss=1.2778, grad_norm=13.2589, lr=4.77e-05, time=0.16s, avg=0.28s
+    Step 91, micro 0: ce=1.8382, logits min=-17.12, max=20.88
+    Step 91, micro 1: ce=1.5829, logits min=-18.50, max=21.88
+    Step 92, micro 0: ce=1.2501, logits min=-21.38, max=21.75
+    Step 92, micro 1: ce=1.1738, logits min=-21.38, max=22.75
+    Step 93, micro 0: ce=1.3393, logits min=-17.00, max=22.12
+    Step 93, micro 1: ce=1.5655, logits min=-15.06, max=22.50
+    Step 94, micro 0: ce=1.0184, logits min=-14.75, max=23.00
+    Step 94, micro 1: ce=1.1823, logits min=-20.50, max=21.50
+    Step 95, micro 0: ce=1.2043, logits min=-18.00, max=23.00
+    Step 95, micro 1: ce=1.0861, logits min=-19.62, max=22.75
+    Step 96, micro 0: ce=1.3471, logits min=-14.06, max=19.88
+    Step 96, micro 1: ce=1.2910, logits min=-18.38, max=21.38
+    Step 97, micro 0: ce=1.1814, logits min=-23.12, max=22.62
+    Step 97, micro 1: ce=1.0035, logits min=-16.88, max=21.38
+    Step 98, micro 0: ce=1.1280, logits min=-15.69, max=21.38
+    Step 98, micro 1: ce=1.4036, logits min=-24.88, max=22.25
+    Step 99, micro 0: ce=1.2563, logits min=-16.62, max=23.25
+    Step 99, micro 1: ce=1.1008, logits min=-20.75, max=22.75
+    Step 100, micro 0: ce=0.9775, logits min=-19.38, max=22.00
+    Step 100, micro 1: ce=1.1914, logits min=-17.75, max=22.12
+  Step 100/500: loss=1.0845, grad_norm=12.0828, lr=4.71e-05, time=0.22s, avg=0.28s
+  Computing val loss at step 100...
+  Val loss: 1.2642 (min: 1.2642)
+  Computing val EM at step 100...
+  Val EM: 0.0000 (0/400)
+  First-token accuracy: 1.0000
+    Step 101, micro 0: ce=1.3626, logits min=-16.12, max=21.88
+    Step 101, micro 1: ce=1.2707, logits min=-21.38, max=21.88
+    Step 102, micro 0: ce=1.4439, logits min=-18.00, max=24.00
+    Step 102, micro 1: ce=1.3245, logits min=-19.88, max=22.38
+    Step 103, micro 0: ce=1.1060, logits min=-21.25, max=22.25
+    Step 103, micro 1: ce=1.1974, logits min=-27.50, max=23.38
+    Step 104, micro 0: ce=1.1040, logits min=-21.62, max=22.12
+    Step 104, micro 1: ce=1.0558, logits min=-26.00, max=22.25
+    Step 105, micro 0: ce=0.9497, logits min=-19.88, max=22.00
+    Step 105, micro 1: ce=1.2123, logits min=-13.81, max=21.62
+    Step 106, micro 0: ce=1.3984, logits min=-22.62, max=22.25
+    Step 106, micro 1: ce=1.3267, logits min=-20.12, max=22.12
+    Step 107, micro 0: ce=1.5974, logits min=-17.75, max=21.88
+    Step 107, micro 1: ce=1.1134, logits min=-16.25, max=21.75
+    Step 108, micro 0: ce=1.2918, logits min=-13.75, max=22.00
+    Step 108, micro 1: ce=0.9215, logits min=-18.50, max=21.50
+    Step 109, micro 0: ce=1.5563, logits min=-18.62, max=22.00
+    Step 109, micro 1: ce=1.2603, logits min=-18.50, max=22.25
+    Step 110, micro 0: ce=1.1480, logits min=-20.50, max=22.12
+    Step 110, micro 1: ce=1.1160, logits min=-24.38, max=22.62
+  Step 110/500: loss=1.1320, grad_norm=18.8760, lr=4.63e-05, time=0.34s, avg=0.28s
+    Step 111, micro 0: ce=1.1367, logits min=-20.12, max=23.12
+    Step 111, micro 1: ce=1.4068, logits min=-20.00, max=22.00
+    Step 112, micro 0: ce=1.1859, logits min=-17.88, max=22.25
+    Step 112, micro 1: ce=0.9588, logits min=-18.88, max=21.25
+    Step 113, micro 0: ce=1.0379, logits min=-18.75, max=21.50
+    Step 113, micro 1: ce=1.2502, logits min=-19.12, max=23.62
+    Step 114, micro 0: ce=0.9938, logits min=-14.81, max=21.12
+    Step 114, micro 1: ce=1.1828, logits min=-22.00, max=22.00
+    Step 115, micro 0: ce=0.9352, logits min=-17.00, max=21.88
+    Step 115, micro 1: ce=1.0662, logits min=-19.88, max=21.50
+    Step 116, micro 0: ce=1.1568, logits min=-21.62, max=22.62
+    Step 116, micro 1: ce=1.0250, logits min=-22.38, max=24.88
+    Step 117, micro 0: ce=0.9190, logits min=-21.25, max=23.00
+    Step 117, micro 1: ce=0.9178, logits min=-21.50, max=24.00
+    Step 118, micro 0: ce=1.0852, logits min=-22.00, max=26.00
+    Step 118, micro 1: ce=1.3425, logits min=-26.12, max=24.75
+    Step 119, micro 0: ce=1.2824, logits min=-22.62, max=23.00
+    Step 119, micro 1: ce=1.4256, logits min=-19.00, max=27.50
+    Step 120, micro 0: ce=1.0498, logits min=-17.12, max=24.50
+    Step 120, micro 1: ce=1.0817, logits min=-19.38, max=23.12
+  Step 120/500: loss=1.0657, grad_norm=10.2733, lr=4.54e-05, time=0.20s, avg=0.28s
+    Step 121, micro 0: ce=1.0765, logits min=-19.88, max=23.50
+    Step 121, micro 1: ce=1.3416, logits min=-21.62, max=22.00
+    Step 122, micro 0: ce=1.7243, logits min=-18.00, max=25.00
+    Step 122, micro 1: ce=0.9919, logits min=-14.25, max=24.38
+    Step 123, micro 0: ce=1.1156, logits min=-15.81, max=23.38
+    Step 123, micro 1: ce=1.1947, logits min=-15.69, max=23.38
+    Step 124, micro 0: ce=1.1807, logits min=-18.25, max=23.12
+    Step 124, micro 1: ce=1.0418, logits min=-14.75, max=22.88
+    Step 125, micro 0: ce=1.4656, logits min=-24.12, max=22.50
+    Step 125, micro 1: ce=0.9801, logits min=-14.44, max=21.88
+    Step 126, micro 0: ce=1.2125, logits min=-23.75, max=23.25
+    Step 126, micro 1: ce=1.1048, logits min=-26.25, max=30.50
+    Step 127, micro 0: ce=1.1745, logits min=-16.75, max=28.75
+    Step 127, micro 1: ce=0.8361, logits min=-26.62, max=22.38
+    Step 128, micro 0: ce=0.9214, logits min=-18.38, max=23.38
+    Step 128, micro 1: ce=1.1920, logits min=-17.00, max=24.75
+    Step 129, micro 0: ce=0.9302, logits min=-19.38, max=22.12
+    Step 129, micro 1: ce=1.0553, logits min=-14.50, max=31.88
+    Step 130, micro 0: ce=0.9676, logits min=-22.50, max=22.38
+    Step 130, micro 1: ce=1.0786, logits min=-17.88, max=21.50
+  Step 130/500: loss=1.0231, grad_norm=10.9382, lr=4.45e-05, time=0.38s, avg=0.29s
+    Step 131, micro 0: ce=1.1167, logits min=-24.00, max=22.75
+    Step 131, micro 1: ce=0.8800, logits min=-17.25, max=21.50
+    Step 132, micro 0: ce=1.3262, logits min=-19.12, max=37.00
+    Step 132, micro 1: ce=1.1317, logits min=-19.50, max=25.12
+    Step 133, micro 0: ce=0.8920, logits min=-17.38, max=26.50
+    Step 133, micro 1: ce=0.9032, logits min=-23.38, max=25.75
+    Step 134, micro 0: ce=0.9446, logits min=-16.50, max=25.88
+    Step 134, micro 1: ce=1.1390, logits min=-18.88, max=25.88
+    Step 135, micro 0: ce=0.8812, logits min=-16.88, max=36.25
+    Step 135, micro 1: ce=1.0570, logits min=-19.62, max=27.38
+    Step 136, micro 0: ce=0.8639, logits min=-20.12, max=33.00
+    Step 136, micro 1: ce=0.8419, logits min=-18.75, max=24.38
+    Step 137, micro 0: ce=0.8980, logits min=-18.62, max=25.62
+    Step 137, micro 1: ce=1.0526, logits min=-12.69, max=25.75
+    Step 138, micro 0: ce=1.0683, logits min=-17.50, max=32.75
+    Step 138, micro 1: ce=0.7351, logits min=-16.38, max=22.25
+    Step 139, micro 0: ce=1.2138, logits min=-17.88, max=29.25
+    Step 139, micro 1: ce=1.2454, logits min=-19.12, max=22.25
+    Step 140, micro 0: ce=1.0057, logits min=-19.88, max=23.62
+    Step 140, micro 1: ce=0.6874, logits min=-20.75, max=22.75
+  Step 140/500: loss=0.8465, grad_norm=10.7117, lr=4.35e-05, time=0.38s, avg=0.29s
+    Step 141, micro 0: ce=0.8706, logits min=-20.62, max=23.50
+    Step 141, micro 1: ce=0.9098, logits min=-17.62, max=26.38
+    Step 142, micro 0: ce=1.0115, logits min=-18.50, max=37.00
+    Step 142, micro 1: ce=0.8548, logits min=-18.75, max=40.00
+    Step 143, micro 0: ce=0.8708, logits min=-16.50, max=24.75
+    Step 143, micro 1: ce=1.2425, logits min=-17.88, max=33.50
+    Step 144, micro 0: ce=0.6909, logits min=-16.38, max=26.62
+    Step 144, micro 1: ce=0.9448, logits min=-18.38, max=22.00
+    Step 145, micro 0: ce=0.8616, logits min=-15.81, max=25.12
+    Step 145, micro 1: ce=0.7621, logits min=-17.12, max=25.12
+    Step 146, micro 0: ce=0.6821, logits min=-15.69, max=35.25
+    Step 146, micro 1: ce=0.8505, logits min=-16.50, max=22.00
+    Step 147, micro 0: ce=0.6851, logits min=-17.88, max=26.12
+    Step 147, micro 1: ce=0.9256, logits min=-16.25, max=33.50
+    Step 148, micro 0: ce=0.8231, logits min=-21.62, max=25.38
+    Step 148, micro 1: ce=0.8276, logits min=-16.88, max=25.12
+    Step 149, micro 0: ce=0.8671, logits min=-20.25, max=34.25
+    Step 149, micro 1: ce=0.7812, logits min=-12.88, max=26.25
+    Step 150, micro 0: ce=0.7737, logits min=-14.44, max=27.25
+    Step 150, micro 1: ce=0.8149, logits min=-13.88, max=25.62
+  Step 150/500: loss=0.7943, grad_norm=11.0379, lr=4.24e-05, time=0.14s, avg=0.28s
+    Step 151, micro 0: ce=0.7047, logits min=-15.69, max=29.62
+    Step 151, micro 1: ce=0.7810, logits min=-13.25, max=26.25
+    Step 152, micro 0: ce=0.9805, logits min=-13.12, max=28.50
+    Step 152, micro 1: ce=0.6144, logits min=-15.31, max=26.12
+    Step 153, micro 0: ce=0.6060, logits min=-17.25, max=26.12
+    Step 153, micro 1: ce=0.5290, logits min=-18.75, max=27.75
+    Step 154, micro 0: ce=0.7224, logits min=-15.38, max=33.00
+    Step 154, micro 1: ce=0.7516, logits min=-13.31, max=26.38
+    Step 155, micro 0: ce=0.8298, logits min=-14.38, max=26.62
+    Step 155, micro 1: ce=0.6756, logits min=-14.19, max=28.50
+    Step 156, micro 0: ce=0.8723, logits min=-17.12, max=27.88
+    Step 156, micro 1: ce=0.8112, logits min=-13.75, max=33.00
+    Step 157, micro 0: ce=0.8365, logits min=-20.00, max=35.00
+    Step 157, micro 1: ce=0.5679, logits min=-17.88, max=26.12
+    Step 158, micro 0: ce=0.6720, logits min=-15.50, max=30.50
+    Step 158, micro 1: ce=0.8578, logits min=-17.62, max=29.12
+    Step 159, micro 0: ce=0.5421, logits min=-20.38, max=28.88
+    Step 159, micro 1: ce=0.8347, logits min=-16.88, max=29.38
+    Step 160, micro 0: ce=0.6920, logits min=-18.62, max=38.00
+    Step 160, micro 1: ce=0.6577, logits min=-18.38, max=36.75
+  Step 160/500: loss=0.6748, grad_norm=10.7806, lr=4.13e-05, time=0.49s, avg=0.28s
+    Step 161, micro 0: ce=0.8776, logits min=-12.88, max=29.75
+    Step 161, micro 1: ce=0.4829, logits min=-16.25, max=28.38
+    Step 162, micro 0: ce=0.6477, logits min=-21.88, max=28.75
+    Step 162, micro 1: ce=0.5827, logits min=-18.75, max=33.75
+    Step 163, micro 0: ce=0.6207, logits min=-18.25, max=28.25
+    Step 163, micro 1: ce=0.6256, logits min=-16.25, max=27.00
+    Step 164, micro 0: ce=0.9048, logits min=-15.75, max=42.50
+    Step 164, micro 1: ce=0.8444, logits min=-13.25, max=39.75
+    Step 165, micro 0: ce=0.5458, logits min=-19.25, max=37.75
+    Step 165, micro 1: ce=0.7141, logits min=-17.75, max=26.62
+    Step 166, micro 0: ce=0.7721, logits min=-17.88, max=29.88
+    Step 166, micro 1: ce=0.5097, logits min=-18.38, max=38.25
+    Step 167, micro 0: ce=0.7377, logits min=-19.50, max=31.88
+    Step 167, micro 1: ce=0.6897, logits min=-17.00, max=27.88
+    Step 168, micro 0: ce=0.6512, logits min=-15.69, max=35.50
+    Step 168, micro 1: ce=0.5335, logits min=-16.50, max=28.88
+    Step 169, micro 0: ce=0.6639, logits min=-13.31, max=38.00
+    Step 169, micro 1: ce=0.5591, logits min=-15.94, max=28.00
+    Step 170, micro 0: ce=0.9659, logits min=-16.25, max=27.25
+    Step 170, micro 1: ce=0.6720, logits min=-16.12, max=40.75
+  Step 170/500: loss=0.8190, grad_norm=15.2922, lr=4.01e-05, time=0.49s, avg=0.28s
+    Step 171, micro 0: ce=0.7462, logits min=-18.88, max=27.38
+    Step 171, micro 1: ce=0.6986, logits min=-17.38, max=26.25
+    Step 172, micro 0: ce=0.9726, logits min=-15.88, max=28.75
+    Step 172, micro 1: ce=0.6811, logits min=-14.44, max=37.50
+    Step 173, micro 0: ce=0.5330, logits min=-12.06, max=28.75
+    Step 173, micro 1: ce=0.4343, logits min=-15.19, max=28.88
+    Step 174, micro 0: ce=0.6109, logits min=-19.12, max=26.25
+    Step 174, micro 1: ce=0.9419, logits min=-16.88, max=23.00
+    Step 175, micro 0: ce=0.6304, logits min=-12.56, max=26.62
+    Step 175, micro 1: ce=0.5382, logits min=-16.50, max=25.62
+    Step 176, micro 0: ce=0.6338, logits min=-20.25, max=27.12
+    Step 176, micro 1: ce=0.7275, logits min=-18.75, max=38.25
+    Step 177, micro 0: ce=0.6256, logits min=-17.62, max=38.75
+    Step 177, micro 1: ce=0.4258, logits min=-17.62, max=29.25
+    Step 178, micro 0: ce=0.7013, logits min=-14.06, max=40.50
+    Step 178, micro 1: ce=0.6248, logits min=-16.75, max=30.00
+    Step 179, micro 0: ce=0.4062, logits min=-21.50, max=29.75
+    Step 179, micro 1: ce=0.4221, logits min=-14.62, max=33.00
+    Step 180, micro 0: ce=0.4389, logits min=-18.75, max=28.50
+    Step 180, micro 1: ce=0.5687, logits min=-18.12, max=49.50
+  Step 180/500: loss=0.5038, grad_norm=7.3143, lr=3.89e-05, time=0.34s, avg=0.28s
+    Step 181, micro 0: ce=0.5631, logits min=-18.88, max=33.25
+    Step 181, micro 1: ce=0.4937, logits min=-19.38, max=29.00
+    Step 182, micro 0: ce=0.8926, logits min=-13.19, max=33.25
+    Step 182, micro 1: ce=0.6998, logits min=-12.94, max=30.38
+    Step 183, micro 0: ce=0.5090, logits min=-14.75, max=27.88
+    Step 183, micro 1: ce=0.3624, logits min=-14.88, max=23.12
+    Step 184, micro 0: ce=0.3626, logits min=-12.00, max=25.38
+    Step 184, micro 1: ce=0.6728, logits min=-16.38, max=39.50
+    Step 185, micro 0: ce=0.6072, logits min=-15.00, max=27.88
+    Step 185, micro 1: ce=0.3684, logits min=-12.81, max=28.62
+    Step 186, micro 0: ce=0.5663, logits min=-19.75, max=27.62
+    Step 186, micro 1: ce=0.8654, logits min=-13.31, max=25.12
+    Step 187, micro 0: ce=0.4294, logits min=-23.50, max=39.00
+    Step 187, micro 1: ce=0.4992, logits min=-24.12, max=59.50
+    Step 188, micro 0: ce=0.4851, logits min=-15.31, max=55.25
+    Step 188, micro 1: ce=0.8215, logits min=-19.25, max=32.25
+    Step 189, micro 0: ce=0.5587, logits min=-20.62, max=53.00
+    Step 189, micro 1: ce=0.3839, logits min=-13.69, max=25.62
+    Step 190, micro 0: ce=0.4828, logits min=-12.94, max=31.12
+    Step 190, micro 1: ce=0.5935, logits min=-18.25, max=42.75
+  Step 190/500: loss=0.5382, grad_norm=9.6642, lr=3.76e-05, time=0.32s, avg=0.28s
+    Step 191, micro 0: ce=0.2721, logits min=-15.25, max=27.50
+    Step 191, micro 1: ce=0.6023, logits min=-16.38, max=39.25
+    Step 192, micro 0: ce=0.4564, logits min=-13.31, max=37.75
+    Step 192, micro 1: ce=0.4352, logits min=-12.56, max=45.50
+    Step 193, micro 0: ce=0.3741, logits min=-14.62, max=33.75
+    Step 193, micro 1: ce=0.7918, logits min=-13.56, max=35.00
+    Step 194, micro 0: ce=0.5128, logits min=-15.25, max=31.62
+    Step 194, micro 1: ce=0.3074, logits min=-16.62, max=31.88
+    Step 195, micro 0: ce=0.5036, logits min=-12.81, max=35.25
+    Step 195, micro 1: ce=0.5989, logits min=-14.81, max=36.00
+    Step 196, micro 0: ce=0.3295, logits min=-17.25, max=35.25
+    Step 196, micro 1: ce=0.5539, logits min=-17.75, max=33.00
+    Step 197, micro 0: ce=0.3715, logits min=-15.06, max=33.75
+    Step 197, micro 1: ce=0.3381, logits min=-19.00, max=50.25
+    Step 198, micro 0: ce=0.5402, logits min=-14.50, max=47.25
+    Step 198, micro 1: ce=0.4471, logits min=-18.25, max=45.25
+    Step 199, micro 0: ce=0.7601, logits min=-19.75, max=42.00
+    Step 199, micro 1: ce=0.4749, logits min=-15.25, max=46.00
+    Step 200, micro 0: ce=0.4355, logits min=-20.75, max=34.75
+    Step 200, micro 1: ce=0.4389, logits min=-17.88, max=53.25
+  Step 200/500: loss=0.4372, grad_norm=7.7689, lr=3.62e-05, time=0.34s, avg=0.28s
+  Computing val loss at step 200...
+  Val loss: 0.4528 (min: 0.4528)
+  Computing val EM at step 200...
+  Val EM: 0.2200 (88/400)
+  First-token accuracy: 1.0000
+    Step 201, micro 0: ce=0.7281, logits min=-14.44, max=37.50
+    Step 201, micro 1: ce=0.2875, logits min=-21.38, max=32.00
+    Step 202, micro 0: ce=0.5021, logits min=-27.75, max=53.50
+    Step 202, micro 1: ce=0.7255, logits min=-20.88, max=56.50
+    Step 203, micro 0: ce=0.6037, logits min=-16.88, max=41.00
+    Step 203, micro 1: ce=0.4014, logits min=-21.75, max=37.25
+    Step 204, micro 0: ce=0.6554, logits min=-15.31, max=45.50
+    Step 204, micro 1: ce=0.2837, logits min=-14.81, max=57.00
+    Step 205, micro 0: ce=0.2727, logits min=-16.75, max=38.50
+    Step 205, micro 1: ce=0.3939, logits min=-23.25, max=38.50
+    Step 206, micro 0: ce=0.4663, logits min=-17.12, max=36.50
+    Step 206, micro 1: ce=0.6712, logits min=-27.00, max=56.75
+    Step 207, micro 0: ce=0.4518, logits min=-18.00, max=36.75
+    Step 207, micro 1: ce=0.7057, logits min=-13.81, max=52.75
+    Step 208, micro 0: ce=0.6071, logits min=-20.38, max=33.25
+    Step 208, micro 1: ce=0.3996, logits min=-17.75, max=38.50
+    Step 209, micro 0: ce=0.6019, logits min=-17.25, max=48.50
+    Step 209, micro 1: ce=0.6314, logits min=-13.81, max=43.25
+    Step 210, micro 0: ce=0.4255, logits min=-19.50, max=42.00
+    Step 210, micro 1: ce=0.5424, logits min=-16.12, max=40.50
+  Step 210/500: loss=0.4840, grad_norm=8.4187, lr=3.49e-05, time=0.22s, avg=0.28s
+    Step 211, micro 0: ce=0.2635, logits min=-13.44, max=38.75
+    Step 211, micro 1: ce=0.1768, logits min=-19.50, max=37.75
+    Step 212, micro 0: ce=0.4632, logits min=-22.75, max=50.00
+    Step 212, micro 1: ce=0.3495, logits min=-17.75, max=52.00
+    Step 213, micro 0: ce=0.3760, logits min=-19.12, max=63.25
+    Step 213, micro 1: ce=0.3961, logits min=-15.56, max=48.75
+    Step 214, micro 0: ce=0.3754, logits min=-11.75, max=36.00
+    Step 214, micro 1: ce=0.5544, logits min=-17.12, max=59.75
+    Step 215, micro 0: ce=0.2284, logits min=-14.25, max=40.50
+    Step 215, micro 1: ce=0.1617, logits min=-14.50, max=38.25
+    Step 216, micro 0: ce=0.7427, logits min=-13.06, max=49.75
+    Step 216, micro 1: ce=0.4407, logits min=-18.25, max=37.25
+    Step 217, micro 0: ce=0.2878, logits min=-15.62, max=35.00
+    Step 217, micro 1: ce=0.5699, logits min=-17.88, max=58.75
+    Step 218, micro 0: ce=0.5780, logits min=-13.81, max=46.50
+    Step 218, micro 1: ce=0.1372, logits min=-13.69, max=40.25
+    Step 219, micro 0: ce=0.1392, logits min=-13.81, max=37.75
+    Step 219, micro 1: ce=0.4039, logits min=-14.44, max=35.25
+    Step 220, micro 0: ce=0.1718, logits min=-19.50, max=43.25
+    Step 220, micro 1: ce=0.3415, logits min=-14.00, max=33.25
+  Step 220/500: loss=0.2567, grad_norm=6.4792, lr=3.35e-05, time=0.22s, avg=0.28s
+    Step 221, micro 0: ce=0.2756, logits min=-15.56, max=35.00
+    Step 221, micro 1: ce=0.5098, logits min=-20.50, max=52.75
+    Step 222, micro 0: ce=0.4120, logits min=-15.81, max=40.75
+    Step 222, micro 1: ce=0.5444, logits min=-13.62, max=37.50
+    Step 223, micro 0: ce=0.2508, logits min=-14.81, max=37.75
+    Step 223, micro 1: ce=0.3659, logits min=-16.75, max=28.25
+    Step 224, micro 0: ce=0.1332, logits min=-16.50, max=38.75
+    Step 224, micro 1: ce=0.2580, logits min=-18.25, max=34.75
+    Step 225, micro 0: ce=0.3887, logits min=-13.56, max=52.75
+    Step 225, micro 1: ce=0.4012, logits min=-17.00, max=29.12
+    Step 226, micro 0: ce=0.2431, logits min=-13.31, max=55.50
+    Step 226, micro 1: ce=0.1954, logits min=-14.44, max=55.50
+    Step 227, micro 0: ce=0.2618, logits min=-13.25, max=41.25
+    Step 227, micro 1: ce=0.1433, logits min=-13.44, max=42.00
+    Step 228, micro 0: ce=0.4406, logits min=-16.50, max=36.75
+    Step 228, micro 1: ce=0.2724, logits min=-15.00, max=40.25
+    Step 229, micro 0: ce=0.1157, logits min=-15.75, max=37.75
+    Step 229, micro 1: ce=0.2735, logits min=-18.62, max=63.00
+    Step 230, micro 0: ce=0.2928, logits min=-14.81, max=40.25
+    Step 230, micro 1: ce=0.3574, logits min=-16.38, max=56.25
+  Step 230/500: loss=0.3251, grad_norm=8.2829, lr=3.20e-05, time=0.16s, avg=0.28s
+    Step 231, micro 0: ce=0.2337, logits min=-13.94, max=62.25
+    Step 231, micro 1: ce=0.1416, logits min=-19.25, max=40.00
+    Step 232, micro 0: ce=0.1461, logits min=-13.62, max=44.25
+    Step 232, micro 1: ce=0.3338, logits min=-14.25, max=39.75
+    Step 233, micro 0: ce=0.3303, logits min=-13.56, max=65.00
+    Step 233, micro 1: ce=0.5007, logits min=-15.56, max=66.00
+    Step 234, micro 0: ce=0.4145, logits min=-14.38, max=39.25
+    Step 234, micro 1: ce=0.3095, logits min=-17.75, max=45.00
+    Step 235, micro 0: ce=0.1233, logits min=-17.88, max=40.00
+    Step 235, micro 1: ce=0.1250, logits min=-14.69, max=39.75
+    Step 236, micro 0: ce=0.3566, logits min=-17.50, max=60.00
+    Step 236, micro 1: ce=0.2414, logits min=-15.19, max=63.25
+    Step 237, micro 0: ce=0.3304, logits min=-16.50, max=72.00
+    Step 237, micro 1: ce=0.3946, logits min=-17.38, max=69.00
+    Step 238, micro 0: ce=0.2778, logits min=-13.25, max=67.50
+    Step 238, micro 1: ce=0.4036, logits min=-16.00, max=68.00
+    Step 239, micro 0: ce=0.5092, logits min=-17.62, max=51.00
+    Step 239, micro 1: ce=0.6455, logits min=-15.44, max=58.25
+    Step 240, micro 0: ce=0.3803, logits min=-14.06, max=43.25
+    Step 240, micro 1: ce=0.3143, logits min=-18.12, max=70.00
+  Step 240/500: loss=0.3473, grad_norm=5.6457, lr=3.06e-05, time=0.31s, avg=0.28s
+    Step 241, micro 0: ce=0.3102, logits min=-15.31, max=48.25
+    Step 241, micro 1: ce=0.3205, logits min=-14.31, max=69.50
+    Step 242, micro 0: ce=0.1871, logits min=-17.88, max=38.25
+    Step 242, micro 1: ce=0.1901, logits min=-14.50, max=45.50
+    Step 243, micro 0: ce=0.0887, logits min=-22.75, max=41.25
+    Step 243, micro 1: ce=0.1610, logits min=-14.69, max=46.25
+    Step 244, micro 0: ce=0.4716, logits min=-13.44, max=48.00
+    Step 244, micro 1: ce=0.5557, logits min=-19.50, max=56.25
+    Step 245, micro 0: ce=0.3258, logits min=-15.50, max=42.75
+    Step 245, micro 1: ce=0.1813, logits min=-17.62, max=41.75
+    Step 246, micro 0: ce=0.1052, logits min=-17.62, max=41.00
+    Step 246, micro 1: ce=0.2660, logits min=-18.38, max=39.50
+    Step 247, micro 0: ce=0.1061, logits min=-18.25, max=40.25
+    Step 247, micro 1: ce=0.2646, logits min=-17.50, max=36.75
+    Step 248, micro 0: ce=0.3321, logits min=-18.25, max=34.50
+    Step 248, micro 1: ce=0.2016, logits min=-14.81, max=40.25
+    Step 249, micro 0: ce=0.1657, logits min=-16.38, max=41.50
+    Step 249, micro 1: ce=0.2742, logits min=-13.56, max=40.50
+    Step 250, micro 0: ce=0.2650, logits min=-19.62, max=45.50
+    Step 250, micro 1: ce=0.0915, logits min=-17.00, max=40.50
+  Step 250/500: loss=0.1782, grad_norm=3.7590, lr=2.91e-05, time=0.38s, avg=0.28s
+    Step 251, micro 0: ce=0.2569, logits min=-15.56, max=37.25
+    Step 251, micro 1: ce=0.4977, logits min=-14.88, max=44.75
+    Step 252, micro 0: ce=0.1623, logits min=-17.88, max=65.00
+    Step 252, micro 1: ce=0.0974, logits min=-16.62, max=42.25
+    Step 253, micro 0: ce=0.1994, logits min=-18.75, max=68.00
+    Step 253, micro 1: ce=0.0691, logits min=-16.50, max=40.25
+    Step 254, micro 0: ce=0.3101, logits min=-13.56, max=43.25
+    Step 254, micro 1: ce=0.2930, logits min=-17.50, max=70.50
+    Step 255, micro 0: ce=0.1242, logits min=-14.12, max=42.75
+    Step 255, micro 1: ce=0.2557, logits min=-14.50, max=66.50
+    Step 256, micro 0: ce=2.3074, logits min=-13.81, max=65.50
+    Step 256, micro 1: ce=0.1239, logits min=-16.12, max=40.00
+    Step 257, micro 0: ce=0.3093, logits min=-17.75, max=60.75
+    Step 257, micro 1: ce=0.3128, logits min=-16.62, max=64.50
+    Step 258, micro 0: ce=0.3360, logits min=-14.06, max=57.25
+    Step 258, micro 1: ce=0.1125, logits min=-13.56, max=40.00
+    Step 259, micro 0: ce=0.0819, logits min=-17.00, max=41.50
+    Step 259, micro 1: ce=0.1926, logits min=-21.50, max=58.50
+    Step 260, micro 0: ce=0.1016, logits min=-18.88, max=41.50
+    Step 260, micro 1: ce=0.2656, logits min=-13.62, max=37.00
+  Step 260/500: loss=0.1836, grad_norm=5.6874, lr=2.76e-05, time=0.20s, avg=0.28s
+    Step 261, micro 0: ce=0.2296, logits min=-16.62, max=48.50
+    Step 261, micro 1: ce=0.2376, logits min=-16.62, max=63.00
+    Step 262, micro 0: ce=0.3138, logits min=-19.88, max=38.25
+    Step 262, micro 1: ce=0.1390, logits min=-17.12, max=39.75
+    Step 263, micro 0: ce=0.3565, logits min=-18.62, max=36.50
+    Step 263, micro 1: ce=0.4765, logits min=-19.25, max=72.00
+    Step 264, micro 0: ce=0.3687, logits min=-14.19, max=46.50
+    Step 264, micro 1: ce=0.0884, logits min=-13.56, max=38.00
+    Step 265, micro 0: ce=0.0801, logits min=-15.75, max=40.25
+    Step 265, micro 1: ce=0.2061, logits min=-17.38, max=36.75
+    Step 266, micro 0: ce=0.2078, logits min=-13.81, max=76.00
+    Step 266, micro 1: ce=0.2514, logits min=-16.25, max=73.50
+    Step 267, micro 0: ce=0.0952, logits min=-17.12, max=38.00
+    Step 267, micro 1: ce=0.1838, logits min=-15.62, max=39.00
+    Step 268, micro 0: ce=0.4307, logits min=-14.69, max=34.25
+    Step 268, micro 1: ce=0.0803, logits min=-13.88, max=38.75
+    Step 269, micro 0: ce=0.4285, logits min=-14.12, max=44.25
+    Step 269, micro 1: ce=0.1128, logits min=-14.38, max=39.25
+    Step 270, micro 0: ce=0.4277, logits min=-14.19, max=50.25
+    Step 270, micro 1: ce=0.2397, logits min=-13.25, max=76.50
+  Step 270/500: loss=0.3337, grad_norm=18.6853, lr=2.62e-05, time=0.16s, avg=0.28s
+    Step 271, micro 0: ce=0.0990, logits min=-19.25, max=39.25
+    Step 271, micro 1: ce=0.2701, logits min=-14.19, max=65.00
+    Step 272, micro 0: ce=0.2852, logits min=-19.88, max=75.00
+    Step 272, micro 1: ce=0.1498, logits min=-15.88, max=40.25
+    Step 273, micro 0: ce=0.0976, logits min=-14.19, max=41.50
+    Step 273, micro 1: ce=0.2938, logits min=-13.50, max=35.50
+    Step 274, micro 0: ce=0.2159, logits min=-14.19, max=36.25
+    Step 274, micro 1: ce=0.2351, logits min=-13.31, max=37.00
+    Step 275, micro 0: ce=0.0581, logits min=-17.00, max=39.75
+    Step 275, micro 1: ce=0.0737, logits min=-22.12, max=40.25
+    Step 276, micro 0: ce=0.0641, logits min=-16.75, max=43.00
+    Step 276, micro 1: ce=0.0804, logits min=-23.38, max=42.25
+    Step 277, micro 0: ce=0.1478, logits min=-14.56, max=39.25
+    Step 277, micro 1: ce=0.1579, logits min=-16.50, max=74.00
+    Step 278, micro 0: ce=0.2222, logits min=-20.12, max=38.00
+    Step 278, micro 1: ce=0.2453, logits min=-16.88, max=37.25
+    Step 279, micro 0: ce=0.0646, logits min=-25.50, max=38.75
+    Step 279, micro 1: ce=0.2835, logits min=-17.12, max=38.75
+    Step 280, micro 0: ce=0.1010, logits min=-16.75, max=40.75
+    Step 280, micro 1: ce=0.1080, logits min=-26.88, max=41.25
+  Step 280/500: loss=0.1045, grad_norm=4.0845, lr=2.47e-05, time=0.49s, avg=0.28s
+    Step 281, micro 0: ce=0.0670, logits min=-17.25, max=39.75
+    Step 281, micro 1: ce=0.2567, logits min=-16.88, max=75.50
+    Step 282, micro 0: ce=0.2518, logits min=-15.69, max=60.75
+    Step 282, micro 1: ce=0.2614, logits min=-14.50, max=36.75
+    Step 283, micro 0: ce=0.0583, logits min=-15.12, max=39.25
+    Step 283, micro 1: ce=0.1492, logits min=-18.75, max=39.25
+    Step 284, micro 0: ce=0.0492, logits min=-20.50, max=40.50
+    Step 284, micro 1: ce=0.0697, logits min=-15.75, max=38.50
+    Step 285, micro 0: ce=0.0777, logits min=-13.69, max=39.00
+    Step 285, micro 1: ce=0.1443, logits min=-14.81, max=67.00
+    Step 286, micro 0: ce=0.2654, logits min=-15.12, max=70.00
+    Step 286, micro 1: ce=0.2131, logits min=-15.00, max=61.75
+    Step 287, micro 0: ce=0.2755, logits min=-16.62, max=76.00
+    Step 287, micro 1: ce=0.2036, logits min=-15.75, max=63.75
+    Step 288, micro 0: ce=0.0600, logits min=-13.69, max=38.00
+    Step 288, micro 1: ce=0.0462, logits min=-14.81, max=41.00
+    Step 289, micro 0: ce=0.2041, logits min=-13.19, max=39.50
+    Step 289, micro 1: ce=0.0438, logits min=-16.38, max=40.50
+    Step 290, micro 0: ce=0.1084, logits min=-13.69, max=71.50
+    Step 290, micro 1: ce=0.1442, logits min=-15.50, max=71.00
+  Step 290/500: loss=0.1263, grad_norm=4.5238, lr=2.33e-05, time=0.20s, avg=0.28s
+    Step 291, micro 0: ce=0.1096, logits min=-15.12, max=40.00
+    Step 291, micro 1: ce=0.0786, logits min=-21.88, max=39.75
+    Step 292, micro 0: ce=0.0410, logits min=-14.56, max=41.00
+    Step 292, micro 1: ce=0.2388, logits min=-13.00, max=79.00
+    Step 293, micro 0: ce=0.0729, logits min=-18.50, max=39.75
+    Step 293, micro 1: ce=0.1461, logits min=-16.75, max=64.50
+    Step 294, micro 0: ce=0.3263, logits min=-17.50, max=55.75
+    Step 294, micro 1: ce=0.0352, logits min=-16.62, max=39.50
+    Step 295, micro 0: ce=0.2224, logits min=-17.50, max=76.00
+    Step 295, micro 1: ce=0.0603, logits min=-14.31, max=40.75
+    Step 296, micro 0: ce=0.2006, logits min=-17.12, max=76.50
+    Step 296, micro 1: ce=0.0401, logits min=-20.25, max=40.75
+    Step 297, micro 0: ce=0.0492, logits min=-15.50, max=39.75
+    Step 297, micro 1: ce=0.1737, logits min=-17.75, max=38.25
+    Step 298, micro 0: ce=0.2375, logits min=-18.00, max=37.00
+    Step 298, micro 1: ce=0.2173, logits min=-13.81, max=38.25
+    Step 299, micro 0: ce=0.0437, logits min=-15.56, max=40.75
+    Step 299, micro 1: ce=1.1534, logits min=-15.19, max=64.00
+    Step 300, micro 0: ce=0.1547, logits min=-22.62, max=86.50
+    Step 300, micro 1: ce=0.0537, logits min=-15.44, max=40.50
+  Step 300/500: loss=0.1042, grad_norm=2.9396, lr=2.18e-05, time=0.34s, avg=0.28s
+  Computing val loss at step 300...
+  Val loss: 0.1342 (min: 0.1342)
+  Computing val EM at step 300...
+  Val EM: 0.7375 (295/400)
+  First-token accuracy: 1.0000
+    Step 301, micro 0: ce=0.2043, logits min=-18.75, max=38.25
+    Step 301, micro 1: ce=0.1553, logits min=-17.88, max=84.50
+    Step 302, micro 0: ce=0.1518, logits min=-17.25, max=91.00
+    Step 302, micro 1: ce=0.1450, logits min=-13.44, max=41.00
+    Step 303, micro 0: ce=0.0575, logits min=-15.56, max=41.75
+    Step 303, micro 1: ce=0.0387, logits min=-13.69, max=38.25
+    Step 304, micro 0: ce=0.0491, logits min=-15.25, max=44.00
+    Step 304, micro 1: ce=0.0487, logits min=-21.62, max=38.50
+    Step 305, micro 0: ce=0.0334, logits min=-17.00, max=43.75
+    Step 305, micro 1: ce=0.2181, logits min=-18.62, max=40.25
+    Step 306, micro 0: ce=0.2040, logits min=-13.88, max=63.50
+    Step 306, micro 1: ce=0.2153, logits min=-13.25, max=46.25
+    Step 307, micro 0: ce=0.0284, logits min=-17.75, max=44.25
+    Step 307, micro 1: ce=0.0937, logits min=-18.12, max=41.25
+    Step 308, micro 0: ce=0.1112, logits min=-13.62, max=68.50
+    Step 308, micro 1: ce=0.2333, logits min=-20.75, max=39.75
+    Step 309, micro 0: ce=0.2505, logits min=-14.88, max=73.00
+    Step 309, micro 1: ce=0.0422, logits min=-13.56, max=42.00
+    Step 310, micro 0: ce=0.3674, logits min=-20.50, max=44.75
+    Step 310, micro 1: ce=0.0348, logits min=-16.25, max=39.50
+  Step 310/500: loss=0.2011, grad_norm=4.4459, lr=2.04e-05, time=0.34s, avg=0.28s
+    Step 311, micro 0: ce=0.0591, logits min=-13.62, max=42.00
+    Step 311, micro 1: ce=0.4140, logits min=-16.62, max=45.50
+    Step 312, micro 0: ce=0.3476, logits min=-14.19, max=69.50
+    Step 312, micro 1: ce=0.1875, logits min=-13.50, max=40.50
+    Step 313, micro 0: ce=0.0543, logits min=-18.00, max=39.00
+    Step 313, micro 1: ce=0.1067, logits min=-16.88, max=44.00
+    Step 314, micro 0: ce=1.3635, logits min=-17.50, max=42.50
+    Step 314, micro 1: ce=0.1280, logits min=-16.62, max=78.50
+    Step 315, micro 0: ce=0.0463, logits min=-21.38, max=41.25
+    Step 315, micro 1: ce=0.4152, logits min=-13.12, max=42.25
+    Step 316, micro 0: ce=0.1286, logits min=-21.62, max=40.00
+    Step 316, micro 1: ce=0.4625, logits min=-13.56, max=38.50
+    Step 317, micro 0: ce=0.4278, logits min=-14.31, max=35.75
+    Step 317, micro 1: ce=0.0705, logits min=-15.06, max=36.25
+    Step 318, micro 0: ce=0.2867, logits min=-13.50, max=36.00
+    Step 318, micro 1: ce=0.0398, logits min=-17.25, max=36.25
+    Step 319, micro 0: ce=0.0746, logits min=-17.00, max=35.25
+    Step 319, micro 1: ce=0.2230, logits min=-17.25, max=68.00
+    Step 320, micro 0: ce=0.2395, logits min=-17.25, max=65.50
+    Step 320, micro 1: ce=0.0509, logits min=-16.62, max=34.00
+  Step 320/500: loss=0.1452, grad_norm=3.3237, lr=1.90e-05, time=0.22s, avg=0.28s
+    Step 321, micro 0: ce=0.0305, logits min=-25.00, max=35.25
+    Step 321, micro 1: ce=0.1769, logits min=-17.25, max=77.50
+    Step 322, micro 0: ce=0.2171, logits min=-13.56, max=66.50
+    Step 322, micro 1: ce=0.0402, logits min=-13.88, max=33.25
+    Step 323, micro 0: ce=0.1908, logits min=-16.00, max=83.00
+    Step 323, micro 1: ce=0.1200, logits min=-19.62, max=87.00
+    Step 324, micro 0: ce=0.3355, logits min=-17.75, max=34.25
+    Step 324, micro 1: ce=0.2956, logits min=-13.19, max=36.75
+    Step 325, micro 0: ce=0.1826, logits min=-13.94, max=57.00
+    Step 325, micro 1: ce=0.2410, logits min=-18.00, max=56.75
+    Step 326, micro 0: ce=0.3727, logits min=-14.88, max=81.50
+    Step 326, micro 1: ce=0.1606, logits min=-16.62, max=86.00
+    Step 327, micro 0: ce=0.0659, logits min=-17.00, max=35.25
+    Step 327, micro 1: ce=0.1242, logits min=-20.00, max=82.00
+    Step 328, micro 0: ce=0.0276, logits min=-18.88, max=36.50
+    Step 328, micro 1: ce=0.0457, logits min=-19.25, max=34.00
+    Step 329, micro 0: ce=0.0466, logits min=-13.62, max=33.50
+    Step 329, micro 1: ce=0.1807, logits min=-17.62, max=32.25
+    Step 330, micro 0: ce=0.0537, logits min=-16.25, max=30.38
+    Step 330, micro 1: ce=0.0326, logits min=-18.25, max=29.75
+  Step 330/500: loss=0.0431, grad_norm=1.6933, lr=1.77e-05, time=0.49s, avg=0.28s
+    Step 331, micro 0: ce=0.0523, logits min=-14.75, max=33.25
+    Step 331, micro 1: ce=0.2182, logits min=-15.12, max=82.00
+    Step 332, micro 0: ce=0.0989, logits min=-14.12, max=34.25
+    Step 332, micro 1: ce=0.0238, logits min=-18.00, max=33.25
+    Step 333, micro 0: ce=0.1859, logits min=-15.62, max=31.25
+    Step 333, micro 1: ce=0.2307, logits min=-18.38, max=32.25
+    Step 334, micro 0: ce=0.0243, logits min=-16.12, max=33.75
+    Step 334, micro 1: ce=0.1910, logits min=-13.62, max=54.75
+    Step 335, micro 0: ce=0.0426, logits min=-16.12, max=31.25
+    Step 335, micro 1: ce=0.0460, logits min=-19.25, max=32.00
+    Step 336, micro 0: ce=0.0401, logits min=-17.50, max=33.25
+    Step 336, micro 1: ce=0.1803, logits min=-15.75, max=47.50
+    Step 337, micro 0: ce=0.0435, logits min=-17.50, max=35.50
+    Step 337, micro 1: ce=0.2383, logits min=-17.00, max=85.00
+    Step 338, micro 0: ce=0.1449, logits min=-14.19, max=57.50
+    Step 338, micro 1: ce=0.0469, logits min=-13.88, max=33.50
+    Step 339, micro 0: ce=0.1853, logits min=-13.69, max=32.00
+    Step 339, micro 1: ce=0.0383, logits min=-18.62, max=34.75
+    Step 340, micro 0: ce=0.1017, logits min=-14.69, max=80.50
+    Step 340, micro 1: ce=0.2072, logits min=-16.38, max=93.00
+  Step 340/500: loss=0.1544, grad_norm=3.0229, lr=1.64e-05, time=0.20s, avg=0.28s
+    Step 341, micro 0: ce=0.0292, logits min=-20.38, max=30.75
+    Step 341, micro 1: ce=0.0956, logits min=-16.12, max=32.00
+    Step 342, micro 0: ce=0.0452, logits min=-18.75, max=35.25
+    Step 342, micro 1: ce=0.2355, logits min=-13.75, max=31.38
+    Step 343, micro 0: ce=0.2012, logits min=-14.12, max=53.50
+    Step 343, micro 1: ce=0.0275, logits min=-15.38, max=34.50
+    Step 344, micro 0: ce=0.1944, logits min=-17.25, max=28.50
+    Step 344, micro 1: ce=0.0806, logits min=-15.75, max=37.00
+    Step 345, micro 0: ce=0.1172, logits min=-15.94, max=94.00
+    Step 345, micro 1: ce=0.0362, logits min=-13.44, max=33.75
+    Step 346, micro 0: ce=0.1492, logits min=-13.62, max=57.00
+    Step 346, micro 1: ce=0.1645, logits min=-13.62, max=37.00
+    Step 347, micro 0: ce=0.1992, logits min=-14.19, max=91.50
+    Step 347, micro 1: ce=0.1591, logits min=-16.88, max=65.00
+    Step 348, micro 0: ce=0.1532, logits min=-16.50, max=31.25
+    Step 348, micro 1: ce=0.0355, logits min=-16.12, max=32.50
+    Step 349, micro 0: ce=0.0246, logits min=-15.69, max=33.50
+    Step 349, micro 1: ce=0.1761, logits min=-19.25, max=92.00
+    Step 350, micro 0: ce=0.1730, logits min=-13.88, max=31.00
+    Step 350, micro 1: ce=0.0519, logits min=-16.00, max=33.25
+  Step 350/500: loss=0.1125, grad_norm=3.8947, lr=1.51e-05, time=0.34s, avg=0.28s
+    Step 351, micro 0: ce=0.1637, logits min=-16.38, max=28.12
+    Step 351, micro 1: ce=0.0259, logits min=-17.88, max=30.62
+    Step 352, micro 0: ce=0.0919, logits min=-19.12, max=79.50
+    Step 352, micro 1: ce=0.1710, logits min=-16.50, max=32.50
+    Step 353, micro 0: ce=0.1954, logits min=-20.00, max=31.75
+    Step 353, micro 1: ce=0.1304, logits min=-13.25, max=47.50
+    Step 354, micro 0: ce=0.0902, logits min=-13.44, max=71.50
+    Step 354, micro 1: ce=0.1975, logits min=-13.62, max=31.12
+    Step 355, micro 0: ce=0.0299, logits min=-17.25, max=34.50
+    Step 355, micro 1: ce=0.1691, logits min=-14.12, max=34.50
+    Step 356, micro 0: ce=0.1389, logits min=-17.88, max=31.38
+    Step 356, micro 1: ce=0.3616, logits min=-16.25, max=74.50
+    Step 357, micro 0: ce=0.0329, logits min=-18.50, max=33.00
+    Step 357, micro 1: ce=0.0210, logits min=-18.00, max=34.00
+    Step 358, micro 0: ce=0.0624, logits min=-25.62, max=29.38
+    Step 358, micro 1: ce=0.0187, logits min=-13.38, max=37.00
+    Step 359, micro 0: ce=0.0269, logits min=-14.19, max=34.50
+    Step 359, micro 1: ce=0.0831, logits min=-15.81, max=78.00
+    Step 360, micro 0: ce=0.1497, logits min=-19.50, max=63.75
+    Step 360, micro 1: ce=0.1453, logits min=-24.00, max=59.75
+  Step 360/500: loss=0.1475, grad_norm=5.7981, lr=1.39e-05, time=0.22s, avg=0.28s
+    Step 361, micro 0: ce=0.1371, logits min=-18.75, max=54.50
+    Step 361, micro 1: ce=0.0353, logits min=-13.50, max=33.25
+    Step 362, micro 0: ce=0.0205, logits min=-16.00, max=35.00
+    Step 362, micro 1: ce=0.0263, logits min=-18.12, max=33.00
+    Step 363, micro 0: ce=0.0184, logits min=-14.25, max=33.25
+    Step 363, micro 1: ce=0.1514, logits min=-17.12, max=32.50
+    Step 364, micro 0: ce=0.1603, logits min=-18.75, max=40.00
+    Step 364, micro 1: ce=0.0945, logits min=-15.44, max=91.00
+    Step 365, micro 0: ce=0.0213, logits min=-14.12, max=34.50
+    Step 365, micro 1: ce=0.0227, logits min=-15.44, max=34.25
+    Step 366, micro 0: ce=0.0389, logits min=-15.69, max=31.12
+    Step 366, micro 1: ce=0.0944, logits min=-15.69, max=84.50
+    Step 367, micro 0: ce=0.1549, logits min=-15.00, max=90.00
+    Step 367, micro 1: ce=0.1944, logits min=-16.12, max=94.00
+    Step 368, micro 0: ce=0.1318, logits min=-16.38, max=55.75
+    Step 368, micro 1: ce=0.0282, logits min=-17.50, max=31.88
+    Step 369, micro 0: ce=0.0276, logits min=-13.25, max=31.12
+    Step 369, micro 1: ce=0.0293, logits min=-13.69, max=33.25
+    Step 370, micro 0: ce=0.1306, logits min=-20.25, max=30.12
+    Step 370, micro 1: ce=0.1286, logits min=-13.94, max=68.00
+  Step 370/500: loss=0.1296, grad_norm=3.7078, lr=1.28e-05, time=0.18s, avg=0.27s
+    Step 371, micro 0: ce=0.1900, logits min=-14.88, max=95.50
+    Step 371, micro 1: ce=0.1890, logits min=-14.81, max=91.00
+    Step 372, micro 0: ce=0.0758, logits min=-17.88, max=84.50
+    Step 372, micro 1: ce=0.1091, logits min=-13.56, max=53.25
+    Step 373, micro 0: ce=0.1208, logits min=-14.19, max=33.50
+    Step 373, micro 1: ce=0.1415, logits min=-16.25, max=32.00
+    Step 374, micro 0: ce=0.2442, logits min=-16.62, max=79.50
+    Step 374, micro 1: ce=0.0746, logits min=-14.25, max=84.50
+    Step 375, micro 0: ce=0.0312, logits min=-15.88, max=32.50
+    Step 375, micro 1: ce=0.0267, logits min=-14.06, max=35.00
+    Step 376, micro 0: ce=0.0167, logits min=-17.62, max=32.25
+    Step 376, micro 1: ce=0.0837, logits min=-17.12, max=81.50
+    Step 377, micro 0: ce=0.0267, logits min=-20.62, max=32.00
+    Step 377, micro 1: ce=0.0195, logits min=-13.62, max=35.50
+    Step 378, micro 0: ce=0.0275, logits min=-17.25, max=34.25
+    Step 378, micro 1: ce=0.1073, logits min=-14.50, max=59.75
+    Step 379, micro 0: ce=0.0871, logits min=-15.62, max=93.50
+    Step 379, micro 1: ce=0.2140, logits min=-17.62, max=92.00
+    Step 380, micro 0: ce=0.0149, logits min=-13.69, max=34.75
+    Step 380, micro 1: ce=0.0237, logits min=-13.75, max=35.50
+  Step 380/500: loss=0.0193, grad_norm=0.5570, lr=1.17e-05, time=0.18s, avg=0.27s
+    Step 381, micro 0: ce=0.1391, logits min=-13.75, max=33.25
+    Step 381, micro 1: ce=0.0933, logits min=-14.94, max=91.00
+    Step 382, micro 0: ce=0.0156, logits min=-13.50, max=34.00
+    Step 382, micro 1: ce=0.0174, logits min=-17.75, max=33.25
+    Step 383, micro 0: ce=0.2171, logits min=-17.00, max=90.00
+    Step 383, micro 1: ce=0.0879, logits min=-16.62, max=93.00
+    Step 384, micro 0: ce=0.0269, logits min=-13.69, max=34.75
+    Step 384, micro 1: ce=0.1147, logits min=-20.12, max=56.25
+    Step 385, micro 0: ce=0.1346, logits min=-13.06, max=34.75
+    Step 385, micro 1: ce=0.0667, logits min=-15.44, max=87.50
+    Step 386, micro 0: ce=0.0791, logits min=-15.19, max=90.00
+    Step 386, micro 1: ce=0.0265, logits min=-14.12, max=33.50
+    Step 387, micro 0: ce=0.0138, logits min=-13.56, max=35.00
+    Step 387, micro 1: ce=0.1139, logits min=-16.50, max=36.00
+    Step 388, micro 0: ce=0.0228, logits min=-17.75, max=32.75
+    Step 388, micro 1: ce=0.1040, logits min=-17.38, max=33.75
+    Step 389, micro 0: ce=0.1178, logits min=-14.88, max=33.50
+    Step 389, micro 1: ce=0.1323, logits min=-18.75, max=45.00
+    Step 390, micro 0: ce=0.0141, logits min=-19.25, max=33.75
+    Step 390, micro 1: ce=0.1789, logits min=-16.50, max=92.50
+  Step 390/500: loss=0.0965, grad_norm=3.0631, lr=1.07e-05, time=0.18s, avg=0.27s
+    Step 391, micro 0: ce=0.1112, logits min=-16.38, max=62.75
+    Step 391, micro 1: ce=0.0523, logits min=-13.75, max=31.88
+    Step 392, micro 0: ce=0.0224, logits min=-14.19, max=34.25
+    Step 392, micro 1: ce=0.2046, logits min=-16.25, max=91.50
+    Step 393, micro 0: ce=0.0811, logits min=-15.50, max=79.00
+    Step 393, micro 1: ce=0.1022, logits min=-15.88, max=35.50
+    Step 394, micro 0: ce=0.0730, logits min=-19.62, max=84.00
+    Step 394, micro 1: ce=0.1350, logits min=-13.56, max=31.88
+    Step 395, micro 0: ce=0.0215, logits min=-18.88, max=31.50
+    Step 395, micro 1: ce=0.0171, logits min=-16.75, max=34.75
+    Step 396, micro 0: ce=0.3121, logits min=-14.44, max=54.00
+    Step 396, micro 1: ce=0.0194, logits min=-13.50, max=35.50
+    Step 397, micro 0: ce=0.0216, logits min=-13.50, max=33.50
+    Step 397, micro 1: ce=0.3556, logits min=-18.75, max=58.75
+    Step 398, micro 0: ce=0.0240, logits min=-14.62, max=37.50
+    Step 398, micro 1: ce=0.0144, logits min=-13.19, max=36.00
+    Step 399, micro 0: ce=0.1128, logits min=-17.12, max=89.00
+    Step 399, micro 1: ce=0.0594, logits min=-17.75, max=34.75
+    Step 400, micro 0: ce=0.0324, logits min=-13.69, max=36.25
+    Step 400, micro 1: ce=0.0441, logits min=-13.38, max=35.75
+  Step 400/500: loss=0.0383, grad_norm=1.6948, lr=9.74e-06, time=0.16s, avg=0.27s
+  Computing val loss at step 400...
+  Val loss: 0.0944 (min: 0.0944)
+  Computing val EM at step 400...
+  Val EM: 0.7825 (313/400)
+  First-token accuracy: 1.0000
+    Step 401, micro 0: ce=0.1782, logits min=-16.75, max=93.50
+    Step 401, micro 1: ce=0.0211, logits min=-12.88, max=36.75
+    Step 402, micro 0: ce=0.0145, logits min=-15.44, max=38.00
+    Step 402, micro 1: ce=0.1929, logits min=-16.88, max=83.50
+    Step 403, micro 0: ce=0.1654, logits min=-15.50, max=50.75
+    Step 403, micro 1: ce=0.1413, logits min=-25.38, max=35.50
+    Step 404, micro 0: ce=0.0288, logits min=-13.56, max=34.25
+    Step 404, micro 1: ce=0.1788, logits min=-17.12, max=71.00
+    Step 405, micro 0: ce=0.0125, logits min=-15.75, max=36.25
+    Step 405, micro 1: ce=0.1545, logits min=-15.56, max=35.50
+    Step 406, micro 0: ce=0.0687, logits min=-17.00, max=84.50
+    Step 406, micro 1: ce=0.0154, logits min=-12.88, max=37.00
+    Step 407, micro 0: ce=0.1106, logits min=-14.50, max=81.50
+    Step 407, micro 1: ce=0.0726, logits min=-24.00, max=94.00
+    Step 408, micro 0: ce=0.1256, logits min=-15.88, max=96.50
+    Step 408, micro 1: ce=0.2593, logits min=-15.25, max=87.50
+    Step 409, micro 0: ce=0.1488, logits min=-14.69, max=35.25
+    Step 409, micro 1: ce=0.0247, logits min=-16.88, max=35.25
+    Step 410, micro 0: ce=0.1034, logits min=-20.50, max=67.00
+    Step 410, micro 1: ce=0.0169, logits min=-13.69, max=36.25
+  Step 410/500: loss=0.0601, grad_norm=3.1145, lr=8.87e-06, time=0.38s, avg=0.27s
+    Step 411, micro 0: ce=0.0262, logits min=-15.75, max=35.00
+    Step 411, micro 1: ce=0.3425, logits min=-13.62, max=42.75
+    Step 412, micro 0: ce=0.0162, logits min=-11.69, max=38.00
+    Step 412, micro 1: ce=0.0247, logits min=-15.69, max=39.75
+    Step 413, micro 0: ce=0.0326, logits min=-15.81, max=34.75
+    Step 413, micro 1: ce=0.0141, logits min=-17.62, max=36.00
+    Step 414, micro 0: ce=0.0175, logits min=-17.50, max=35.50
+    Step 414, micro 1: ce=0.0142, logits min=-14.00, max=38.50
+    Step 415, micro 0: ce=0.0212, logits min=-14.38, max=36.25
+    Step 415, micro 1: ce=0.0999, logits min=-15.19, max=71.50
+    Step 416, micro 0: ce=0.3567, logits min=-16.12, max=93.00
+    Step 416, micro 1: ce=0.0216, logits min=-18.75, max=35.00
+    Step 417, micro 0: ce=0.3058, logits min=-17.00, max=47.25
+    Step 417, micro 1: ce=0.0219, logits min=-17.25, max=34.75
+    Step 418, micro 0: ce=0.0144, logits min=-18.88, max=38.50
+    Step 418, micro 1: ce=0.1337, logits min=-14.19, max=45.75
+    Step 419, micro 0: ce=0.2474, logits min=-14.38, max=51.25
+    Step 419, micro 1: ce=0.0226, logits min=-13.50, max=36.25
+    Step 420, micro 0: ce=0.0205, logits min=-16.25, max=35.75
+    Step 420, micro 1: ce=0.0359, logits min=-22.00, max=34.25
+  Step 420/500: loss=0.0282, grad_norm=0.9058, lr=8.09e-06, time=0.38s, avg=0.27s
+    Step 421, micro 0: ce=0.2128, logits min=-24.25, max=100.00
+    Step 421, micro 1: ce=0.0179, logits min=-13.50, max=36.25
+    Step 422, micro 0: ce=0.0677, logits min=-15.25, max=98.00
+    Step 422, micro 1: ce=0.0148, logits min=-22.00, max=36.00
+    Step 423, micro 0: ce=0.1520, logits min=-20.75, max=93.00
+    Step 423, micro 1: ce=0.2465, logits min=-16.25, max=93.50
+    Step 424, micro 0: ce=0.0270, logits min=-13.69, max=35.25
+    Step 424, micro 1: ce=0.0175, logits min=-19.12, max=37.25
+    Step 425, micro 0: ce=0.0146, logits min=-15.81, max=38.25
+    Step 425, micro 1: ce=0.1108, logits min=-13.50, max=53.25
+    Step 426, micro 0: ce=0.1005, logits min=-15.69, max=49.50
+    Step 426, micro 1: ce=0.0160, logits min=-13.88, max=36.25
+    Step 427, micro 0: ce=0.0263, logits min=-14.69, max=35.75
+    Step 427, micro 1: ce=0.0121, logits min=-13.81, max=38.25
+    Step 428, micro 0: ce=0.0918, logits min=-14.19, max=47.75
+    Step 428, micro 1: ce=0.0197, logits min=-23.62, max=35.25
+    Step 429, micro 0: ce=0.0116, logits min=-16.75, max=38.00
+    Step 429, micro 1: ce=0.0107, logits min=-13.75, max=36.50
+    Step 430, micro 0: ce=0.0111, logits min=-20.75, max=41.25
+    Step 430, micro 1: ce=0.0161, logits min=-15.31, max=36.50
+  Step 430/500: loss=0.0136, grad_norm=0.4150, lr=7.39e-06, time=0.38s, avg=0.27s
+    Step 431, micro 0: ce=0.1255, logits min=-15.81, max=33.50
+    Step 431, micro 1: ce=0.0187, logits min=-18.38, max=37.00
+    Step 432, micro 0: ce=0.0113, logits min=-19.62, max=36.50
+    Step 432, micro 1: ce=0.0755, logits min=-14.94, max=87.00
+    Step 433, micro 0: ce=0.1558, logits min=-13.06, max=36.75
+    Step 433, micro 1: ce=0.2972, logits min=-13.12, max=60.00
+    Step 434, micro 0: ce=0.0205, logits min=-20.38, max=34.75
+    Step 434, micro 1: ce=0.1004, logits min=-17.38, max=35.50
+    Step 435, micro 0: ce=0.1205, logits min=-16.00, max=35.00
+    Step 435, micro 1: ce=0.0120, logits min=-16.00, max=36.00
+    Step 436, micro 0: ce=0.0120, logits min=-11.69, max=36.25
+    Step 436, micro 1: ce=0.0164, logits min=-15.94, max=37.75
+    Step 437, micro 0: ce=0.2079, logits min=-16.88, max=98.50
+    Step 437, micro 1: ce=0.1096, logits min=-14.12, max=36.50
+    Step 438, micro 0: ce=0.0293, logits min=-21.00, max=35.75
+    Step 438, micro 1: ce=0.0216, logits min=-17.38, max=36.25
+    Step 439, micro 0: ce=0.1178, logits min=-14.38, max=68.00
+    Step 439, micro 1: ce=0.1302, logits min=-13.69, max=34.50
+    Step 440, micro 0: ce=0.0476, logits min=-16.88, max=96.50
+    Step 440, micro 1: ce=0.0731, logits min=-19.62, max=95.00
+  Step 440/500: loss=0.0604, grad_norm=2.8783, lr=6.77e-06, time=0.22s, avg=0.27s
+    Step 441, micro 0: ce=0.1080, logits min=-18.25, max=55.25
+    Step 441, micro 1: ce=0.0674, logits min=-20.88, max=89.50
+    Step 442, micro 0: ce=0.0181, logits min=-14.50, max=36.75
+    Step 442, micro 1: ce=0.0180, logits min=-18.00, max=35.00
+    Step 443, micro 0: ce=0.0123, logits min=-13.94, max=36.00
+    Step 443, micro 1: ce=0.0128, logits min=-13.81, max=36.00
+    Step 444, micro 0: ce=0.1095, logits min=-16.38, max=100.50
+    Step 444, micro 1: ce=0.0143, logits min=-17.00, max=35.00
+    Step 445, micro 0: ce=0.0126, logits min=-14.06, max=38.75
+    Step 445, micro 1: ce=0.0106, logits min=-14.56, max=38.50
+    Step 446, micro 0: ce=0.1207, logits min=-18.00, max=42.00
+    Step 446, micro 1: ce=0.2703, logits min=-16.62, max=43.50
+    Step 447, micro 0: ce=0.1260, logits min=-17.38, max=99.00
+    Step 447, micro 1: ce=0.0109, logits min=-16.25, max=36.50
+    Step 448, micro 0: ce=0.0135, logits min=-17.50, max=35.25
+    Step 448, micro 1: ce=0.1618, logits min=-17.00, max=98.00
+    Step 449, micro 0: ce=0.0172, logits min=-13.69, max=36.25
+    Step 449, micro 1: ce=0.0112, logits min=-18.00, max=37.25
+    Step 450, micro 0: ce=0.0943, logits min=-19.50, max=36.50
+    Step 450, micro 1: ce=0.1028, logits min=-16.12, max=35.25
+  Step 450/500: loss=0.0985, grad_norm=5.1682, lr=6.24e-06, time=0.26s, avg=0.27s
+    Step 451, micro 0: ce=0.2070, logits min=-16.62, max=98.00
+    Step 451, micro 1: ce=0.0122, logits min=-19.50, max=35.50
+    Step 452, micro 0: ce=0.0161, logits min=-13.56, max=37.75
+    Step 452, micro 1: ce=0.0148, logits min=-18.62, max=40.00
+    Step 453, micro 0: ce=0.0114, logits min=-15.56, max=38.50
+    Step 453, micro 1: ce=0.0887, logits min=-20.38, max=34.50
+    Step 454, micro 0: ce=0.0142, logits min=-15.62, max=37.50
+    Step 454, micro 1: ce=0.3344, logits min=-17.12, max=95.50
+    Step 455, micro 0: ce=0.0943, logits min=-17.25, max=35.75
+    Step 455, micro 1: ce=0.1889, logits min=-20.62, max=97.50
+    Step 456, micro 0: ce=0.0109, logits min=-13.88, max=38.00
+    Step 456, micro 1: ce=0.0503, logits min=-18.62, max=85.00
+    Step 457, micro 0: ce=0.1046, logits min=-18.12, max=36.00
+    Step 457, micro 1: ce=0.0629, logits min=-14.44, max=86.50
+    Step 458, micro 0: ce=0.0171, logits min=-17.38, max=35.75
+    Step 458, micro 1: ce=0.0110, logits min=-15.94, max=38.75
+    Step 459, micro 0: ce=0.0470, logits min=-18.25, max=93.00
+    Step 459, micro 1: ce=0.0177, logits min=-21.62, max=34.25
+    Step 460, micro 0: ce=0.0888, logits min=-13.69, max=34.50
+    Step 460, micro 1: ce=0.0107, logits min=-13.25, max=37.25
+  Step 460/500: loss=0.0498, grad_norm=2.1187, lr=5.81e-06, time=0.16s, avg=0.27s
+    Step 461, micro 0: ce=0.0908, logits min=-14.06, max=36.00
+    Step 461, micro 1: ce=0.0108, logits min=-16.25, max=36.75
+    Step 462, micro 0: ce=0.5004, logits min=-16.88, max=69.50
+    Step 462, micro 1: ce=0.2139, logits min=-17.62, max=98.00
+    Step 463, micro 0: ce=0.0551, logits min=-16.50, max=97.00
+    Step 463, micro 1: ce=0.0109, logits min=-13.75, max=38.75
+    Step 464, micro 0: ce=0.0155, logits min=-15.31, max=35.75
+    Step 464, micro 1: ce=0.0279, logits min=-18.00, max=34.00
+    Step 465, micro 0: ce=0.0135, logits min=-13.69, max=36.00
+    Step 465, micro 1: ce=0.2304, logits min=-21.00, max=98.50
+    Step 466, micro 0: ce=0.0907, logits min=-14.50, max=35.75
+    Step 466, micro 1: ce=0.0443, logits min=-24.50, max=96.00
+    Step 467, micro 0: ce=0.0162, logits min=-14.06, max=36.75
+    Step 467, micro 1: ce=0.2255, logits min=-17.62, max=104.00
+    Step 468, micro 0: ce=0.0118, logits min=-17.38, max=37.50
+    Step 468, micro 1: ce=0.0101, logits min=-17.38, max=38.00
+    Step 469, micro 0: ce=0.4934, logits min=-13.62, max=54.00
+    Step 469, micro 1: ce=0.0149, logits min=-14.75, max=37.50
+    Step 470, micro 0: ce=0.1169, logits min=-13.25, max=37.25
+    Step 470, micro 1: ce=0.1109, logits min=-15.94, max=35.25
+  Step 470/500: loss=0.1139, grad_norm=4.5600, lr=5.46e-06, time=0.22s, avg=0.27s
+    Step 471, micro 0: ce=0.0141, logits min=-13.00, max=38.75
+    Step 471, micro 1: ce=0.0249, logits min=-17.88, max=34.50
+    Step 472, micro 0: ce=0.0095, logits min=-15.12, max=38.25
+    Step 472, micro 1: ce=0.0162, logits min=-14.38, max=37.75
+    Step 473, micro 0: ce=0.1787, logits min=-20.88, max=85.50
+    Step 473, micro 1: ce=0.0616, logits min=-21.75, max=94.50
+    Step 474, micro 0: ce=0.0140, logits min=-19.25, max=40.50
+    Step 474, micro 1: ce=0.0125, logits min=-18.88, max=37.75
+    Step 475, micro 0: ce=0.0939, logits min=-19.88, max=35.75
+    Step 475, micro 1: ce=0.2176, logits min=-17.75, max=100.00
+    Step 476, micro 0: ce=0.0238, logits min=-16.62, max=36.50
+    Step 476, micro 1: ce=0.0816, logits min=-16.00, max=35.75
+    Step 477, micro 0: ce=0.0095, logits min=-14.38, max=34.00
+    Step 477, micro 1: ce=0.1882, logits min=-18.00, max=91.50
+    Step 478, micro 0: ce=0.0521, logits min=-16.50, max=93.00
+    Step 478, micro 1: ce=0.0085, logits min=-14.88, max=36.25
+    Step 479, micro 0: ce=0.0090, logits min=-13.31, max=38.50
+    Step 479, micro 1: ce=0.0095, logits min=-21.88, max=37.25
+    Step 480, micro 0: ce=0.0452, logits min=-16.62, max=96.50
+    Step 480, micro 1: ce=0.0139, logits min=-15.06, max=37.50
+  Step 480/500: loss=0.0295, grad_norm=1.2122, lr=5.21e-06, time=0.14s, avg=0.27s
+    Step 481, micro 0: ce=0.0262, logits min=-17.00, max=36.50
+    Step 481, micro 1: ce=0.3495, logits min=-17.88, max=101.00
+    Step 482, micro 0: ce=0.0349, logits min=-17.88, max=36.25
+    Step 482, micro 1: ce=0.0465, logits min=-17.50, max=91.50
+    Step 483, micro 0: ce=0.1041, logits min=-15.81, max=37.75
+    Step 483, micro 1: ce=0.1028, logits min=-14.81, max=36.00
+    Step 484, micro 0: ce=0.0452, logits min=-16.12, max=94.00
+    Step 484, micro 1: ce=0.0108, logits min=-17.75, max=37.00
+    Step 485, micro 0: ce=0.1111, logits min=-16.50, max=36.75
+    Step 485, micro 1: ce=0.0158, logits min=-16.62, max=37.50
+    Step 486, micro 0: ce=0.0849, logits min=-13.75, max=39.25
+    Step 486, micro 1: ce=0.0463, logits min=-14.75, max=91.50
+    Step 487, micro 0: ce=0.2263, logits min=-13.44, max=42.25
+    Step 487, micro 1: ce=0.0153, logits min=-14.62, max=38.50
+    Step 488, micro 0: ce=0.0977, logits min=-16.62, max=36.50
+    Step 488, micro 1: ce=0.1989, logits min=-17.25, max=96.50
+    Step 489, micro 0: ce=0.0083, logits min=-18.75, max=38.75
+    Step 489, micro 1: ce=0.0133, logits min=-15.88, max=37.25
+    Step 490, micro 0: ce=0.0087, logits min=-14.25, max=38.50
+    Step 490, micro 1: ce=0.0135, logits min=-19.25, max=37.00
+  Step 490/500: loss=0.0111, grad_norm=0.3194, lr=5.06e-06, time=0.20s, avg=0.27s
+    Step 491, micro 0: ce=0.0199, logits min=-18.50, max=36.50
+    Step 491, micro 1: ce=0.2217, logits min=-16.25, max=100.50
+    Step 492, micro 0: ce=0.0696, logits min=-16.50, max=35.75
+    Step 492, micro 1: ce=0.1830, logits min=-18.75, max=86.00
+    Step 493, micro 0: ce=0.1135, logits min=-13.69, max=46.50
+    Step 493, micro 1: ce=0.0467, logits min=-16.62, max=88.50
+    Step 494, micro 0: ce=0.0124, logits min=-14.75, max=35.50
+    Step 494, micro 1: ce=0.0130, logits min=-13.69, max=39.25
+    Step 495, micro 0: ce=0.1656, logits min=-15.69, max=35.75
+    Step 495, micro 1: ce=0.0153, logits min=-20.38, max=34.75
+    Step 496, micro 0: ce=0.0094, logits min=-14.88, max=38.50
+    Step 496, micro 1: ce=0.1211, logits min=-15.88, max=36.25
+    Step 497, micro 0: ce=0.0109, logits min=-15.75, max=35.00
+    Step 497, micro 1: ce=0.0225, logits min=-14.06, max=37.00
+    Step 498, micro 0: ce=0.1005, logits min=-13.19, max=35.75
+    Step 498, micro 1: ce=0.0896, logits min=-16.25, max=58.50
+    Step 499, micro 0: ce=0.1108, logits min=-18.88, max=46.75
+    Step 499, micro 1: ce=0.1869, logits min=-16.38, max=92.50
+    Step 500, micro 0: ce=0.0132, logits min=-13.62, max=36.25
+    Step 500, micro 1: ce=0.0990, logits min=-16.50, max=36.75
+  Step 500/500: loss=0.0561, grad_norm=2.4655, lr=5.00e-06, time=0.16s, avg=0.27s
+  Computing val loss at step 500...
+  Val loss: 0.0761 (min: 0.0761)
+  Computing val EM at step 500...
+  Val EM: 0.8000 (320/400)
+  First-token accuracy: 1.0000
+
+=== Computing final val EM accuracy ===
+  Val EM accuracy: 0.8000 (320/400)
+  First-token accuracy: 1.0000
+
+=== Saving checkpoint to experiments/07_needle_ft/runs/RETRAIN_20261129_120632/checkpoints/needle_ft_v2.pt (status=OK) ===
+  Checkpoint saved: experiments/07_needle_ft/runs/RETRAIN_20261129_120632/checkpoints/needle_ft_v2.pt
+
+=== Training completed (status=OK) ===
+  Optimizer steps: 500/500
+  Samples seen: 1000
+  Total time: 15.5 min

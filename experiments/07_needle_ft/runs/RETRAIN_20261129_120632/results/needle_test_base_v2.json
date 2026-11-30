@@ -1,0 +1,60 @@
+{
+  "checkpoint": "checkpoints/dense_129m_lc4096_final.pt",
+  "n": 400,
+  "n_correct": 0,
+  "accuracy": 0.0,
+  "by_length": {
+    "512": {
+      "correct": 0,
+      "n": 100,
+      "accuracy": 0.0
+    },
+    "1024": {
+      "correct": 0,
+      "n": 100,
+      "accuracy": 0.0
+    },
+    "2048": {
+      "correct": 0,
+      "n": 100,
+      "accuracy": 0.0
+    },
+    "4096": {
+      "correct": 0,
+      "n": 100,
+      "accuracy": 0.0
+    }
+  },
+  "by_depth": {
+    "0.1": {
+      "correct": 0,
+      "n": 80,
+      "accuracy": 0.0
+    },
+    "0.25": {
+      "correct": 0,
+      "n": 80,
+      "accuracy": 0.0
+    },
+    "0.5": {
+      "correct": 0,
+      "n": 80,
+      "accuracy": 0.0
+    },
+    "0.75": {
+      "correct": 0,
+      "n": 80,
+      "accuracy": 0.0
+    },
+    "0.9": {
+      "correct": 0,
+      "n": 80,
+      "accuracy": 0.0
+    }
+  },
+  "inference_time_s": 103.52155900001526,
+  "max_new_tokens": 16,
+  "scoring": "substring (code in generated text)",
+  "errors": [],
+  "saved_at": "2026-11-29 14:24:09"
+}

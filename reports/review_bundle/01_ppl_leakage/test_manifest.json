@@ -1,0 +1,11 @@
+{
+  "source": "validation-00000-of-00001-869c898b519ad725.parquet",
+  "docs_raw": 21989,
+  "docs": 15388,
+  "chars": 12910192,
+  "min_doc_chars": 200,
+  "dedup": "sha1 exact-match",
+  "filtered_out_exact_duplicates": 6601,
+  "disjoint_from": "train.txt + val.txt (verified: sha1 overlap = 0 after filtering)",
+  "note": "validation parquet was excluded_from_training per corpus manifest; never used for training, validation, or early stopping. 6601 exact-duplicate docs (sha1) with the train/val pool were filtered out. Near-duplicate (fuzzy) overlap is not ruled out (same caveat as the original split)."
+}

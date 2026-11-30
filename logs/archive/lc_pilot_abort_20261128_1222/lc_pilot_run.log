@@ -1,0 +1,12 @@
+==============================================================
+LC PILOT START: 2026-11-28T05:22:26Z
+==============================================================
+--- GPU VRAM check (rocm-smi) ---
+  GPU[0]		: VRAM Total Memory (B): 17095983104
+  GPU[0]		: VRAM Total Used Memory (B): 16542724096
+  GPU[1]		: VRAM Total Memory (B): 17095983104
+  GPU[1]		: VRAM Total Used Memory (B): 16542732288
+  free VRAM: GPU0=0GB GPU1=0GB (need >= 12GB on GPU0)
+  host RAM available: 7GB (need >= 4GB)
+ABORT: insufficient free VRAM on GPU0 (0GB < 12GB). Not running.
+RESULT=ABORT (insufficient VRAM)

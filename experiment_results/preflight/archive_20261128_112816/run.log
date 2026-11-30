@@ -1,0 +1,59 @@
+[2026-11-28T10:32:21Z] === preflight START ===
+[2026-11-28T10:32:21Z] 1. Docker daemon
+[2026-11-28T10:32:21Z]    Docker: OK
+[2026-11-28T10:32:21Z] 2. dutai-llm container
+[2026-11-28T10:32:21Z]    dutai-llm: running
+[2026-11-28T10:32:21Z] 3. GPU VRAM (need >= 12GB on each GPU)
+[2026-11-28T10:32:22Z]   GPU0: free 16GB (need >= 12GB)
+[2026-11-28T10:32:22Z]   GPU1: free 16GB (need >= 12GB)
+[2026-11-28T10:32:22Z]    GPU: OK
+[2026-11-28T10:32:22Z] 4. RAM and disk
+[2026-11-28T10:32:22Z]    RAM available: 12 GB
+[2026-11-28T10:32:22Z]    Disk free: 530G
+[2026-11-28T10:32:22Z] 5. Checkpoints
+[2026-11-28T10:32:22Z]    dense_129m_best.pt: OK
+[2026-11-28T10:32:22Z]    moe4_best.pt: OK
+[2026-11-28T10:32:22Z]    dense_129m_best_int8.pt: OK
+[2026-11-28T10:32:22Z]    moe4_best_int8.pt: OK
+[2026-11-28T10:32:22Z] 6. Dataset and tokenizer
+[2026-11-28T10:32:22Z]    data/corpus/train.txt: OK
+[2026-11-28T10:32:22Z]    data/corpus/val.txt: OK
+[2026-11-28T10:32:22Z]    data/corpus/test.txt: OK
+[2026-11-28T10:32:22Z]    data/tokenizer: OK
+[2026-11-28T10:32:22Z] 7. Dependencies
+[2026-11-28T10:32:23Z]    torch: 2.15.0+rocm10.2.0
+[2026-11-28T10:32:23Z] STATUS: PASS
+[2026-11-28T10:32:30Z] Task preflight already PASSED — skipping (re-run with --force to override)
+[2026-11-28T10:33:39Z] Task preflight already PASSED — skipping (re-run with --force to override)
+[2026-11-28T10:36:17Z] Task preflight already PASSED — skipping (re-run with --force to override)
+[2026-11-28T10:38:01Z] Task preflight already PASSED — skipping (re-run with --force to override)
+[2026-11-28T10:38:16Z] Task preflight already PASSED — skipping (re-run with --force to override)
+[2026-11-28T10:38:24Z] Task preflight already PASSED — skipping (re-run with --force to override)
+[2026-11-28T11:04:04Z] Task preflight already PASSED — skipping (re-run with --force to override)
+[2026-11-28T11:05:09Z] Task preflight already PASSED — skipping (re-run with --force to override)
+[2026-11-28T11:09:31Z] Task preflight already PASSED — skipping (re-run with --force to override)
+[2026-11-28T11:09:40Z] === preflight START ===
+[2026-11-28T11:09:40Z] 1. Docker daemon
+[2026-11-28T11:09:40Z]    Docker: OK
+[2026-11-28T11:09:40Z] 2. dutai-llm container
+[2026-11-28T11:09:40Z]    dutai-llm: running
+[2026-11-28T11:09:40Z] 3. GPU VRAM (need >= 12GB on each GPU)
+[2026-11-28T11:09:40Z]   GPU0: total=17095983104B used=16546471936B free=0GB (need >= 12GB)
+[2026-11-28T11:09:40Z]   GPU1: total=17095983104B used=16546488320B free=0GB (need >= 12GB)
+[2026-11-28T11:09:40Z]    GPU: FAIL (insufficient VRAM)
+[2026-11-28T11:09:40Z] 4. RAM and disk
+[2026-11-28T11:09:40Z]    RAM available: 7 GB
+[2026-11-28T11:09:40Z]    Disk free: 530G
+[2026-11-28T11:09:40Z] 5. Checkpoints
+[2026-11-28T11:09:40Z]    dense_129m_best.pt: OK
+[2026-11-28T11:09:40Z]    moe4_best.pt: OK
+[2026-11-28T11:09:40Z]    dense_129m_best_int8.pt: OK
+[2026-11-28T11:09:40Z]    moe4_best_int8.pt: OK
+[2026-11-28T11:09:40Z] 6. Dataset and tokenizer
+[2026-11-28T11:09:40Z]    data/corpus/train.txt: OK
+[2026-11-28T11:09:40Z]    data/corpus/val.txt: OK
+[2026-11-28T11:09:40Z]    data/corpus/test.txt: OK
+[2026-11-28T11:09:40Z]    data/tokenizer: OK
+[2026-11-28T11:09:40Z] 7. Dependencies
+[2026-11-28T11:09:41Z]    torch: 2.15.0+rocm10.2.0
+[2026-11-28T11:09:41Z] STATUS: FAIL

@@ -1,0 +1,55 @@
+==============================================================
+LC PILOT START: 2026-11-28T08:30:29Z
+==============================================================
+--- GPU VRAM check (rocm-smi) ---
+  GPU[0]		: VRAM Total Memory (B): 17095983104
+  GPU[0]		: VRAM Total Used Memory (B): 550674432
+  GPU[1]		: VRAM Total Memory (B): 17095983104
+  GPU[1]		: VRAM Total Used Memory (B): 550674432
+  free VRAM: GPU0=16GB GPU1=16GB (need >= 12GB on GPU0)
+  host RAM available: 12GB (need >= 4GB)
+resource gate: PASS
+
+--- running 100-step pilot (this is the long part) ---
+free VRAM (cuda:0): 16.54 GB (need >= 12.0 GB)
+pilot prefix: dense_129m_lc4096_pilot (log: logs/dense_129m_lc4096_pilot.jsonl, ckpt: checkpoints/dense_129m_lc4096_pilot_*.pt)
+preflight collision check: PASS (no existing pilot output paths)
+Resuming from checkpoints/dense_129m_best.pt at step 118000 (tokens 1449984000)
+train tokens=387626502 blocks=94612
+val tokens=3886630 blocks=948
+global batch=1 seq_len=4096 precision=bf16
+params: total=129.0M active=129.0M
+restored: global_step=118000 finetune_step=0 tokens=1449984000 sampler_epoch=3 best_val=1.2394388866877972
+/workspace/src/model/attention.py:72: UserWarning: Flash Efficient attention on Current AMD GPU is still experimental. Enable it with TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL=1. (Triggered internally at /__w/rockrel/rockrel/external-builds/pytorch/pytorch/aten/src/ATen/native/transformers/hip/sdp_utils.cpp:528.)
+  out = F.scaled_dot_product_attention(q, k, v, is_causal=True)
+/workspace/src/model/attention.py:72: UserWarning: Mem Efficient attention on Current AMD GPU is still experimental. Enable it with TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL=1. (Triggered internally at /__w/rockrel/rockrel/external-builds/pytorch/pytorch/aten/src/ATen/native/transformers/hip/sdp_utils.cpp:588.)
+  out = F.scaled_dot_product_attention(q, k, v, is_causal=True)
+Traceback (most recent call last):
+  File "/workspace/scripts/lc_pilot.py", line 234, in <module>
+    main()
+  File "/workspace/scripts/lc_pilot.py", line 152, in main
+    res = run_training(mcfg, tcfg, torch.device("cuda:0"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/src/train.py", line 602, in run_training
+    _backward_or_flag()
+  File "/workspace/src/train.py", line 577, in _backward_or_flag
+    scaler.scale(loss).backward()
+  File "/usr/local/lib/python3.12/dist-packages/torch/_tensor.py", line 623, in backward
+    torch.autograd.backward(
+  File "/usr/local/lib/python3.12/dist-packages/torch/autograd/__init__.py", line 395, in backward
+    _engine_run_backward(
+  File "/usr/local/lib/python3.12/dist-packages/torch/autograd/graph.py", line 1113, in _engine_run_backward
+    return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 512.00 MiB. GPU 0 has a total capacity of 15.92 GiB of which 414.00 MiB is free. Of the allocated memory 14.28 GiB is allocated by PyTorch, and 293.32 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)
+
+--- post-run GPU VRAM (rocm-smi) ---
+  GPU[0]		: VRAM Total Memory (B): 17095983104
+  GPU[0]		: VRAM Total Used Memory (B): 12647047168
+  GPU[1]		: VRAM Total Memory (B): 17095983104
+  GPU[1]		: VRAM Total Used Memory (B): 550674432
+==============================================================
+PILOT FAILED (exit 1). See logs/lc_pilot_run.log for details.
+RESULT=FAILED (exit 1)
+END: 2026-11-28T08:30:40Z
+==============================================================

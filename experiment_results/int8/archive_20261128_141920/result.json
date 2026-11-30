@@ -1,0 +1,8 @@
+{
+  "task": "int8",
+  "status": "FAIL",
+  "start_time": "2026-11-28T14:10:53Z",
+  "end_time": "2026-11-28T14:10:56Z",
+  "log": "experiment_results/int8/run.log",
+  "exit_code": 1
+}

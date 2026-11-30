@@ -1,0 +1,34 @@
+=== DUTAI LLM — Remaining Experiments Workflow ===
+Run directory: logs/run_20261129_082213
+
+=== Phase 1: Preflight ===
+  Checking GPU VRAM...
+  GPU0: Total = 15 GiB, Used = 0 GiB, Free = 15 GiB
+  GPU1: Total = 15 GiB, Used = 0 GiB, Free = 15 GiB
+  Checking RAM...
+  RAM available: 12 GB
+  Checking disk...
+  Disk available: 521 GB
+  Checking checkpoints...
+  checkpoints/dense_129m_lc4096_final.pt (exists)
+  checkpoints/dense_129m_best.pt (exists)
+  checkpoints/dense_129m_best_int8.pt (exists)
+  Checking dataset and tokenizer...
+  data/sft/sft_train.bin (exists)
+  data/sft/sft_train_meta.json (exists)
+  data/tokenizer/tokenizer.json (exists)
+  data/corpus/val.txt (exists)
+  Preflight: PASS
+
+=== Phase 2: SFT Smoke Test ===
+  SFT checkpoint exists: checkpoints/dense_129m_lc4096_sft_final.pt
+  (will still run the smoke test to verify the pipeline)
+  Smoke test: PASS
+
+=== Phase 3: SFT Training ===
+  SFT checkpoint exists but training log does not show completion
+  NOT overwriting. Please verify the checkpoint manually.
+  (If the checkpoint is valid, create a marker file: touch logs/run_20261129_082213/sft_training_done)
+  SFT training: NOT RUN (checkpoint exists but not confirmed)
+
+=== WORKFLOW ABORTED (SFT training NOT RUN) ===

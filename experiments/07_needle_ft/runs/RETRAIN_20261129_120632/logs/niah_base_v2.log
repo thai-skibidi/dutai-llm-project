@@ -1,0 +1,23 @@
+Checkpoint format: original pretrained (has model_cfg)
+RoPE extension: factor=2.0, interpolation=False
+{"L": 512, "depth": 0.1, "status": "wrong", "gen": "When she arrived, she saw a big, shiny box. She opened"}
+{"L": 512, "depth": 0.25, "status": "wrong", "gen": "He soon found out that the sour fruits were actually sour apples. Ben"}
+{"L": 512, "depth": 0.5, "status": "wrong", "gen": "He thought for a moment, then he said, \"I won't grab you"}
+{"L": 512, "depth": 0.75, "status": "wrong", "gen": "I don't want to eat them.\"\n\nAnna felt sad and hurt."}
+{"L": 512, "depth": 0.9, "status": "wrong", "gen": "Lily was so excited to try it out. She painted a beautiful picture of the"}
+{"L": 1024, "depth": 0.1, "status": "wrong", "gen": "You can't take our clay.\"\n\nSam did not know what the secret"}
+{"L": 1024, "depth": 0.25, "status": "wrong", "gen": "Once upon a time, there was a little girl named Lily. She"}
+{"L": 1024, "depth": 0.5, "status": "wrong", "gen": "The boy thought for a moment and then said, \"I know!"}
+{"L": 1024, "depth": 0.75, "status": "wrong", "gen": "Jack and Danny looked around the kitchen and saw a plate of waffles."}
+{"L": 1024, "depth": 0.9, "status": "wrong", "gen": "Once upon a time, there was a little girl named Lily. She"}
+{"L": 2048, "depth": 0.1, "status": "wrong", "gen": "The little girl was so excited. She had found the secret button!"}
+{"L": 2048, "depth": 0.25, "status": "wrong", "gen": "At the end of the day, Tom and Lucy went back to their"}
+{"L": 2048, "depth": 0.5, "status": "wrong", "gen": "One day, Lily's mom gave her a special key to keep safe. Lily"}
+{"L": 2048, "depth": 0.75, "status": "wrong", "gen": "She was so excited that she quickly ran inside to show her mom. Her mom"}
+{"L": 2048, "depth": 0.9, "status": "wrong", "gen": "Ellie and Max had a fun adventure together, and they were happy they found the"}
+{"L": 4096, "depth": 0.1, "status": "wrong", "gen": "Lily asked her mom, \"What is the secret number?\" Her mom"}
+{"L": 4096, "depth": 0.25, "status": "wrong", "gen": "Her mom was impressed and they both laughed together.\n\nOnce upon a time"}
+{"L": 4096, "depth": 0.5, "status": "wrong", "gen": "You'll have to keep it safe,\" said Bob's mom.\n\nBob"}
+{"L": 4096, "depth": 0.75, "status": "wrong", "gen": "Once upon a time, there was a little girl named Lily. She"}
+{"L": 4096, "depth": 0.9, "status": "wrong", "gen": "The little girl was so excited! She touched the brick and it started"}
+NIAH accuracy = 0.000 over 20 scored (0 invalid)

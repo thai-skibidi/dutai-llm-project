@@ -1,0 +1,17 @@
+=== A. PREFLIGHT (2026-11-28T09:15:23Z) ===
+Docker daemon: OK
+dutai-llm: running
+PREFLIGHT FAIL: Radiance container dee2dabd43051e7df8b28c7df03a24ab4f2a10dd38f90742813d75fe3fe563c8 has unexpected name: 
+unknown (expected /xenodochial_turing).
+Radiance initial state: NOT RUNNING (will NOT be started after the test).
+
+GPU memory BEFORE stopping Radiance:
+  GPU[0]		: VRAM Total Memory (B): 17095983104
+  GPU[0]		: VRAM Total Used Memory (B): 546480128
+  GPU[1]		: VRAM Total Memory (B): 17095983104
+  GPU[1]		: VRAM Total Used Memory (B): 550674432
+
+PREFLIGHT FAILED — stopping before changing any container state.
+RESULT=BLOCKED (preflight failed)
+
+=== D. RADIANCE RESTORE: SKIPPED (was not running initially) ===

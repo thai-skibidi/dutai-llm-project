@@ -1,0 +1,14 @@
+=== KV Cache ON/OFF Benchmark ===
+Device: cpu | dtype=torch.float32 | max_new=8 | repeats=1
+Checkpoint: /workspace/checkpoints/dense_129m_lc4096_final.pt
+Start: 2026-11-29T16:41:51+0000
+Model: d_model=768, n_layers=12, n_heads=12, n_kv_heads=4, head_dim=64, max_context=4096, rope_ext_factor=2.0
+Peak RSS after load: 2.64 GB
+  L=  128 cache= ON: TTFT=5.200s TPOT=0.2268s total=6.788s 1.18 tok/s consistent=True mem=2.64GB
+  L=  128 cache=OFF: TTFT=4.928s TPOT=4.5976s total=37.111s 0.22 tok/s consistent=True mem=2.64GB
+  L=  512 cache= ON: TTFT=5.853s TPOT=0.3277s total=8.147s 0.98 tok/s consistent=True mem=2.64GB
+  L=  512 cache=OFF: TTFT=4.269s TPOT=4.2181s total=33.796s 0.24 tok/s consistent=True mem=2.64GB
+  L= 1024 cache= ON: TTFT=6.583s TPOT=0.1982s total=7.970s 1.00 tok/s consistent=True mem=2.64GB
+  L= 1024 cache=OFF: TTFT=9.970s TPOT=9.5699s total=76.959s 0.10 tok/s consistent=True mem=2.64GB
+  L= 2048 cache= ON: TTFT=6.967s TPOT=0.3340s total=9.305s 0.86 tok/s consistent=True mem=2.64GB
+  L= 2048 cache=OFF: TTFT=28.765s TPOT=12.1611s total=113.892s 0.07 tok/s consistent=True mem=2.64GB

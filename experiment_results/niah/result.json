@@ -1,0 +1,8 @@
+{
+  "task": "niah",
+  "status": "FAIL",
+  "start_time": "2026-11-28T11:04:04Z",
+  "end_time": "2026-11-28T11:04:04Z",
+  "log": "experiment_results/niah/run.log",
+  "exit_code": 2
+}

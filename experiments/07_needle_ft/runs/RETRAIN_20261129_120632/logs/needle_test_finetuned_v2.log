@@ -1,0 +1,39 @@
+=== Track B: Held-out Needle Test ===
+  Checkpoint: experiments/07_needle_ft/runs/RETRAIN_20261129_120632/checkpoints/needle_ft_v2.pt
+  Output: experiments/07_needle_ft/runs/RETRAIN_20261129_120632/results/needle_test_finetuned_v2.json
+  Checkpoint format: standalone (no model_cfg, using config)
+  Model: 129.0M unique params
+  Test: 400 samples
+  Device: cuda:0 (VRAM free: 16.54 GB)
+
+=== Running the held-out test (400 cases) ===
+  25/400: 25/25 correct (6s elapsed)
+  50/400: 50/50 correct (12s elapsed)
+  75/400: 74/75 correct (18s elapsed)
+  100/400: 99/100 correct (26s elapsed)
+  125/400: 123/125 correct (32s elapsed)
+  150/400: 148/150 correct (38s elapsed)
+  175/400: 173/175 correct (44s elapsed)
+  200/400: 198/200 correct (52s elapsed)
+  225/400: 223/225 correct (58s elapsed)
+  250/400: 238/250 correct (63s elapsed)
+  275/400: 253/275 correct (70s elapsed)
+  300/400: 278/300 correct (78s elapsed)
+  325/400: 303/325 correct (83s elapsed)
+  350/400: 328/350 correct (89s elapsed)
+  375/400: 353/375 correct (96s elapsed)
+  400/400: 378/400 correct (104s elapsed)
+
+=== Results ===
+  Overall: 378/400 = 0.9450
+  L=512: 94/100 = 0.9400
+  L=1024: 95/100 = 0.9500
+  L=2048: 95/100 = 0.9500
+  L=4096: 94/100 = 0.9400
+  depth=0.1: 76/80 = 0.9500
+  depth=0.25: 75/80 = 0.9375
+  depth=0.5: 75/80 = 0.9375
+  depth=0.75: 76/80 = 0.9500
+  depth=0.9: 76/80 = 0.9500
+  Inference time: 104s
+  Results saved: experiments/07_needle_ft/runs/RETRAIN_20261129_120632/results/needle_test_finetuned_v2.json

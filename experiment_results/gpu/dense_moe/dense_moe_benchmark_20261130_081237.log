@@ -1,0 +1,12 @@
+=== Dense vs MoE Fair Benchmark ===
+Device: cuda | dtype=torch.bfloat16 | max_new=16 | repeats=3 (sequential)
+Start: 2026-11-30T08:12:37+0000
+Loading Dense 129M...
+  Dense 129M params: 129.0M
+  Dense 129M PPL: 3.8409
+  Dense 129M latency: 0.089s (180.46 tok/s)
+Loading MoE-4...
+  MoE-4 params: 113.3M
+  MoE-4 PPL: 4.0449
+  MoE-4 latency: 0.119s (134.99 tok/s)
+Loading MoE-4 (for stats)...

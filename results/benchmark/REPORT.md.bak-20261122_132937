@@ -1,0 +1,40 @@
+# Pilot Benchmark Report
+
+Generated: 2026-11-22 13:28:56 +0000
+
+## GPU Mapping
+- torch: 2.15.0+rocm10.2.0 | hip: 7.17.26434 | devices: 3
+- PyTorch[0] = ROCm GPU[0] = PCI n/a | AMD Radeon RX 9060 XT [dGPU] | 16 CUs | VRAM 0.54GB free / 17.1GB total | matmul+backward: ok
+- PyTorch[1] = ROCm GPU[1] = PCI n/a | AMD Radeon RX 9060 XT [dGPU] | 16 CUs | VRAM 0.54GB free / 17.1GB total | matmul+backward: ok
+- PyTorch[2] = ROCm GPU[2] = PCI n/a | AMD Radeon Graphics [iGPU] | 1 CUs | VRAM 7.87GB free / 7.88GB total | matmul+backward: ok
+- **GPU check OK: True** | min free VRAM: 0.54 GB (sufficient for pilot: False)
+- GPU-limiting env vars: none (all devices visible)
+
+### Smoke — pilot_dense_smoke_bf16.jsonl (reconstructed from JSONL)
+- steps: 1 | errors: 0
+- errors: 0
+- **ok: True**
+
+### Warmup — pilot_dense_warmup_bf16.jsonl (reconstructed from JSONL)
+- steps: 100 | errors: 0
+- errors: 0
+- **ok: True**
+
+### Soak — pilot_dense_soak_bf16.jsonl (reconstructed from JSONL)
+- steps: 4043 | errors: 0
+- errors: 0
+- **ok: True**
+
+## Safety Summary
+- OOM events: none
+- NaN/Inf events: none
+- monitoring_unavailable samples: none
+
+## Throughput Summary (measured)
+| Run | tokens/s | step median (s) | p95 (s) | VRAM peak (GB) | RAM peak (GB) | util mean (%) |
+|---|---|---|---|---|---|---|
+
+## Execution Summary
+- Mode: single-GPU (cuda:0) unless a DDP run is present
+- DDP runs found: 0
+- Note: for fair single-GPU vs DDP comparison, compare per-GPU tokens/s; DDP global batch = local batch × world size (do not double the batch silently)

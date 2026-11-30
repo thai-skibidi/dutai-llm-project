@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+
+# Model weights
+*.pt
+*.pth
+*.ckpt
+
+# Generated datasets
+data/raw/
+data/corpus/
+data/tokenized/
+data/backup/
+data/eval/wikitext2/
+
+# NIAH checkpoints and duplicate run
+experiments/07_needle_ft/runs/*/checkpoints/
+experiments/07_needle_ft/runs/RETRAIN_20261129_185804/
+
+# Large probe results
+test-results/
+
+# TensorBoard events
+events.out.tfevents.*
+
+# Temporary and backup artifacts
+backups/
+.audit_backup_20261130/
+*.zip
+*.tmp
+_*.tmp.py
+_*_tmp.py
+diff_audit_backup_vs_current.txt

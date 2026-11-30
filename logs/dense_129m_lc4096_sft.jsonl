@@ -1,0 +1,2 @@
+{"step": 133000, "error": "NaN/Inf detected at step 133001: loss=nan, grad_norm=0.0 \u2014 skipping optimizer step; saving checkpoint with last valid state"}
+{"step": 133000, "error": "NaN/Inf detected at step 133001: loss=nan, grad_norm=0.0 \u2014 skipping optimizer step; saving checkpoint with last valid state"}

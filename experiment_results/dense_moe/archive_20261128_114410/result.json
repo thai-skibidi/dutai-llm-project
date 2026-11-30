@@ -1,0 +1,8 @@
+{
+  "task": "dense_moe",
+  "status": "FAIL",
+  "start_time": "2026-11-28T11:05:09Z",
+  "end_time": "2026-11-28T11:05:09Z",
+  "log": "experiment_results/dense_moe/run.log",
+  "exit_code": 2
+}

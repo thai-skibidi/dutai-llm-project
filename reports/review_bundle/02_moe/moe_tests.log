@@ -1,0 +1,11 @@
+### test_moe.py
+MoE: all tests passed
+exit=0
+
+### test_moe_aux.py
+moe aux: all tests passed
+exit=0
+
+### test_moe_metrics.py
+moe metrics: all tests passed
+exit=0

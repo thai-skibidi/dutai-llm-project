@@ -1,0 +1,13 @@
+# Package 01 — Dense vs MoE comparison
+# Evaluates Dense 129M and MoE4 checkpoints: PPL, throughput, VRAM, MoE routing stats.
+task: dense_moe
+checkpoints:
+  dense: checkpoints/dense_129m_best.pt
+  moe4: checkpoints/moe4_best.pt
+configs:
+  dense: config/dense_129m.yaml
+  moe4: config/moe4.yaml
+eval:
+  seq_len: 512
+  n_samples: 10
+  data: data/tokenized/eval.pt

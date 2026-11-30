@@ -1,0 +1,10 @@
+=== Long Context Benchmark ===
+Device: cuda | dtype=torch.bfloat16 | max_new=16 | repeats=3
+Checkpoint: /workspace/checkpoints/dense_129m_lc4096_final.pt
+Start: 2026-11-30T03:03:50+0000
+Model: d_model=768, n_layers=12, max_context=4096, rope_ext_factor=2.0
+Peak RSS after load: 2.66 GB
+  L=  512: PPL=3.7446 prefill=0.012s gen=0.075s 213.96 tok/s mem=0.37GB
+  L= 1024: PPL=3.7300 prefill=0.040s gen=0.092s 174.68 tok/s mem=0.47GB
+  L= 2048: PPL=3.2344 prefill=0.126s gen=0.143s 111.86 tok/s mem=0.91GB
+  L= 4096: PPL=3.1533 prefill=0.449s gen=0.309s 51.78 tok/s mem=2.49GB

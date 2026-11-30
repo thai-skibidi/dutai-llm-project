@@ -1,0 +1,5 @@
+label,ppl,loss,throughput_tok_s,vram_peak_gb
+dense_129m_bf16,5.1770,1.6442,758,0.43
+dense_129m_int8,5.1767,1.6442,82777,0.43
+moe4_int8,5.3078,1.6692,1425,0.40
+output_error,,0.062051,,

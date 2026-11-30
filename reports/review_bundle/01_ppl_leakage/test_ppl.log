@@ -1,0 +1,10 @@
+### test_ppl.py (independent test set, 16384 tokens)
+test set: 3,126,160 tokens; evaluating first 16,384
+Dense 129M: independent test PPL = 2.6096 (val PPL used for ES was the earlier number)
+WARNING: early stopping cannot trigger in a single-GPU run — es_min_tokens=1,000,000,000 > max tokens (125,000 steps x 6 global batch x 1024 seq_len = 768,000,000). It can only trigger with world >= 2. Per PRETRAINING_STRATEGY.md, 1B is the intended minimum training budget; for a smaller pilot run, early stopping is effectively disabled (the run completes all steps).
+MoE-4: independent test PPL = 2.7306 (val PPL used for ES was the earlier number)
+
+=== INDEPENDENT TEST PPL (CPU) ===
+  Dense 129M: 2.6096
+  MoE-4: 2.7306
+exit=0

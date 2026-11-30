@@ -1,0 +1,15 @@
+### make_test_split.py (re-verify)
+=== CHECK 1: reproduce train/val pool from 4 train parquets ===
+pool docs: 1799205 (manifest expected: 1799205)
+pool chars: 1602661197
+POOL REPRODUCED EXACTLY (size matches manifest)
+
+=== CHECK 2: build test set from validation parquet + disjointness ===
+test docs (raw, deduped): 21989, chars: 19190054
+overlap test ∩ pool: 6601 (exact sha1 duplicates in train/val pool)
+independent docs (after filtering exact duplicates): 15388
+
+WROTE data/corpus/test.txt (15388 docs, 12.91M chars)
+  (filtered out 6601 exact duplicates with train/val pool)
+WROTE data/corpus/test_manifest.json
+exit=0
