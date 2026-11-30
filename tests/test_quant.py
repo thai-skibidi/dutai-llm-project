@@ -16,6 +16,7 @@ import os
 import sys
 import tempfile
 
+import pytest
 import torch
 
 _ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -32,6 +33,17 @@ from src.quant import (  # noqa: E402
     quantize_weight,
     save_quantized,
 )
+
+
+@pytest.fixture
+def tmp(tmp_path):
+    """Pytest adapter for the script-mode `tmp: str` argument (a temp dir path).
+
+    In script mode (if __name__ == "__main__") the tests receive the real
+    TemporaryDirectory() path; under pytest this fixture provides the same
+    thing, so both invocation styles keep working.
+    """
+    return str(tmp_path)
 
 
 def test_roundtrip_error_bound():

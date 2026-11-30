@@ -13,7 +13,7 @@ trên 2× AMD RX 9060 XT 16GB (ROCm / gfx1200).
 
 | Hạng mục | Trạng thái | Bằng chứng |
 |---|---|---|
-| Kiến trúc decoder-only (GQA, RoPE, SwiGLU, MoE) | ✅ Đã xác minh | `src/model/`, 174 test functions (26 test files) PASS |
+| Kiến trúc decoder-only (GQA, RoPE, SwiGLU, MoE) | ✅ Đã xác minh | `src/model/`, 174 test functions (26 files); pytest: 173 passed, 1 skipped (GPU self-skip) |
 | Tokenizer tự xây (BPE 32K) | ✅ Đã xác minh (EN) | `src/tokenizer/`, round-trip EN lossless |
 | Pretraining Dense 129M (1.57B tok full run; best ckpt 118k ≈ 1.45B) | ✅ Đã xác minh | `logs/dense_129m.jsonl`, val PPL 3.431 |
 | Long Context 4096 (RoPE scaling ×2) | ✅ Đã xác minh | `logs/dense_129m_lc4096.jsonl`, val PPL 3.288, test PPL 3.480 |
@@ -64,6 +64,38 @@ Toàn bộ kiến trúc được tự lập trình bằng PyTorch `torch.nn.Modu
 - Container: `dutai-llm` (mount `/home/liltide/dutai-llm-project` → `/workspace`, `/dev/kfd` + `/dev/dri`, `--ipc=host --network=host --shm-size=8g`)
 - PyTorch 2.15.0+rocm10.2.0, Python 3.12.3, 2× RX 9060 XT (cuda:0, cuda:1), 16 CPU threads, 16 GB DDR5
 
+## Yêu cầu & cài đặt
+
+**Python:** 3.12. **Dependencies:** `requirements.txt` (tokenizers, numpy,
+pyarrow, PyYAML, pytest — pinned to the official container versions).
+
+> ⚠️ **PyTorch:** không pin trong `requirements.txt` — build đúng phụ thuộc
+> phần cứng. **Không cài nhầm bản CUDA trên máy AMD.**
+
+**Cách 1 — Docker (khuyến nghị, môi trường đã chạy tất cả kết quả):**
+```bash
+docker pull rocm/pytorch:rocm10.2.0_ubuntu24.04_py3.12_pytorch_release_2.15.0
+# chạy container với flags như mục "Môi trường" ở trên
+```
+
+**Cách 2 — CPU-only (chạy unit tests, không cần GPU):**
+```bash
+pip install torch --index-url https://download.pytorch.org/whl/cpu
+pip install -r requirements.txt
+python -m pytest tests/ -q
+```
+
+**Cách 3 — AMD ROCm (thủ công, GPU):**
+```bash
+pip install torch --index-url https://download.pytorch.org/whl/rocm6.2  # điều chỉnh tag theo ROCm của bạn
+pip install -r requirements.txt
+```
+
+**Giới hạn phần cứng/ROCm:** INT8 chỉ là storage-only trên gfx1200 (không có
+INT8 GEMM kernel trong ROCm 10.2) — không có compute speedup; FP8 không có
+kernel → chưa implement. Benchmark GPU dùng 1 GPU (device 0); không hỗ trợ
+dual-GPU (xem `docs/GPU_BENCHMARK_RUNBOOK.md`).
+
 ## Pipeline dữ liệu
 
 1. TinyStories (parquet) → `data/raw/`
@@ -94,11 +126,18 @@ project) và đặt vào đúng đường dẫn sau:
 
 ## Data and Provenance
 
-- **TinyStories:** dataset công khai `roneneldan/TinyStories` trên Hugging Face
-  (4 parquet shards, 1.79M docs, 1.6B chars) — tải về `data/raw/` rồi chạy
-  pipeline dữ liệu ở trên. Raw corpus và các file sinh ra
-  (`data/raw/`, `data/corpus/`, `data/tokenized/`) **bị loại khỏi Git** và phải
-  được tải lại hoặc tái tạo qua `scripts/`.
+- **TinyStories — dataset duy nhất trong corpus training chính thức:**
+  dataset công khai `roneneldan/TinyStories` trên Hugging Face (4 parquet
+  shards, 1.79M docs, 1.6B chars) — tải về `data/raw/` rồi chạy pipeline dữ
+  liệu ở trên. Corpus được ghi nhận (`data/corpus/manifest.json`) chỉ chứa
+  nguồn TinyStories; mix 70/30 với dataset thứ hai (WikiText-103) đã được lên
+  kế hoạch nhưng **không áp dụng cho run chính thức** (xem
+  `reports/final_pretraining_plan_2026/DATASET_SPLIT_AND_MIXING_DECISION.md`).
+  Pipeline ingest (`src/data/ingest_local.py`) là dataset-agnostic (hỗ trợ HF
+  parquet, jsonl, txt, zip, gz) — đây là khả năng của pipeline, **không phải
+  bằng chứng** các dataset khác đã được dùng. Raw corpus và các file sinh ra
+  (`data/raw/`, `data/corpus/`, `data/tokenized/`) **bị loại khỏi Git** và
+  phải được tải lại hoặc tái tạo qua `scripts/`.
 - **SFT data:** `data/sft/sft_train.bin` (76,950 tokens, 150 samples, seq 512) —
   data do chính project tạo (project-generated), kèm meta file.
 - **NIAH data:** sinh tự động bởi `experiments/07_needle_ft/scripts/generate_needle_data.py`
@@ -115,7 +154,10 @@ project) và đặt vào đúng đường dẫn sau:
 > tạo kết quả benchmark).
 
 ```bash
-# Unit tests (CPU)
+# Unit tests (CPU) — canonical: pytest (173 passed, 1 skipped GPU self-skip)
+docker exec dutai-llm bash -c "cd /workspace && python3 -m pytest tests/ -q"
+
+# Unit tests (CPU) — script mode (cùng 174 test functions)
 docker exec dutai-llm bash -c "cd /workspace && for t in tests/test_*.py; do python3 \$t; done"
 
 # Core correctness (tokenizer EN, GQA, RoPE, MoE, KV cache equivalence)
@@ -176,7 +218,7 @@ docker exec dutai-llm bash -c "cd /workspace && python3 src/generate.py --ckpt c
 src/            # code core (model, tokenizer, kv_cache, quant, train, generate, eval)
 config/         # config model + training
 data/           # corpus, tokenized, tokenizer, sft, eval
-checkpoints/    # checkpoint (dense, moe, int8, lc4096, sft, needle-ft)
+checkpoints/    # checkpoint (dense, moe, int8, lc4096, sft, needle-ft) — KHÔNG nằm trong Git (xem "Model Weights")
 experiments/    # 00..07 packages (kể cả NIAH v2 runs)
 experiment_results/  # kết quả (gpu/ + cpu/ + archive)
 logs/           # training log (jsonl) + run dir
@@ -185,4 +227,6 @@ tests/          # unit test (174 test functions) + core correctness
 docs/           # PROJECT_AUDIT.md, GPU_BENCHMARK_RUNBOOK.md,
                 # DENSE_MOE_FAIRNESS_AUDIT.md, FINAL_BENCHMARK_AND_PROJECT_AUDIT.md
 scripts/        # run_*.sh, monitor_gpu_benchmark.sh, make_report_pdf.py, ...
+requirements.txt  # dependencies (torch cài riêng — xem "Yêu cầu & cài đặt")
+.github/        # CI: cpu-tests.yml (unit tests CPU, không cần GPU/checkpoint)
 ```

@@ -1,5 +1,10 @@
 # Next Phase — Read GPU Results & Finalize the Report
 
+> **SUPERSEDED (2026-11-30):** this phase was completed — the three GPU
+> benchmarks were run on 2026-11-30 (results in `experiment_results/gpu/`) and
+> the report/README were updated with the GPU numbers. Kept for history only;
+> the current status is in `docs/PROJECT_AUDIT.md` and `README.md`.
+
 **When to use:** after the user has stopped the LLM and run the three GPU
 benchmarks per `docs/GPU_BENCHMARK_RUNBOOK.md`. This is the agent's checklist
 for the next round. **Do not run any GPU/CPU benchmark in this phase** — only

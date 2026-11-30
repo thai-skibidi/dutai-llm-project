@@ -1,5 +1,12 @@
 # AUDIT FINAL — Code Audit, Correctness & Fair Benchmark Rebuild
 
+> **Historical document (2026-11-30 morning round).** The items marked
+> "FIXED BUT NOT GPU-VERIFIED" / "NOT VERIFIED" below were subsequently
+> **GPU-verified on 2026-11-30** (the three GPU benchmarks were run; see
+> `experiment_results/gpu/` and `docs/PROJECT_AUDIT.md` §8). The MoE dispatch
+> fix remains not implemented (hypothesis pending profiling). Kept as the
+> record of that audit round; current status: `docs/PROJECT_AUDIT.md`.
+
 **Companion to** `docs/FINAL_TECHNICAL_AUDIT.md` (the detailed read-only audit).
 This file summarizes the audit, the fixes applied, what was verified, what could
 not be verified, and the remaining limitations.

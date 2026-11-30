@@ -1,0 +1,29 @@
+# DUT AI LLM project — Python dependencies
+#
+# PyTorch is NOT pinned here on purpose: the correct build depends on your
+# hardware, and installing the wrong one (e.g., the default CUDA build on an
+# AMD machine) breaks the project.
+#
+#   1) Official environment (recommended — used for ALL reported results):
+#      docker pull rocm/pytorch:rocm10.2.0_ubuntu24.04_py3.12_pytorch_release_2.15.0
+#      -> PyTorch 2.15.0+rocm10.2.0, ROCm 10.2.0, Python 3.12.3, gfx1200
+#      (see README "Môi trường" for the container flags)
+#
+#   2) CPU-only (unit tests, no GPU):
+#      pip install torch --index-url https://download.pytorch.org/whl/cpu
+#      pip install -r requirements.txt
+#
+#   3) AMD ROCm (manual, GPU):
+#      pip install torch --index-url https://download.pytorch.org/whl/rocm6.2
+#      (adjust the wheel tag to your ROCm version), then:
+#      pip install -r requirements.txt
+#
+# Versions below are pinned to the official container (verified 2026-11-30).
+
+tokenizers==0.23.3
+numpy==2.5.4
+pyarrow==26.0.1
+PyYAML==6.0.3
+
+# Testing
+pytest==9.2.0
