@@ -1,0 +1,27 @@
+{
+  "context_len": 4096,
+  "synthetic": true,
+  "metrics": {
+    "n_new": 64,
+    "ttft_s": 0.4379872899990005,
+    "total_s": 1.0136651699995127,
+    "decode_s": 0.5756778800005122,
+    "throughput_tps": 63.13721916678933,
+    "decode_tps": 109.43620067518304,
+    "peak_delta_mb": 2012.087808,
+    "baseline_mb": 265.36704,
+    "ids": "tensor([  17,  196, 2310,  179,  468,  673,  201,  340,  163,  256,  239,  160,\n        3172,   17,  448,  493,   15,  156,  714,  995,  518,  162,  224,   15,\n         227, 1249,  319, 1195,   15,  232,  368,  378,  245, 1191,  160, 3172,\n         323,  196,  995,  567,  160, 1373, 3172,  162, 2307,  201,  239,  415,\n        2692,   17,  196, 2310,  179,  248,  301,  162,  224,   15,  227,  921,\n         245,   15,  995,    4], device='cuda:0')"
+  },
+  "row": {
+    "model": "lc4096",
+    "prompt_tokens": 4096,
+    "n_new": 64,
+    "ttft_s": 0.4379872899990005,
+    "total_s": 1.0136651699995127,
+    "decode_s": 0.5756778800005122,
+    "throughput_tps": 63.13721916678933,
+    "decode_tps": 109.43620067518304,
+    "peak_delta_mb": 2012.087808,
+    "output": ". The robot was sad because it wanted to play with the clock. But then, a kind rabbit came and said, \"Don't worry, I can help you fix the clock!\" The rabbit took the broken clock and fixed it with som"
+  }
+}

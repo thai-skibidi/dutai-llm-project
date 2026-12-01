@@ -1,0 +1,37 @@
+{
+  "prompt": "He spent several days collecting materials. His best friend Emma helped him find electronic components, while a clever little dog named Max stayed beside them. After many failed attempts, the machine finally started working.",
+  "on": {
+    "n_new": 64,
+    "ttft_s": 0.005534144000193919,
+    "total_s": 0.32928414500020153,
+    "decode_s": 0.3237500010000076,
+    "throughput_tps": 194.36101303924252,
+    "decode_tps": 194.59459399352565,
+    "peak_delta_mb": 38.156288,
+    "baseline_mb": 265.336832,
+    "ids": "tensor([ 133,  133, 1537,  179,  248,  510,  163,  416,  160, 2214, 2604,   17,\n         212, 2324,  162, 1112,  414,   15, 1443,  163,  500,  160, 2214,  163,\n         428,   17, 1857,  162,  206,  373,  760,  162, 1772,  313,  160, 2214,\n         454,  163, 1316,   17,  133,  133, 1537,  179,  248,  301,  254,  176,\n         257, 1021, 1376,  163,  378,  160, 2214,   17,  212,  179,  248,  643,\n         243, 1178,  162,  247], device='cuda:0')"
+  },
+  "off": {
+    "n_new": 64,
+    "ttft_s": 0.005209676000049512,
+    "total_s": 0.34500057399964135,
+    "decode_s": 0.33979089799959183,
+    "throughput_tps": 185.50693773647615,
+    "decode_tps": 185.40814474693693,
+    "peak_delta_mb": 47.447552,
+    "baseline_mb": 265.336832,
+    "ids": "tensor([ 133,  133, 1537,  179,  248,  510,  163,  416,  160, 2214, 2604,   17,\n         212, 2324,  162, 1112,  414,   15, 1443,  163,  500,  160, 2214,  163,\n         428,   17, 1857,  162,  206,  373,  760,  162, 1772,  313,  160, 2214,\n         454,  163, 1316,   17,  133,  133, 1537,  179,  248,  301,  254,  176,\n         257, 1021, 1376,  163,  378,  160, 2214,   17,  212,  179,  248,  643,\n         243, 1178,  162,  247], device='cuda:0')"
+  },
+  "row": {
+    "model": "kv_on_off",
+    "prompt_tokens": 42,
+    "n_new": 64,
+    "ttft_s": 0.005534144000193919,
+    "total_s": 0.32928414500020153,
+    "decode_s": 0.3237500010000076,
+    "throughput_tps": 194.36101303924252,
+    "decode_tps": 194.59459399352565,
+    "peak_delta_mb": 38.156288,
+    "output": "\n\nMax was so excited to see the machine working. He barked and jumped around, trying to get the machine to start. Emma and her friends laughed and cheered as the machine started to move.\n\nMax was so h"
+  }
+}

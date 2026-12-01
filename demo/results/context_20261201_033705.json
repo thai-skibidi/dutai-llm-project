@@ -1,0 +1,27 @@
+{
+  "context_len": 456,
+  "synthetic": false,
+  "metrics": {
+    "n_new": 64,
+    "ttft_s": 0.015106081000340055,
+    "total_s": 0.42363175799982855,
+    "decode_s": 0.4085256769994885,
+    "throughput_tps": 151.07460380726673,
+    "decode_tps": 154.21307287884105,
+    "peak_delta_mb": 76.872704,
+    "baseline_mb": 265.338368,
+    "ids": "tensor([ 133,  133,  326,  338,  156,  292,   15,  295,  179,  156,  293,  341,\n         394,  259,   17,  210,  397,  163,  256,  572,  213,  160, 2026,   17,\n         401,  253,   15,  235,  309,  156,  302,   15, 1283, 3516,  213,  206,\n         742,   17,  306,  179,  248,  852,    4,  133,  133,  240,  269,  262,\n         518,  572,  162,  224,   15,  227,  240,   15,  201,  269,  292,  163,\n         775,  634,  263, 1809], device='cuda:0')"
+  },
+  "row": {
+    "model": "lc4096",
+    "prompt_tokens": 456,
+    "n_new": 64,
+    "ttft_s": 0.015106081000340055,
+    "total_s": 0.42363175799982855,
+    "decode_s": 0.4085256769994885,
+    "throughput_tps": 151.07460380726673,
+    "decode_tps": 154.21307287884105,
+    "peak_delta_mb": 76.872704,
+    "output": "\n\nOnce upon a time, there was a little girl named Lily. She loved to play outside in the sunshine. One day, she saw a big, yellow sunflower in her garden. It was so pretty!\n\nLily's mom came outside an"
+  }
+}

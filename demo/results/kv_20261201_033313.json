@@ -1,0 +1,37 @@
+{
+  "prompt": "Leo and Emma decided to investigate. They followed the river upstream and discovered an abandoned factory releasing dirty water into the forest. They knew they needed a plan to stop it, but they also understood that they could not solve the problem alone.",
+  "on": {
+    "n_new": 64,
+    "ttft_s": 0.00816917599968292,
+    "total_s": 0.4090329950004161,
+    "decode_s": 0.4008638190007332,
+    "throughput_tps": 156.46659507244615,
+    "decode_tps": 157.16060420979218,
+    "peak_delta_mb": 38.606848,
+    "baseline_mb": 265.336832,
+    "ids": "tensor([ 133,  133, 1015,   15,  260,  517,  163, 1010,  160, 1830,  586, 1819,\n         263,  378,   17,  196, 1819,  632,  346,  254,  260, 1300,  163,  536,\n         156,  600, 1813,  163, 1082,  160, 4227,   17,  196,  807,  373, 2041,\n         160,  962,  709,  260,  489,  156,  690, 1813, 2477,  786,  156,  859,\n          17,  133,  133,  270, 1819,  632,  346,  254,  160, 1813,  426, 1082,\n         160, 4227,  162,  254], device='cuda:0')"
+  },
+  "off": {
+    "n_new": 64,
+    "ttft_s": 0.005562204999478126,
+    "total_s": 0.3542878899997959,
+    "decode_s": 0.34872568500031775,
+    "throughput_tps": 180.64405193199482,
+    "decode_tps": 180.6577568266662,
+    "peak_delta_mb": 48.110592,
+    "baseline_mb": 265.336832,
+    "ids": "tensor([ 133,  133, 1015,   15,  260,  517,  163, 1010,  160, 1830,  586, 1819,\n         263,  378,   17,  196, 1819,  632,  346,  254,  260, 1300,  163,  536,\n         156,  600, 1813,  163, 1082,  160, 4227,   17,  196,  807,  373, 2041,\n         160,  962,  709,  260,  489,  156,  690, 1813, 2477,  786,  156,  859,\n          17,  133,  133,  270, 1819,  632,  346,  254,  160, 1813,  426, 1082,\n         160, 4227,  162,  254], device='cuda:0')"
+  },
+  "row": {
+    "model": "kv_on_off",
+    "prompt_tokens": 47,
+    "n_new": 64,
+    "ttft_s": 0.00816917599968292,
+    "total_s": 0.4090329950004161,
+    "decode_s": 0.4008638190007332,
+    "throughput_tps": 156.46659507244615,
+    "decode_tps": 157.16060420979218,
+    "peak_delta_mb": 38.606848,
+    "output": "\n\nSo, they decided to ask the wise old owl for help. The owl told them that they needed to find a special key to open the factory. The two friends searched the forest until they found a small key hidd"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "prompt": "At first, Leo tested it with Max. To his surprise, the dog began speaking in a clear voice. Max explained that animals in the forest were worried because the river was becoming polluted. Fish were disappearing, birds were leaving their nests, and the trees near the river were slowly dying.",
+  "on": {
+    "n_new": 64,
+    "ttft_s": 0.00849165100044047,
+    "total_s": 0.4037811790003616,
+    "decode_s": 0.3952895279999211,
+    "throughput_tps": 158.50169182834222,
+    "decode_tps": 159.37685047910648,
+    "peak_delta_mb": 39.598592,
+    "baseline_mb": 265.336832,
+    "ids": "tensor([ 133,  133, 1537,  162, 2673,  327, 1533,   17,  218,  257,  649,  648,\n         243,  644,  870,   17,  218,  755,  160,  534,  263, 4854,  346,  566,\n         160, 1629,   17,  218, 1552,  163,  775,  385,  162, 1516,  160, 1629,\n         480,  836,   17,  133,  133,  326,  338,  156,  292,   15,  295,  179,\n         156,  293,  341,  394,  259,   17,  210,  397,  163,  256,  572,  213,\n         160, 2026,   17,  401], device='cuda:0')"
+  },
+  "off": {
+    "n_new": 64,
+    "ttft_s": 0.005642716000693326,
+    "total_s": 0.3612107830003879,
+    "decode_s": 0.35556806699969457,
+    "throughput_tps": 177.18186447366182,
+    "decode_tps": 177.18126526827314,
+    "peak_delta_mb": 49.56928,
+    "baseline_mb": 265.336832,
+    "ids": "tensor([ 133,  133, 1537,  162, 2673,  327, 1533,   17,  218,  257,  649,  648,\n         243,  644,  870,   17,  218,  755,  160,  534,  263, 4854,  346,  566,\n         160, 1629,   17,  218, 1552,  163,  775,  385,  162, 1516,  160, 1629,\n         480,  836,   17,  133,  133,  326,  338,  156,  292,   15,  295,  179,\n         156,  293,  341,  394,  259,   17,  210,  397,  163,  256,  572,  213,\n         160, 2026,   17,  401], device='cuda:0')"
+  },
+  "row": {
+    "model": "kv_on_off",
+    "prompt_tokens": 58,
+    "n_new": 64,
+    "ttft_s": 0.00849165100044047,
+    "total_s": 0.4037811790003616,
+    "decode_s": 0.3952895279999211,
+    "throughput_tps": 158.50169182834222,
+    "decode_tps": 159.37685047910648,
+    "peak_delta_mb": 39.598592,
+    "output": "\n\nMax and Leo were amazed. They had never heard of this before. They thanked the dog for teaching them about the river. They promised to come back and visit the river again soon.\n\nOnce upon a time, th"
+  }
+}

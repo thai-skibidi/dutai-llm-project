@@ -1,0 +1,27 @@
+{
+  "context_len": 59,
+  "synthetic": false,
+  "metrics": {
+    "n_new": 64,
+    "ttft_s": 0.005518639000001713,
+    "total_s": 0.32908154300093884,
+    "decode_s": 0.3235629040009371,
+    "throughput_tps": 194.48067313765273,
+    "decode_tps": 194.7071163628125,
+    "peak_delta_mb": 39.688704,
+    "baseline_mb": 265.334784,
+    "ids": "tensor([ 133,  133, 3494,  259,  179, 4025,  160, 1486,  213,  160, 4939, 2214,\n          15,  235, 1978, 1863,  206, 1530,  688,  162,  201, 1100,  633,  160,\n        4017, 1723,   17,  259,  179,  468,  162,  548,  319,  592,  441,  163,\n         281,   17,  750,  262,  309,  441, 1127,  162,  224,   15,  227, 1249,\n         319, 1195,   15,  259,   17,  667,  368, 1191,  524, 1530,  688,  314,\n         133,  133,  240,  269], device='cuda:0')"
+  },
+  "row": {
+    "model": "lc4096",
+    "prompt_tokens": 59,
+    "n_new": 64,
+    "ttft_s": 0.005518639000001713,
+    "total_s": 0.32908154300093884,
+    "decode_s": 0.3235629040009371,
+    "throughput_tps": 194.48067313765273,
+    "decode_tps": 194.7071163628125,
+    "peak_delta_mb": 39.688704,
+    "output": "\n\nWhile Lily was putting the clothes in the washing machine, she accidentally dropped her teddy bear and it fell into the laundry basket. Lily was sad and didn't know what to do. Her mom saw what happ"
+  }
+}

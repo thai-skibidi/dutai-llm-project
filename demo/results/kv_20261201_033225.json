@@ -1,0 +1,37 @@
+{
+  "prompt": "Leo and Emma decided to investigate. They followed the river upstream and discovered an abandoned factory releasing dirty water into the forest. They knew they needed a plan to stop it, but they also understood that they could not solve the problem alone.Once upon a time, in a small village surrounded by green mountains and a quiet river, there lived a young inventor named Leo. He loved building machines from old pieces of metal, broken clocks, and forgotten toys.",
+  "on": {
+    "n_new": 64,
+    "ttft_s": 0.008819296999718063,
+    "total_s": 0.4087424530007411,
+    "decode_s": 0.399923156001023,
+    "throughput_tps": 156.57781453859397,
+    "decode_tps": 157.53026313844865,
+    "peak_delta_mb": 42.484224,
+    "baseline_mb": 265.337344,
+    "ids": "tensor([ 133,  133,  317,  253,   15, 2673,  179, 2604,  242,  156,  469, 2214,\n         483,  176,  648,  156, 1029,   17,  306,  179,  156,  690,   15, 1293,\n        1478,   17,  196, 1478,  224,   15,  227, 2349,  378,  417,   15, 2673,\n          17,  232, 1056, 1293,  162,  232,  681,  156, 1044,  163,  789,  314,\n        2673,  408,  468,  263,  160, 1478,  162,  340,  163,  378,   17,  133,\n         133, 5962,  578,  263], device='cuda:0')"
+  },
+  "off": {
+    "n_new": 64,
+    "ttft_s": 0.005962967999948887,
+    "total_s": 0.38473406599950977,
+    "decode_s": 0.3787710979995609,
+    "throughput_tps": 166.34866952509879,
+    "decode_tps": 166.3273685155171,
+    "peak_delta_mb": 53.813248,
+    "baseline_mb": 265.337856,
+    "ids": "tensor([ 133,  133,  317,  253,   15, 2673,  179, 2604,  242,  156,  469, 2214,\n         483,  176,  648,  156, 1029,   17,  306,  179,  156,  690,   15, 1293,\n        1478,   17,  196, 1478,  179, 5563,  162,  529,   17, 2673,  404,   15,\n         227, 1661,  343,  245,  248,  468,   15,  293, 1478,  375,  133,  133,\n         270, 1478,  981,   15,  227,   44, 1056, 1293,  162, 1301,   17,  232,\n         725,  319,  592,  607], device='cuda:0')"
+  },
+  "row": {
+    "model": "kv_on_off",
+    "prompt_tokens": 90,
+    "n_new": 64,
+    "ttft_s": 0.008819296999718063,
+    "total_s": 0.4087424530007411,
+    "decode_s": 0.399923156001023,
+    "throughput_tps": 156.57781453859397,
+    "decode_tps": 157.53026313844865,
+    "peak_delta_mb": 42.484224,
+    "output": "\n\nOne day, Leo was working on a new machine when he heard a voice. It was a small, lost puppy. The puppy said, \"Please help me, Leo. I am lost and I need a place to stay.\" Leo felt sad for the puppy a"
+  }
+}

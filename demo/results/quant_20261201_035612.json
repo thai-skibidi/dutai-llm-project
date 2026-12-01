@@ -1,0 +1,35 @@
+{
+  "prompt": "Once upon a time, a little robot found a mysterious door in the forest.",
+  "fp": {
+    "n_new": 64,
+    "ttft_s": 0.008321372000864358,
+    "total_s": 0.4131865370000014,
+    "decode_s": 0.40486516499913705,
+    "throughput_tps": 154.89372055701753,
+    "decode_tps": 155.6073612807224,
+    "peak_delta_mb": 35.81184,
+    "baseline_mb": 533.421568,
+    "ids": "tensor([ 196, 2310,  179, 1064,  162,  340,  163,  416,  441,  179, 1274,  160,\n         853,   17,  749,   15,  160, 2310,  364, 1157,  160,  853,  162,  489,\n         156,  302,  659,  239,  774,  243,  571,   17,  196, 2310,  179,  301,\n         162,  454,  163,  256,  239,  160,  571,   17,  133,  133,  961,   15,\n         156,  302, 1633, 2135,  162,  529,  160,  293, 2310,   17,  196, 2310,\n         630,  163,  619,  452], device='cuda:0')"
+  },
+  "int8": {
+    "n_new": 64,
+    "ttft_s": 0.006038530000296305,
+    "total_s": 0.32890485799907765,
+    "decode_s": 0.32286632799878134,
+    "throughput_tps": 194.58514656593937,
+    "decode_tps": 195.12719208129315,
+    "peak_delta_mb": 35.81184,
+    "baseline_mb": 533.422592,
+    "ids": "tensor([ 196, 2310,  179, 1064,  162,  340,  163,  416,  441,  179, 1274,  160,\n         853,   17,  749,   15,  160, 2310,  364, 1157,  160,  853,  162,  489,\n         156,  302,  659,  239,  774,  243,  571,   17,  196, 2310,  179,  301,\n         162,  454,  163,  256,  239,  160,  571,   17,  133,  133,  961,   15,\n         156,  302, 1633, 2135,  162,  529,  160,  293, 2310,   17,  196, 2310,\n         630,  163,  619,  452], device='cuda:0')"
+  },
+  "row": {
+    "model": "int8_vs_fp",
+    "prompt_tokens": 16,
+    "n_new": 64,
+    "ttft_s": 0.008321372000864358,
+    "total_s": 0.4131865370000014,
+    "throughput_tps": 154.89372055701753,
+    "peak_delta_mb": 35.81184,
+    "output": " The robot was curious and wanted to see what was behind the door. So, the robot went through the door and found a big room with lots of toys. The robot was happy and started to play with the toys.\n\nS"
+  }
+}

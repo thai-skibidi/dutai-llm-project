@@ -1,0 +1,4 @@
+timestamp,mode,model,prompt_tokens,n_new,ttft_s,total_s,decode_s,throughput_tps,decode_tps,peak_delta_mb,prompt,output
+2026-12-01T03:56:12,quant,int8_vs_fp,16,64,0.0083,0.4132,,154.8937,,35.8118,," The robot was curious and wanted to see what was behind the door. So, the robot went through the door and found a big room with lots of toys. The robot was happy and started to play with the toys.
+
+S"

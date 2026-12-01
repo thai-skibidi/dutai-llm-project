@@ -1,0 +1,27 @@
+{
+  "context_len": 36,
+  "synthetic": false,
+  "metrics": {
+    "n_new": 64,
+    "ttft_s": 0.005475676000060048,
+    "total_s": 0.3244124289994943,
+    "decode_s": 0.31893675299943425,
+    "throughput_tps": 197.2797410918549,
+    "decode_tps": 197.5313268462094,
+    "peak_delta_mb": 37.615104,
+    "baseline_mb": 265.334784,
+    "ids": "tensor([ 133,  133,  326,  338,  156,  292,   15,  295,  179,  156,  293,  341,\n         394,  259,   17,  210,  397,  163,  256,  572,  213,  160, 2026,   17,\n         401,  253,   15,  235,  309,  156,  302,   15,  776, 1909,  213,  160,\n         757,   17,  210,  179,  248,  301,  162,  510,  254,  235,  451,  163,\n        1073,  206,  556,   17,  133,  133,    5, 1166,   15,  556,    4, 3626,\n         347,  160,  852, 1909], device='cuda:0')"
+  },
+  "row": {
+    "model": "lc4096",
+    "prompt_tokens": 36,
+    "n_new": 64,
+    "ttft_s": 0.005475676000060048,
+    "total_s": 0.3244124289994943,
+    "decode_s": 0.31893675299943425,
+    "throughput_tps": 197.2797410918549,
+    "decode_tps": 197.5313268462094,
+    "peak_delta_mb": 37.615104,
+    "output": "\n\nOnce upon a time, there was a little girl named Lily. She loved to play outside in the sunshine. One day, she saw a big, beautiful rainbow in the sky. She was so happy and excited that she ran to te"
+  }
+}

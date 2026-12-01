@@ -1,0 +1,169 @@
+timestamp,mode,model,prompt_tokens,n_new,ttft_s,total_s,decode_s,throughput_tps,decode_tps,peak_delta_mb,prompt,output
+2026-12-01T03:36:48,context,lc4096,450,64,0.0152,0.4197,0.4045,152.4862,155.7347,76.3689,,"
+
+Once upon a time, there was a little girl named Lily. She loved to play outside in the sunshine. One day, she saw a big, yellow sunflower in the garden. It was so pretty!
+
+Lily wanted to pick the su"
+2026-12-01T03:36:48,context,lc4096,3,64,0.0059,0.3284,0.3225,194.9012,195.3718,35.3060,," ""I'm so glad you found me! I was so scared I'd never seen a monster before.""
+
+The monster smiled and said, ""It's okay, I'm here now. Let's go explore the forest together!""
+
+The little girl was so exc"
+2026-12-01T03:36:48,context,lc4096,59,64,0.0055,0.3291,0.3236,194.4807,194.7071,39.6887,,"
+
+While Lily was putting the clothes in the washing machine, she accidentally dropped her teddy bear and it fell into the laundry basket. Lily was sad and didn't know what to do. Her mom saw what happ"
+2026-12-01T03:36:49,context,lc4096,1,64,0.0063,0.3296,0.3233,194.1823,194.8769,35.2558,," they were playing, Lily's mom said, ""Lily, it's time to go home now."" Lily said, ""Okay, Mommy. I'm ready to go home now."" 
+
+As they were walking home, Lily saw a big dog. She said, ""Mommy, look at th"
+2026-12-01T03:36:49,context,lc4096,9,64,0.0055,0.3268,0.3213,195.8564,196.0686,35.4534,," was so excited to see the big, blue sea. She wanted to explore it.
+
+So, she started to walk towards the sea. She was so excited that she didn't notice the big, dark clouds in the sky. Suddenly, it st"
+2026-12-01T03:36:49,context,lc4096,5,64,0.0055,0.3289,0.3233,194.6027,194.8441,35.3551,," ""What is that?""
+
+""That is a big, white cloud,"" said the voice.
+
+The voice belonged to a friendly old man. He was sitting on a bench nearby.
+
+""What is it doing?"" asked the old man.
+
+""It is raining,"" s"
+2026-12-01T03:36:50,context,lc4096,13,64,0.0055,0.3305,0.3249,193.6729,193.8812,35.5523,,", the little girl, said, ""I'm going to the park to play with my friends. Would you like to come?"" 
+The old man smiled and said, ""Yes, I would love to come and play with you."" 
+So, the little girl and "
+2026-12-01T03:36:50,context,lc4096,9,64,0.0055,0.3278,0.3223,195.2516,195.4628,35.4534,," of the story.
+
+Once upon a time, there was a little girl named Lily. She loved to play outside in the sunshine. One day, she saw a big, beautiful rainbow in the sky. She was so happy and excited that"
+2026-12-01T03:36:50,context,lc4096,17,64,0.0055,0.3268,0.3212,195.8681,196.1148,36.8850,,"â€™s mom said, â€œâ€ and the little girl said, â€œI love you, Mom!â€
+
+Mom smiled and said, â€œI love you too, my sweet girl.â€
+
+Once upon a time, there was a little girl named Lily. She loved"
+2026-12-01T03:36:51,context,lc4096,19,64,0.0055,0.3256,0.3201,196.5626,196.8069,36.9341,,"â€™t you, my little one?â€
+
+The little girl smiled and said, â€œI love to play with my friends.â€ 
+The old man smiled and said, â€œThatâ€™s wonderful. I love to watch you play.â€ 
+The little girl smil"
+2026-12-01T03:36:51,context,lc4096,17,64,0.0054,0.3243,0.3188,197.3523,197.5876,36.8850,,"â€™t you, my little one?â€
+
+The little girl smiled and said, â€œI love to play with my toys.â€ 
+The old man smiled and said, â€œThatâ€™s great! I love to watch you play.â€
+
+The little girl was so"
+2026-12-01T03:36:51,context,lc4096,38,64,0.0054,0.3231,0.3176,198.1074,198.3582,37.7953,,"
+
+Once upon a time, there was a little girl named Lily. She loved to play outside in the sunshine. One day, she saw a big, yellow sunflower in her garden. It was so pretty! 
+
+Lily wanted to pick the s"
+2026-12-01T03:36:52,context,lc4096,34,64,0.0054,0.3252,0.3197,196.8281,197.0437,37.4349,,"
+
+The moral of the story is that it's important to be kind and help others. Even if you don't know them, it's important to be kind and help them.
+
+Once upon a time, there was a little girl named Lily."
+2026-12-01T03:36:52,context,lc4096,3,64,0.0054,0.3233,0.3179,197.9305,198.1777,35.3060,," ""I'm so glad you found me! I was so scared I'd never seen a monster before.""
+
+The monster smiled and said, ""It's okay, I'm here now. Let's go explore the forest together!""
+
+The little girl was so exc"
+2026-12-01T03:36:52,context,lc4096,59,64,0.0054,0.3216,0.3162,199.0008,199.2657,39.6887,,"
+
+While Lily was putting the clothes in the washing machine, she accidentally dropped her teddy bear and it fell into the laundry basket. Lily was sad and didn't know what to do. Her mom saw what happ"
+2026-12-01T03:36:53,context,lc4096,1,64,0.0061,0.3241,0.3180,197.4517,198.1103,35.2558,," they were playing, Lily's mom said, ""Lily, it's time to go home now."" Lily said, ""Okay, Mommy. I'm ready to go home now."" 
+
+As they were walking home, Lily saw a big dog. She said, ""Mommy, look at th"
+2026-12-01T03:36:53,context,lc4096,10,64,0.0053,0.3234,0.3180,197.9137,198.0873,35.4780,,".
+
+Once upon a time, there was a little girl named Lily. She loved to play outside in the sunshine. One day, she saw a big, beautiful rainbow in the sky. She was so happy and excited that she ran to h"
+2026-12-01T03:36:53,context,lc4096,5,64,0.0058,0.3227,0.3169,198.3218,198.7937,35.3551,," ""What is that?""
+
+""That is a big, white cloud,"" said the voice.
+
+The voice belonged to a friendly old man. He was sitting on a bench nearby.
+
+""What is it doing?"" asked the old man.
+
+""It is raining,"" s"
+2026-12-01T03:36:54,context,lc4096,13,64,0.0054,0.3226,0.3172,198.3935,198.6085,35.5523,,", the little girl, said, ""I'm going to the park to play with my friends. Would you like to come?"" 
+The old man smiled and said, ""Yes, I would love to come and play with you."" 
+So, the little girl and "
+2026-12-01T03:36:54,context,lc4096,9,64,0.0054,0.3215,0.3161,199.0419,199.2776,35.4534,," of the story.
+
+Once upon a time, there was a little girl named Lily. She loved to play outside in the sunshine. One day, she saw a big, beautiful rainbow in the sky. She was so happy and excited that"
+2026-12-01T03:36:54,context,lc4096,17,64,0.0054,0.3222,0.3168,198.6503,198.8889,36.8850,,"â€™s mom said, â€œâ€ and the little girl said, â€œI love you, Mom!â€
+
+Mom smiled and said, â€œI love you too, my sweet girl.â€
+
+Once upon a time, there was a little girl named Lily. She loved"
+2026-12-01T03:36:55,context,lc4096,19,64,0.0054,0.3214,0.3159,199.1538,199.4171,36.9341,,"â€™t you, my little one?â€
+
+The little girl smiled and said, â€œI love to play with my friends.â€ 
+The old man smiled and said, â€œThatâ€™s wonderful. I love to see you happy.â€ 
+The little girl smile"
+2026-12-01T03:36:55,context,lc4096,18,64,0.0054,0.3218,0.3164,198.8683,199.0893,36.9096,,"â€™t you, my little one?â€
+
+The little girl smiled and said, â€œI am so happy to be here. I love to play in the park.â€
+
+The old man smiled and said, â€œI am glad you are here. I am sure you will have"
+2026-12-01T03:36:55,context,lc4096,38,64,0.0054,0.3220,0.3166,198.7749,199.0193,37.7953,,"
+
+Once upon a time, there was a little girl named Lily. She loved to play outside in the sunshine. One day, she saw a big, yellow sunflower in her garden. It was so pretty! 
+
+Lily wanted to pick the s"
+2026-12-01T03:36:56,context,lc4096,34,64,0.0055,0.3210,0.3156,199.3509,199.6508,37.4349,,"
+
+The moral of the story is that it's important to be kind and help others. Even if you don't know them, you can still make a difference.
+
+Once upon a time, there was a little girl named Lily. She lov"
+2026-12-01T03:36:56,context,lc4096,9,64,0.0054,0.3224,0.3169,198.5340,198.7927,35.4534,," was a very happy little girl. She loved to play with her toys and explore the world around her.
+
+One day, she was playing in the garden when she saw a big, shiny box. She was curious and wanted to se"
+2026-12-01T03:36:56,context,lc4096,15,64,0.0054,0.3232,0.3178,198.0067,198.2302,35.7217,,"
+
+Once upon a time, there was a little girl named Lily. She loved to play outside in the sunshine. One day, she saw a big, beautiful rainbow in the sky. She was so happy and excited that she ran to te"
+2026-12-01T03:36:57,context,lc4096,16,64,0.0054,0.3216,0.3162,198.9906,199.2359,35.8118,,"
+
+Once upon a time, there was a little girl named Lily. She loved to play outside in the sunshine. One day, she saw a big, beautiful rainbow in the sky. She was so happy and excited that she ran to he"
+2026-12-01T03:36:57,context,lc4096,16,64,0.0054,0.3216,0.3162,198.9946,199.2152,35.8118,,"
+
+Once upon a time, there was a little girl named Lily. She loved to play outside in the sunshine. One day, she saw a big, beautiful rainbow in the sky. She was so happy and excited that she ran to he"
+2026-12-01T03:36:57,context,lc4096,23,64,0.0054,0.3209,0.3155,199.4469,199.6891,37.0330,,".
+
+The little girl was so excited. She had never seen a machine before. She asked her mom, ""What is this?""
+
+Her mom smiled and said, ""It's a machine that can count. It's called a number. It can help u"
+2026-12-01T03:36:58,context,lc4096,19,64,0.0054,0.3215,0.3161,199.0391,199.2898,36.9341,," the new toy.
+
+Once upon a time, there was a little girl named Lily. She loved to play with her toys and her favorite was a teddy bear named Teddy. One day, Lily's mom asked her to help with the laund"
+2026-12-01T03:36:58,context,lc4096,23,64,0.0054,0.3224,0.3170,198.5131,198.7432,37.0330,,"
+Once upon a time, there was a little girl named Lily. She loved to play outside in the sunshine. One day, she saw a big, beautiful rainbow in the sky. She was so happy and excited that she ran to her"
+2026-12-01T03:36:58,context,lc4096,36,64,0.0055,0.3244,0.3189,197.2797,197.5313,37.6151,,"
+
+Once upon a time, there was a little girl named Lily. She loved to play outside in the sunshine. One day, she saw a big, beautiful rainbow in the sky. She was so happy and excited that she ran to te"
+2026-12-01T03:37:05,context,lc4096,456,64,0.0151,0.4236,0.4085,151.0746,154.2131,76.8727,,"
+
+Once upon a time, there was a little girl named Lily. She loved to play outside in the sunshine. One day, she saw a big, yellow sunflower in her garden. It was so pretty!
+
+Lily's mom came outside an"
+2026-12-01T03:37:52,context,lc4096,448,64,0.0152,0.4295,0.4143,149.0062,152.0747,76.2010,,"
+
+Once upon a time, there was a little girl named Lily. She loved to play outside in the sunshine. One day, she saw a big, yellow sunflower in the garden. It was so pretty!
+
+Lily wanted to pick the su"
+2026-12-01T03:39:24,context,lc4096,4096,64,0.4390,1.0127,0.5737,63.2005,109.8217,2012.0878,,". The robot was sad because it wanted to play with the clock. But then, a kind rabbit came and said, ""Don't worry, I can help you fix the clock!"" The rabbit took the broken clock and fixed it with som"
+2026-12-01T03:39:34,context,lc4096,1024,64,0.0443,0.4553,0.4109,140.5762,153.3071,153.3885,," a cake for the robot. The robot was very happy and thanked the baker. They became friends and the robot would visit the baker every day to bake a cake. They had so much fun together!
+
+Once upon a tim"
+2026-12-01T03:40:04,context,lc4096,448,64,0.0146,0.4126,0.3980,155.1207,158.2857,76.2010,,"
+
+Once upon a time, there was a little girl named Lily. She loved to play outside in the sunshine. One day, she saw a big, yellow sunflower in the garden. It was so pretty!
+
+Lily wanted to pick the su"
+2026-12-01T03:47:31,context,lc4096,1024,64,0.0450,0.4571,0.4121,140.0054,152.8715,152.3400,," a cake for the robot. The robot was very happy and thanked the baker. They became friends and the robot would visit the baker every day to bake a cake. They had so much fun together!
+
+Once upon a tim"
+2026-12-01T03:47:38,context,lc4096,2048,64,0.1243,0.5427,0.4185,117.9197,150.5499,540.0837,," the clock.
+
+One day, the little robot wanted to help the baker bake bread. The little robot tried to fix the clock, but it was too broken. The baker was sad and the little robot felt bad. The little "
+2026-12-01T03:47:43,context,lc4096,4096,64,0.4380,1.0137,0.5757,63.1372,109.4362,2012.0878,,". The robot was sad because it wanted to play with the clock. But then, a kind rabbit came and said, ""Don't worry, I can help you fix the clock!"" The rabbit took the broken clock and fixed it with som"
+2026-12-01T03:50:12,context,lc4096,4000,64,0.4109,0.9887,0.5778,64.7301,109.0347,1922.8257,," the animals. The little robot was happy to help the farmer bake.
+
+Once upon a time, there was a little girl named Lily. She loved to play with her toys and her favorite toy was a teddy bear. One day,"

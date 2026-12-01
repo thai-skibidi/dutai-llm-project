@@ -1,0 +1,27 @@
+{
+  "context_len": 5,
+  "synthetic": false,
+  "metrics": {
+    "n_new": 64,
+    "ttft_s": 0.005539767998925527,
+    "total_s": 0.3288752360003855,
+    "decode_s": 0.32333546800145996,
+    "throughput_tps": 194.60267297208412,
+    "decode_tps": 194.84407445123074,
+    "peak_delta_mb": 35.355136,
+    "baseline_mb": 265.334784,
+    "ids": "tensor([ 227,  880,  307,  254,  375,  133,  133,    5,  892,  307,  156,  302,\n          15, 1475, 1558,  450,  224,  160, 1029,   17,  133,  133,  270, 1029,\n        2938,  163,  156, 1343,  586,  406,   17,  212,  179, 1903,  242,  156,\n        1895, 1832,   17,  133,  133,    5,  880,  307,  201, 1240,  375,  404,\n         160,  586,  406,   17,  133,  133,    5,  762,  307, 4145,  450,  224,\n         160, 1029,   17,  133], device='cuda:0')"
+  },
+  "row": {
+    "model": "lc4096",
+    "prompt_tokens": 5,
+    "n_new": 64,
+    "ttft_s": 0.005539767998925527,
+    "total_s": 0.3288752360003855,
+    "decode_s": 0.32333546800145996,
+    "throughput_tps": 194.60267297208412,
+    "decode_tps": 194.84407445123074,
+    "peak_delta_mb": 35.355136,
+    "output": " \"What is that?\"\n\n\"That is a big, white cloud,\" said the voice.\n\nThe voice belonged to a friendly old man. He was sitting on a bench nearby.\n\n\"What is it doing?\" asked the old man.\n\n\"It is raining,\" s"
+  }
+}

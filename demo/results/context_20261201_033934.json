@@ -1,0 +1,27 @@
+{
+  "context_len": 1024,
+  "synthetic": true,
+  "metrics": {
+    "n_new": 64,
+    "ttft_s": 0.044329369000479346,
+    "total_s": 0.45526920999873255,
+    "decode_s": 0.4109398409982532,
+    "throughput_tps": 140.57616591330253,
+    "decode_tps": 153.3071114422994,
+    "peak_delta_mb": 153.388544,
+    "baseline_mb": 265.342464,
+    "ids": "tensor([ 156, 1083,  263,  160, 2310,   17,  196, 2310,  179,  284,  301,  162,\n         755,  160, 6264,   17,  218, 1032,  373,  162,  160, 2310,  426, 1516,\n         160, 6264,  519,  253,  163, 2684,  156, 1083,   17,  218,  257,  248,\n         614,  386,  459,    4,  133,  133,  326,  338,  156,  292,   15,  295,\n         179,  156,  293,  341,  394,  259,   17,  210,  397,  163,  256,  239,\n         206,  571,  162,  206], device='cuda:0')"
+  },
+  "row": {
+    "model": "lc4096",
+    "prompt_tokens": 1024,
+    "n_new": 64,
+    "ttft_s": 0.044329369000479346,
+    "total_s": 0.45526920999873255,
+    "decode_s": 0.4109398409982532,
+    "throughput_tps": 140.57616591330253,
+    "decode_tps": 153.3071114422994,
+    "peak_delta_mb": 153.388544,
+    "output": " a cake for the robot. The robot was very happy and thanked the baker. They became friends and the robot would visit the baker every day to bake a cake. They had so much fun together!\n\nOnce upon a tim"
+  }
+}

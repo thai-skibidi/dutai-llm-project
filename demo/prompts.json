@@ -1,0 +1,41 @@
+{
+  "note": "Prepared demo prompts. The models were pretrained on TinyStories (English short stories) and the long-context fine-tune continued on the same corpus. English story-continuation prompts are the model's trained domain. Vietnamese prompts are ILLUSTRATIVE ONLY: the byte-level BPE tokenizer encodes Vietnamese text as bytes, but the model was never trained on Vietnamese — expect degraded or mixed-language output and do not present it as a Vietnamese capability.",
+  "prompts": [
+    {
+      "id": "en-1",
+      "lang": "en",
+      "text": "Once upon a time, a little robot found a broken clock in the forest. ",
+      "note": "Story continuation (TinyStories-style, the model's training domain)."
+    },
+    {
+      "id": "en-2",
+      "lang": "en",
+      "text": "The baker woke up early to bake bread for the village. ",
+      "note": "Story continuation."
+    },
+    {
+      "id": "en-3",
+      "lang": "en",
+      "text": "Every night, the lighthouse keeper checked the lamp. ",
+      "note": "Story continuation."
+    },
+    {
+      "id": "en-4",
+      "lang": "en",
+      "text": "The cat sat by the window and watched the rain. ",
+      "note": "Story continuation."
+    },
+    {
+      "id": "vi-1",
+      "lang": "vi",
+      "text": "Ngày xưa, có một chú robot nhỏ tìm thấy chiếc đồng hồ hỏng trong rừng. ",
+      "note": "ILLUSTRATIVE ONLY (Vietnamese). The model was trained on English TinyStories only; byte-level BPE encodes the text, but Vietnamese generation is not a trained capability — output quality is not representative."
+    },
+    {
+      "id": "vi-2",
+      "lang": "vi",
+      "text": "Một con mèo ngồi bên cửa sổ và nhìn mưa rơi. ",
+      "note": "ILLUSTRATIVE ONLY (Vietnamese) — see vi-1."
+    }
+  ]
+}

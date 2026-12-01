@@ -1,0 +1,27 @@
+{
+  "context_len": 23,
+  "synthetic": false,
+  "metrics": {
+    "n_new": 64,
+    "ttft_s": 0.00539698400098132,
+    "total_s": 0.32088738700076647,
+    "decode_s": 0.31549040299978515,
+    "throughput_tps": 199.44691687070622,
+    "decode_tps": 199.68911700950505,
+    "peak_delta_mb": 37.03296,
+    "baseline_mb": 265.334784,
+    "ids": "tensor([  17,  133,  133,  270,  293,  341,  179,  248,  510,   17,  210,  257,\n         649, 1227,  156, 2214,  870,   17,  210,  404,  206,  262,   15,  227,\n         880,  307,  644,  375,  133,  133, 1081,  262,  396,  162,  224,   15,\n         227,  762,  269,  156, 2214,  254,  368, 1401,   17,  306,  269,  831,\n         156, 2667,   17,  306,  368,  378,  997, 1401,  509,  314,  133,  133,\n         270,  293,  341,  179], device='cuda:0')"
+  },
+  "row": {
+    "model": "lc4096",
+    "prompt_tokens": 23,
+    "n_new": 64,
+    "ttft_s": 0.00539698400098132,
+    "total_s": 0.32088738700076647,
+    "decode_s": 0.31549040299978515,
+    "throughput_tps": 199.44691687070622,
+    "decode_tps": 199.68911700950505,
+    "peak_delta_mb": 37.03296,
+    "output": ".\n\nThe little girl was so excited. She had never seen a machine before. She asked her mom, \"What is this?\"\n\nHer mom smiled and said, \"It's a machine that can count. It's called a number. It can help u"
+  }
+}

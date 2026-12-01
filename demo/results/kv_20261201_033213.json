@@ -1,0 +1,37 @@
+{
+  "prompt": "One morning, Leo discovered a mysterious notebook hidden inside his grandfather's workshop. The notebook contained drawings of a strange machine that could communicate with animals. Excited by the discovery, Leo decided to build it.",
+  "on": {
+    "n_new": 64,
+    "ttft_s": 0.005504307999217417,
+    "total_s": 0.3649165489996449,
+    "decode_s": 0.35941224100042746,
+    "throughput_tps": 175.3825639737218,
+    "decode_tps": 175.28618342168562,
+    "peak_delta_mb": 37.975552,
+    "baseline_mb": 265.336832,
+    "ids": "tensor([ 133,  133,  728, 1258,  780,  162,  836,  160, 3978,  179, 1335,   17,\n        2673,  179,  248,  643,  243,  247,  996,  254,  176,  517,  163,  611,\n         201,  163,  247,  373,   17,  212,  567,  160, 3978,  163,  160,  465,\n         162,  988,  201,  163,  376,  247,  373,   17, 1163,  179, 1533,  162,\n         340,  163,  585,  580,  566,  160, 2493, 3978,   17,  133,  133, 5962,\n         179,  248,  301,  254], device='cuda:0')"
+  },
+  "off": {
+    "n_new": 64,
+    "ttft_s": 0.00552796100055275,
+    "total_s": 0.349168601999736,
+    "decode_s": 0.34364064099918323,
+    "throughput_tps": 183.29254014668933,
+    "decode_tps": 183.33105134718258,
+    "peak_delta_mb": 47.182336,
+    "baseline_mb": 265.336832,
+    "ids": "tensor([ 133,  133,  728, 1258,  780,  162,  836,  160, 3978,  179, 1335,   17,\n        2673,  179,  248,  643,  243,  247,  996,  254,  176,  517,  163,  611,\n         201,  163,  247,  373,   17,  212,  567,  160, 3978,  163,  160,  465,\n         162,  988,  201,  163,  376,  247,  373,   17, 1163,  179, 1533,  162,\n         340,  163,  585,  580,  566,  160, 2493, 3978,   17,  133,  133, 5962,\n         179,  248,  301,  254], device='cuda:0')"
+  },
+  "row": {
+    "model": "kv_on_off",
+    "prompt_tokens": 40,
+    "n_new": 64,
+    "ttft_s": 0.005504307999217417,
+    "total_s": 0.3649165489996449,
+    "decode_s": 0.35941224100042746,
+    "throughput_tps": 175.3825639737218,
+    "decode_tps": 175.28618342168562,
+    "peak_delta_mb": 37.975552,
+    "output": "\n\nHe worked hard and soon the notebook was finished. Leo was so proud of his work that he decided to show it to his friends. He took the notebook to the park and showed it to all his friends. Everyone"
+  }
+}

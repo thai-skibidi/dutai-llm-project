@@ -1,0 +1,78 @@
+timestamp,mode,model,prompt_tokens,n_new,ttft_s,total_s,decode_s,throughput_tps,decode_tps,peak_delta_mb,prompt,output
+2026-12-01T03:26:37,kv,kv_on_off,1,64,0.0085,0.4106,0.4020,155.8863,156.7073,35.2558,," to the bird. The bird was happy and flew away.
+
+The next day, the bird came back. This time, the bird had a friend. The bird and the friend played together. They had fun. The bird was not sad anymore"
+2026-12-01T03:27:32,kv,kv_on_off,1,64,0.0087,0.4055,0.3968,157.8405,158.7710,35.2558,," door to the garage. It is a big box with a lock.
+
+""Let's open it!"" Ben says. He tries to pull the lock, but it is too hard.
+
+""Maybe we need a key,"" Lily says. She looks around and sees a shiny thing "
+2026-12-01T03:29:05,kv,kv_on_off,1,64,0.0085,0.4061,0.3976,157.5914,158.4512,35.2558,," the toy was a big, red ball.
+
+The little girl was so excited. She ran to the ball and started to play. She threw the ball up in the air and caught it. She laughed and smiled.
+
+The little girl was so "
+2026-12-01T03:29:21,kv,kv_on_off,3,64,0.0077,0.4038,0.3960,158.5123,159.0815,35.3060,," bird. The bird was happy and flew away.
+
+The next day, the bird came back. This time, the bird had a friend. The bird and the friend played together. They had fun. The bird was not sad anymore. The b"
+2026-12-01T03:31:45,kv,kv_on_off,43,64,0.0086,0.4097,0.4012,156.2112,157.0480,38.2464,,"
+
+One day, Leo was playing with his friends when he noticed a strange machine in the distance. He asked his friends, ""What is that machine?""
+
+His friends replied, ""It looks like a machine, Leo. It's a"
+2026-12-01T03:31:45,kv,kv_on_off,40,64,0.0055,0.3258,0.3203,196.4102,196.6747,37.9756,,"
+
+He worked hard and soon the notebook was finished. Leo was so proud of his work that he decided to show it to his friends. He took the notebook to the park and showed it to all his friends. Everyone"
+2026-12-01T03:31:46,kv,kv_on_off,42,64,0.0055,0.3293,0.3238,194.3610,194.5946,38.1563,,"
+
+Max was so excited to see the machine working. He barked and jumped around, trying to get the machine to start. Emma and her friends laughed and cheered as the machine started to move.
+
+Max was so h"
+2026-12-01T03:31:47,kv,kv_on_off,58,64,0.0055,0.3220,0.3165,198.7474,199.0572,39.5986,,"
+
+Max and Leo were amazed. They had never heard of this before. They thanked the dog for teaching them about the river. They promised to come back and visit the river again soon.
+
+Once upon a time, th"
+2026-12-01T03:31:47,kv,kv_on_off,47,64,0.0054,0.3228,0.3174,198.2449,198.4834,38.6068,,"
+
+So, they decided to ask the wise old owl for help. The owl told them that they needed to find a special key to open the factory. The two friends searched the forest until they found a small key hidd"
+2026-12-01T03:32:13,kv,kv_on_off,43,64,0.0083,0.4076,0.3994,157.0045,157.7471,38.2464,,"
+
+One day, Leo was playing with his friends when he noticed a strange machine in the distance. He asked his friends, ""What is that machine?""
+
+His friends replied, ""It looks like a machine, Leo. It's a"
+2026-12-01T03:32:13,kv,kv_on_off,40,64,0.0055,0.3649,0.3594,175.3826,175.2862,37.9756,,"
+
+He worked hard and soon the notebook was finished. Leo was so proud of his work that he decided to show it to his friends. He took the notebook to the park and showed it to all his friends. Everyone"
+2026-12-01T03:32:14,kv,kv_on_off,42,64,0.0057,0.3269,0.3213,195.7513,196.1064,38.1563,,"
+
+Max was so excited to see the machine working. He barked and jumped around, trying to get the machine to start. Emma and her friends laughed and cheered as the machine started to move.
+
+Max was so h"
+2026-12-01T03:32:15,kv,kv_on_off,58,64,0.0056,0.3264,0.3208,196.0968,196.4030,39.5986,,"
+
+Max and Leo were amazed. They had never heard of this before. They thanked the dog for teaching them about the river. They promised to come back and visit the river again soon.
+
+Once upon a time, th"
+2026-12-01T03:32:25,kv,kv_on_off,90,64,0.0088,0.4087,0.3999,156.5778,157.5303,42.4842,,"
+
+One day, Leo was working on a new machine when he heard a voice. It was a small, lost puppy. The puppy said, ""Please help me, Leo. I am lost and I need a place to stay."" Leo felt sad for the puppy a"
+2026-12-01T03:32:53,kv,kv_on_off,40,64,0.0086,0.4105,0.4019,155.8927,156.7443,37.9756,,"
+
+He worked hard and soon the notebook was finished. Leo was so proud of his work that he decided to show it to his friends. He took the notebook to the park and showed it to all his friends. Everyone"
+2026-12-01T03:33:00,kv,kv_on_off,42,64,0.0084,0.4075,0.3991,157.0445,157.8608,38.1563,,"
+
+Max was so excited to see the machine working. He barked and jumped around, trying to get the machine to start. Emma and her friends laughed and cheered as the machine started to move.
+
+Max was so h"
+2026-12-01T03:33:07,kv,kv_on_off,58,64,0.0085,0.4038,0.3953,158.5017,159.3769,39.5986,,"
+
+Max and Leo were amazed. They had never heard of this before. They thanked the dog for teaching them about the river. They promised to come back and visit the river again soon.
+
+Once upon a time, th"
+2026-12-01T03:33:13,kv,kv_on_off,47,64,0.0082,0.4090,0.4009,156.4666,157.1606,38.6068,,"
+
+So, they decided to ask the wise old owl for help. The owl told them that they needed to find a special key to open the factory. The two friends searched the forest until they found a small key hidd"
+2026-12-01T03:34:43,kv,kv_on_off,448,64,0.0152,0.4145,0.3993,154.4136,157.7709,76.2010,,"
+
+Once upon a time, there was a little girl named Lily. She loved to play with her toys and her favorite toy was a teddy bear. One day, Lily's mom asked her to help with the laundry. Lily was happy to"

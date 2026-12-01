@@ -1,0 +1,37 @@
+{
+  "prompt": "Once upon a time, in a village surrounded by mountains and forests, there lived a young inventor named Leo. He spent most of his days building machines from broken clocks, old metal parts, and forgotten toys. One morning, he discovered a mysterious notebook in his grandfather's workshop. The notebook contained detailed drawings of a machine that could allow humans to communicate with animals. Leo was fascinated by the idea and decided to build it. His best friend Emma helped him collect electronic components, while their clever dog Max followed them everywhere. After several days of hard work, the machine finally started working. When Leo tested it with Max, the dog suddenly spoke in a clear voice. Max explained that the animals in the forest were worried because a nearby river was becoming polluted. Fish were disappearing, birds were abandoning their nests, and many plants were dying. Leo and Emma decided to investigate the problem. They followed the river upstream and discovered an abandoned factory releasing dirty water into the forest. They knew that stopping the pollution would not be easy. The factory was large, its machinery was old, and nobody knew who was responsible for operating it. Leo wanted to solve the problem immediately, but Emma reminded him that they needed evidence and help from the villagers. Max suggested asking the wise old owl, who had lived in the forest for many years and knew its history. The three friends travelled deeper into the forest to find the owl. Along the way, they met several animals that had been affected by the pollution. A family of rabbits had lost their home, and a group of birds could no longer find clean water. Leo realized that the problem was much bigger than he had imagined. When they finally found the owl, it listened carefully to their story and explained that the factory had once been built to provide electricity for the village. However, it had been abandoned many years ago after an accident. The owl told them that the factory still contained an old control system that might be used to stop the pollution. Leo became excited because he believed his invention could help them understand the machine. Emma suggested organizing the villagers to clean the river and repair the factory's water system. Together, they began planning a solution that would protect both the village and the forest.",
+  "on": {
+    "n_new": 64,
+    "ttft_s": 0.015158084000177041,
+    "total_s": 0.41447120500015444,
+    "decode_s": 0.3993131209999774,
+    "throughput_tps": 154.41362205120174,
+    "decode_tps": 157.77092383599276,
+    "peak_delta_mb": 76.20096,
+    "baseline_mb": 265.339904,
+    "ids": "tensor([ 133,  133,  326,  338,  156,  292,   15,  295,  179,  156,  293,  341,\n         394,  259,   17,  210,  397,  163,  256,  239,  206,  571,  162,  206,\n        1143,  405,  179,  156, 1530,  688,   17,  401,  253,   15,  259,  269,\n         262,  404,  206,  163,  378,  239,  160, 4017,   17,  259,  179,  301,\n         163,  378,  162,  454,  163,  472,  160, 1486,  213,  160, 4939, 2214,\n          17,  304,  133, 3494], device='cuda:0')"
+  },
+  "off": {
+    "n_new": 64,
+    "ttft_s": 0.011332006999509758,
+    "total_s": 0.7572019859999273,
+    "decode_s": 0.7458699790004175,
+    "throughput_tps": 84.52170118846749,
+    "decode_tps": 84.46512364585294,
+    "peak_delta_mb": 101.48608,
+    "baseline_mb": 265.342976,
+    "ids": "tensor([ 133,  133,  326,  338,  156,  292,   15,  295,  179,  156,  293,  341,\n         394,  259,   17,  210,  397,  163,  256,  239,  206,  571,  162,  206,\n        1143,  405,  179,  156, 1530,  688,   17,  401,  253,   15,  259,  269,\n         262,  404,  206,  163,  378,  239,  160, 4017,   17,  259,  179,  301,\n         163,  378,  162,  454,  163,  472,  160, 1486,  213,  160, 4939, 2214,\n          17,  304,  133, 3494], device='cuda:0')"
+  },
+  "row": {
+    "model": "kv_on_off",
+    "prompt_tokens": 448,
+    "n_new": 64,
+    "ttft_s": 0.015158084000177041,
+    "total_s": 0.41447120500015444,
+    "decode_s": 0.3993131209999774,
+    "throughput_tps": 154.41362205120174,
+    "decode_tps": 157.77092383599276,
+    "peak_delta_mb": 76.20096,
+    "output": "\n\nOnce upon a time, there was a little girl named Lily. She loved to play with her toys and her favorite toy was a teddy bear. One day, Lily's mom asked her to help with the laundry. Lily was happy to"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "context_len": 2048,
+  "synthetic": true,
+  "metrics": {
+    "n_new": 64,
+    "ttft_s": 0.12427644199851784,
+    "total_s": 0.542742397999973,
+    "decode_s": 0.4184659560014552,
+    "throughput_tps": 117.91966176927122,
+    "decode_tps": 150.54988129017818,
+    "peak_delta_mb": 540.083712,
+    "baseline_mb": 265.350656,
+    "ids": "tensor([ 160, 3172,   17,  133,  133,  317,  253,   15,  160,  293, 2310,  340,\n         163,  378,  160, 6264, 2684, 2013,   17,  196,  293, 2310,  630,  163,\n        1191,  160, 3172,   15,  305,  201,  179,  332, 1373,   17,  196, 6264,\n         179,  468,  162,  160,  293, 2310,  408,  808,   17,  196,  293, 2310,\n         711,  254,  201,  269,  974,  163, 1010,  263,  378,  483,  245,  681,\n         201,   17,  133,  133], device='cuda:0')"
+  },
+  "row": {
+    "model": "lc4096",
+    "prompt_tokens": 2048,
+    "n_new": 64,
+    "ttft_s": 0.12427644199851784,
+    "total_s": 0.542742397999973,
+    "decode_s": 0.4184659560014552,
+    "throughput_tps": 117.91966176927122,
+    "decode_tps": 150.54988129017818,
+    "peak_delta_mb": 540.083712,
+    "output": " the clock.\n\nOne day, the little robot wanted to help the baker bake bread. The little robot tried to fix the clock, but it was too broken. The baker was sad and the little robot felt bad. The little "
+  }
+}

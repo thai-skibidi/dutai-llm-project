@@ -1,0 +1,27 @@
+{
+  "context_len": 17,
+  "synthetic": false,
+  "metrics": {
+    "n_new": 64,
+    "ttft_s": 0.0054144940004334785,
+    "total_s": 0.3221742220011947,
+    "decode_s": 0.31675972800076124,
+    "throughput_tps": 198.6502818334195,
+    "decode_tps": 198.88891936366545,
+    "peak_delta_mb": 36.884992,
+    "baseline_mb": 265.334784,
+    "ids": "tensor([ 432,  889,   85,  262,  224,   15,  784,  434,  740,  432,  434,  162,\n         160,  293,  341,  224,   15,  784,  434, 2074,  719,  245,   15,  530,\n           4,  432,  434,  133,  133,  669,  396,  162,  224,   15,  784,  434,\n        2074,  719,  245,  332,   15,  547, 1099,  341,   17,  432,  434,  133,\n         133,  326,  338,  156,  292,   15,  295,  179,  156,  293,  341,  394,\n         259,   17,  210,  397], device='cuda:0')"
+  },
+  "row": {
+    "model": "lc4096",
+    "prompt_tokens": 17,
+    "n_new": 64,
+    "ttft_s": 0.0054144940004334785,
+    "total_s": 0.3221742220011947,
+    "decode_s": 0.31675972800076124,
+    "throughput_tps": 198.6502818334195,
+    "decode_tps": 198.88891936366545,
+    "peak_delta_mb": 36.884992,
+    "output": "â€™s mom said, â€œâ€ and the little girl said, â€œI love you, Mom!â€\n\nMom smiled and said, â€œI love you too, my sweet girl.â€\n\nOnce upon a time, there was a little girl named Lily. She loved"
+  }
+}

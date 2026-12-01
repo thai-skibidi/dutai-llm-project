@@ -1,0 +1,37 @@
+{
+  "prompt": "The future of artificial intelligence depends on",
+  "dense": {
+    "n_new": 64,
+    "ttft_s": 0.007949515999825962,
+    "total_s": 0.4156789589997061,
+    "decode_s": 0.4077294429998801,
+    "throughput_tps": 153.96497372397735,
+    "decode_tps": 154.51422771060103,
+    "peak_delta_mb": 35.45344,
+    "baseline_mb": 498.740736,
+    "ids": "tensor([ 160,  293,  341,   17,  133,  133,  326,  338,  156,  292,   15,  295,\n         179,  156,  293,  341,  394,  259,   17,  210,  397,  163,  256,  239,\n         206,  571,  162,  206, 1143,  179,  156,  302,   15,  832,  579,   17,\n         401,  253,   15,  259,  269,  262,  404,  206,  163,  378,  239,  160,\n        4017,   17,  259,  548,  319,  276,  163, 1125,  501,   15,  305,  206,\n         262,  224,  201,  179], device='cuda:0')"
+  },
+  "moe4": {
+    "n_new": 64,
+    "ttft_s": 0.00930157800030429,
+    "total_s": 0.4551165229995604,
+    "decode_s": 0.4458149449992561,
+    "throughput_tps": 140.62332779788312,
+    "decode_tps": 141.31423970119513,
+    "peak_delta_mb": 35.154432,
+    "baseline_mb": 498.740736,
+    "ids": "tensor([ 160, 1676,   15,  162,  160,  293,  341,  179, 2523,  163,  585,  580,\n          17,  133,  133,  326,  338,  156,  292,   15,  295,  179,  156,  293,\n         341,  394,  259,   17,  210,  397,  163,  256,  239,  206,  571,  162,\n         619,  414,  572,   17,  401,  253,   15,  235,  364,  163,  160,  465,\n         239,  206,  262,  162,  545,   17,  218,  656,  242,  160, 1742,  162,\n         364,  531,  160,  994], device='cuda:0')"
+  },
+  "row": {
+    "model": "dense_vs_moe4",
+    "prompt_tokens": 9,
+    "n_new": 64,
+    "ttft_s": 0.007949515999825962,
+    "total_s": 0.4156789589997061,
+    "decode_s": 0.4077294429998801,
+    "throughput_tps": 153.96497372397735,
+    "decode_tps": 154.51422771060103,
+    "peak_delta_mb": 35.45344,
+    "output": " the little girl.\n\nOnce upon a time, there was a little girl named Lily. She loved to play with her toys and her favorite was a big, red ball. One day, Lily's mom asked her to help with the laundry. L"
+  }
+}

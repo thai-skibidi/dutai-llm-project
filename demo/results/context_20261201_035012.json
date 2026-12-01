@@ -1,0 +1,27 @@
+{
+  "context_len": 4000,
+  "synthetic": true,
+  "metrics": {
+    "n_new": 64,
+    "ttft_s": 0.4109236240001337,
+    "total_s": 0.9887215170001582,
+    "decode_s": 0.5777978930000245,
+    "throughput_tps": 64.73005684571316,
+    "decode_tps": 109.03466551754514,
+    "peak_delta_mb": 1922.825728,
+    "baseline_mb": 265.366528,
+    "ids": "tensor([ 160,  782,   17,  196,  293, 2310,  179,  301,  163,  378,  160, 1654,\n        2684,   17,  133,  133,  326,  338,  156,  292,   15,  295,  179,  156,\n         293,  341,  394,  259,   17,  210,  397,  163,  256,  239,  206,  571,\n         162,  206, 1143,  405,  179,  156, 1530,  688,   17,  401,  253,   15,\n         259,  269,  262,  404,  206,  163,  378,  239,  160, 4017,   17,  259,\n         179,  301,  163,  378], device='cuda:0')"
+  },
+  "row": {
+    "model": "lc4096",
+    "prompt_tokens": 4000,
+    "n_new": 64,
+    "ttft_s": 0.4109236240001337,
+    "total_s": 0.9887215170001582,
+    "decode_s": 0.5777978930000245,
+    "throughput_tps": 64.73005684571316,
+    "decode_tps": 109.03466551754514,
+    "peak_delta_mb": 1922.825728,
+    "output": " the animals. The little robot was happy to help the farmer bake.\n\nOnce upon a time, there was a little girl named Lily. She loved to play with her toys and her favorite toy was a teddy bear. One day,"
+  }
+}
